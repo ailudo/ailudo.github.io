@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T01:44:24+00:00",
+ "updated": "2026-11-29T01:48:32+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -884,7 +884,8 @@
    "admission": "paid",
    "note": "With gallery admission",
    "discipline": "Painting & works on paper",
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/"
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
+   "price": "£10 (students £7, disabled £4, under-18s free)"
   },
   {
    "id": "bl-christie",
