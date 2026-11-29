@@ -269,6 +269,28 @@
     outline-offset: 4px;
   }
 
+  /* Piano link: Chopin in a cut-paper silhouette, the portrait craft of his day, drifting at its own period */
+  .drift.chopin {
+    animation:
+      drift-x 59s ease-in-out -5s infinite alternate,
+      drift-y 53s ease-in-out -41s infinite alternate;
+  }
+  .drift.chopin:hover { animation-play-state: paused; }
+  .chopin-link {
+    display: block;
+    width: clamp(58px, 6.5vw, 92px);
+    line-height: 0;
+    opacity: 0;
+    transform: scale(0);
+    animation: pop 0.55s cubic-bezier(.2, .9, .3, 1.25) 1s forwards;
+  }
+  .chopin-link svg { width: 100%; height: auto; display: block; transition: transform .35s ease; }
+  .chopin-link:hover svg { transform: rotate(-4deg); }
+  .chopin-link:focus-visible {
+    outline: 2px solid #0030c8;
+    outline-offset: 4px;
+  }
+
   /* Reduced motion: keep the one-off blur and pop-up, but do not let the labels wander.
      Add ?motion=on to the address to see the drifting anyway. */
   @media (prefers-reduced-motion: reduce) {
@@ -279,6 +301,7 @@
     html:not(.motion-on) .drift.seven { left: 50%; bottom: 24px; top: auto; right: auto; transform: translateX(-50%); }
     html:not(.motion-on) .drift.tree { left: 50%; top: 24px; bottom: auto; right: auto; transform: translateX(-50%); }
     html:not(.motion-on) .drift.hira { left: 24px; top: 50%; bottom: auto; right: auto; transform: translateY(-50%); }
+    html:not(.motion-on) .drift.chopin { right: 24px; top: 50%; bottom: auto; left: auto; transform: translateY(-50%); }
   }
 </style>
 <script>if(/[?&]motion=on\b/.test(location.search))document.documentElement.classList.add("motion-on");</script>
@@ -307,6 +330,9 @@
   <div class="drift tree">
     <a class="tree-link" href="tree-of-man/" lang="zh-Hans" aria-label="人树地图: A Map of Tree of Man" title="A Map of Tree of Man">人树地图</a>
   </div>
+  <div class="drift chopin">
+    <a class="chopin-link" href="piano/" aria-label="Chopin's Nocturne in E-flat, Op. 9 No. 2: practise it with a MIDI piano" title="Nocturne Op. 9 No. 2 — practise with your piano"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" aria-hidden="true" focusable="false"> <ellipse cx="50" cy="60" rx="48" ry="58" fill="#EEF0EB" stroke="#1A1C22" stroke-width="1.5"/> <path fill="#1A1C22" d=" M43 90 C41 86 40 82 38 79 C33 78 29 75 28 71 C25 69 23 65 24 61 C21 57 20 51 22 46 C20 39 23 31 29 25 C34 18 44 13 55 13 C64 13 71 15 76 19 C80 21 82 24 80 27 C79 28 78 28 78 29 C80 32 81 36 82 40 C83 42 83 43 82 44 C86 48 90 53 93 57 C93 59 91 60 88 60 C87 61 87 62 87 62 C88 63 88 64 87 65 C86 65.5 86 66 86.5 66.5 C87 67.5 86.5 69 85 69.5 C84 70 84 71 85 72 C86 74 86 76 84 77.5 C81 79 78 79 76 79 L76 82 C79 86 82 89 83 92 C87 95 88 99 86 103 C90 107 92 112 93 118 L19 118 C21 108 30 96 43 90 Z"/> <g fill="none" stroke="#EEF0EB" stroke-linecap="round" stroke-linejoin="round"> <path stroke-width="1.3" d="M78.5 29.5 C73 31 68 35 65.5 41 C63.5 46 64 52 66.5 58 C68 61 70 63 71 66"/> <path stroke-width="1" d="M42 21 C50 17 60 17 68 21"/> <path stroke-width="1" d="M31 40 C34 33 40 28 47 26"/> <path stroke-width="1" d="M30 58 C31 52 34 47 38 44"/> <path stroke-width="1" d="M55 32 C51 36 50 41 52 46"/> <path stroke-width="1" d="M62 98 C67 104 70 110 72 118"/> </g> <path fill="#EEF0EB" d="M41 84.5 C52 83.5 65 82 75 80 L80.5 76 L83 85 C74 88.5 58 90.5 44 90.5 Z"/> </svg> </a>
+  </div>
   <div class="drift hira">
     <a class="hira-link" href="hiragana/" lang="ja" aria-label="ひらがな: learn hiragana by ear and by hand" title="Hiragana — learn to say and write them">ひらがな</a>
   </div>
@@ -325,8 +351,8 @@
 
     // Each label drifts on two periods (seconds). A random point in each cycle gives a
     // random starting position; retry a few times so the labels do not start stacked.
-    var periods = { london: [53, 37], paris: [61, 43], gym: [47, 59], zug: [67, 41], seven: [57, 49], tree: [71, 45], hira: [63, 39] };
-    function kind(el) { return el.classList.contains('paris') ? 'paris' : el.classList.contains('gym') ? 'gym' : el.classList.contains('zug') ? 'zug' : el.classList.contains('seven') ? 'seven' : el.classList.contains('tree') ? 'tree' : el.classList.contains('hira') ? 'hira' : 'london'; }
+    var periods = { london: [53, 37], paris: [61, 43], gym: [47, 59], zug: [67, 41], seven: [57, 49], tree: [71, 45], hira: [63, 39], chopin: [59, 53] };
+    function kind(el) { return el.classList.contains('paris') ? 'paris' : el.classList.contains('gym') ? 'gym' : el.classList.contains('zug') ? 'zug' : el.classList.contains('seven') ? 'seven' : el.classList.contains('tree') ? 'tree' : el.classList.contains('hira') ? 'hira' : el.classList.contains('chopin') ? 'chopin' : 'london'; }
     function where(offset, period) { // position 0..1 for an alternating ease-in-out cycle
       var t = offset % (2 * period), u = t < period ? t / period : 2 - t / period;
       return u * u * (3 - 2 * u);
