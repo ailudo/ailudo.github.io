@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T01:18:51+00:00",
+ "updated": "2026-11-29T01:19:04+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1099,7 +1099,8 @@
    "discipline": "Design & architecture",
    "url": "https://www.grandpalais.fr/fr/programme/girls-adolescence-mode-rebellion",
    "price": "€15 full / €12 reduced (free under 18)",
-   "note": "Organised by MoMu – Museum of Fashion, Antwerp; Galeries 8."
+   "note": "Organised by MoMu – Museum of Fashion, Antwerp; Galeries 8.",
+   "sinophone": "includes"
   },
   {
    "id": "gp-ninagawa",
