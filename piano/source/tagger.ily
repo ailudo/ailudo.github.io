@@ -1,0 +1,96 @@
+%% Tags every note head in the SVG output with machine-readable data:
+%% data-p   MIDI pitch
+%% data-m   onset moment (main part, rational, whole notes)
+%% data-g   grace part of the moment (rational, <= 0)
+%% data-d   duration (rational, whole notes)
+%% data-s   staff id ("upper" / "lower")
+%% data-f   fingering digit from the score (if any)
+%% data-t   1 if this note starts a tie
+%% data-b   bar number
+#(define tag-counter 0)
+
+#(define (art-is? a sym)
+   (if (ly:music? a) (music-is-of-type? a sym)
+       (and (ly:stream-event? a) (memq sym (ly:event-property a 'class '())) #t)))
+#(define (art-prop a sym)
+   (if (ly:music? a) (ly:music-property a sym #f) (ly:event-property a sym #f)))
+
+#(define (find-digit arts)
+   (let loop ((a arts))
+     (cond ((null? a) #f)
+           ((art-is? (car a) 'fingering-event)
+            (art-prop (car a) 'digit))
+           (else (loop (cdr a))))))
+
+#(define (has-tie? arts)
+   (let loop ((a arts))
+     (cond ((null? a) #f)
+           ((art-is? (car a) 'tie-event) #t)
+           (else (loop (cdr a))))))
+
+#(define (orn-name? x)
+   (let ((s (format #f "~a" x)))
+     (or (string-contains s "prall") (string-contains s "trill") (string-contains s "turn") (string-contains s "mordent"))))
+#(define (has-orn? arts)
+   (let loop ((a arts))
+     (cond ((null? a) #f)
+           ((and (art-is? (car a) 'articulation-event) (orn-name? (art-prop (car a) 'articulation-type))) #t)
+           ((art-is? (car a) 'trill-span-event) #t)
+           (else (loop (cdr a))))))
+
+#(define (note-tagger context)
+   (let ((pending-ties '()) (pending-finger #f) (pending-orn #f))
+     (make-engraver
+      (listeners
+       ((tie-event engraver event)
+        (set! pending-ties (cons event pending-ties)))
+       ((articulation-event engraver event)
+        (if (orn-name? (ly:event-property event 'articulation-type)) (set! pending-orn #t)))
+       ((trill-span-event engraver event)
+        (if (eqv? (ly:event-property event 'span-direction) -1) (set! pending-orn #t)))
+       ((fingering-event engraver event)
+        (set! pending-finger (ly:event-property event 'digit #f))))
+      (acknowledgers
+       ((note-head-interface engraver grob source-engraver)
+        (let* ((ev (event-cause grob))
+               (pitch (ly:event-property ev 'pitch #f)))
+          (if (ly:pitch? pitch)
+              (let* ((mom (ly:context-current-moment context))
+                     (main (ly:moment-main mom))
+                     (grace (ly:moment-grace mom))
+                     (dur (ly:event-property ev 'duration #f))
+                     (len (if (ly:duration? dur) (ly:moment-main (ly:duration-length dur)) 0))
+                     (arts (ly:event-property ev 'articulations '()))
+                     (digit (or (find-digit arts) pending-finger))
+                     (tie (or (has-tie? arts) (pair? pending-ties)))
+                     (orn (or (has-orn? arts) pending-orn))
+                     (staff (ly:context-find context 'Staff))
+                     (sid (if staff (ly:context-id staff) ""))
+                     (bar (ly:context-property context 'currentBarNumber 0)))
+                (set! tag-counter (1+ tag-counter))
+                (ly:grob-set-property! grob 'output-attributes
+                  (list (cons 'id (format #f "n~a" tag-counter))
+                        (cons 'class "nh")
+                        (cons 'data-p (number->string (+ 60 (ly:pitch-semitones pitch))))
+                        (cons 'data-m (number->string main))
+                        (cons 'data-g (number->string grace))
+                        (cons 'data-d (number->string len))
+                        (cons 'data-s sid)
+                        (cons 'data-f (if digit (number->string digit) ""))
+                        (cons 'data-t (if tie "1" "0"))
+                        (cons 'data-b (number->string bar))
+                        (cons 'data-o (if orn "1" "0")))))))))
+      ((stop-translation-timestep engraver)
+       (set! pending-ties '())
+       (set! pending-finger #f)
+       (set! pending-orn #f)))))
+
+%% Bar lines get tagged too, so the app knows where each bar starts.
+#(define (bar-tagger context)
+   (make-engraver
+    (acknowledgers
+     ((bar-line-interface engraver grob source-engraver)
+      (let ((bar (ly:context-property context 'currentBarNumber 0))
+            (main (ly:moment-main (ly:context-current-moment context))))
+        (ly:grob-set-property! grob 'output-attributes
+          (list (cons 'class "bl") (cons 'data-b (number->string bar)) (cons 'data-m (number->string main)))))))))
