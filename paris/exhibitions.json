@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:21:22+00:00",
+ "updated": "2026-12-01T01:17:36+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1698,6 +1698,18 @@
    "discipline": "Photography & moving image",
    "url": "https://www.mep-fr.org/event/melissa-shook-daily-self-portraits-1972-1973/",
    "price": "€14 full / €9 reduced online; €13 / €8 at the desk (general MEP entry)"
+  },
+  {
+   "id": "bal-calle",
+   "venue": "bal",
+   "short": "Johanna Calle",
+   "title": "JOHANNA CALLE. PHOTO GRAPHIAS, 2007-2027",
+   "artists": "Johanna Calle",
+   "start": "2027-01-15",
+   "end": "2027-05-23",
+   "admission": "check",
+   "discipline": "Photography & moving image",
+   "url": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027"
   }
  ]
 }
