@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:17:36+00:00",
+ "updated": "2026-12-02T01:20:27+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -615,7 +615,7 @@
    "end": "2027-01-24",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/",
+   "url": "https://www.mam.paris.fr/fr/expositions/exposition-kerry-james-marshall",
    "price": "€17"
   },
   {
@@ -1022,7 +1022,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/"
+   "url": "https://www.mam.paris.fr/fr/expositions/exposition-florian-krewer"
   },
   {
    "id": "mam-duchamp",
@@ -1060,7 +1060,8 @@
    "admission": "free",
    "discipline": "Sculpture & installation",
    "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/visionnaires",
-   "note": "Portraits of eighteen overlooked women sculptors."
+   "note": "Portraits of eighteen overlooked women sculptors.",
+   "price": "Free (included with access to the permanent collections)"
   },
   {
    "id": "ad-look",
