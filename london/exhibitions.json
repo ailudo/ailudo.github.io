@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:44:54+00:00",
+ "updated": "2026-12-03T01:44:36+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -629,6 +629,18 @@
    "admission": "free",
    "discipline": "Photography & moving image",
    "url": "https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/"
+  },
+  {
+   "id": "sp-alechinsky",
+   "venue": "serpentine",
+   "short": "Pierre Alechinsky",
+   "title": "Alechinsky: In Paperland",
+   "artists": "Pierre Alechinsky",
+   "start": "2027-02-11",
+   "end": "2027-04-18",
+   "admission": "free",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/"
   },
   {
    "id": "hw-goldin",
