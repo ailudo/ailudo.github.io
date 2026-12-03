@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:20:27+00:00",
+ "updated": "2026-12-03T01:19:36+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1711,6 +1711,19 @@
    "admission": "check",
    "discipline": "Photography & moving image",
    "url": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027"
+  },
+  {
+   "id": "gu-sanxingdui",
+   "venue": "guimet",
+   "short": "Bronze Age treasures of Sanxingdui and Jinsha",
+   "title": "Trésors de Sanxingdui et Jinsha : une fascinante civilisation chinoise",
+   "artists": "",
+   "start": "2026-11-18",
+   "end": "2027-03-01",
+   "admission": "paid",
+   "price": "€15 (reduced €12)",
+   "discipline": "History & collections",
+   "url": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha-une-fascinante-civilisation-chinoise"
   }
  ]
 }
