@@ -80,6 +80,12 @@ async function load() {
   $('#barTotal').textContent = LAST;
   for (const q of ['#loopA', '#loopB']) { $(q).min = FIRST; $(q).max = LAST; }
   S.data = data; S.steps = data.steps;
+  if (MV.swing) {   // swung quavers: the second quaver of each beat falls at 2/3 of the beat
+    const q = data.secPerWhole / 4;
+    const swing = t => { const x = t / q + 1e-6, beat = Math.floor(x), f = x - beat; return (beat + (f < 0.5 ? f * 4 / 3 : 2 / 3 + (f - 0.5) * 2 / 3)) * q; };
+    S.steps.forEach(st => { st.t = swing(st.t); });
+    Object.values(data.bars).forEach(v => { v[1] = swing(v[1]); });
+  }
   $('#strip').insertAdjacentHTML('afterbegin', svgText);
   S.steps.forEach((st, k) => { if (!(st.b in barFirst)) barFirst[st.b] = k; });
   for (let b = LAST; b >= FIRST; b--) if (!(b in barFirst)) barFirst[b] = barFirst[b + 1] ?? S.steps.length - 1;

@@ -4,6 +4,7 @@ Each piece is a Mutopia Project engraving, licensed CC BY-SA 3.0; the derived SV
 
 - Chopin, Nocturne Op. 9 No. 2 (after G. Schirmer, 1881) in `../nocturne/`
 - Mozart, Sonata facile K. 545, three movements (from an IMSLP source) in `../mozart-k545/`
+- Jingle Bells (James Lord Pierpont, 1857, public domain), a beginner arrangement with jazz chords and swing by Studio AI Ludo, in `../jingle-bells/`; its source is `jingle.ly` here, built with `{"pickup":"0","secPerWhole":2.4,"padTop":17,"fillFingers":true}`
 
 The pages share one player: `../player.js` and `../player.css`. Each piece folder has a small `index.html` made by `make_site.py` from `shell.tpl`, and an `incipit.svg` (the opening bars for the cover on the shelf) made by `incipit.py`.
 

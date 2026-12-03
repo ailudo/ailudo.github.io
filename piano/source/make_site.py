@@ -3,6 +3,11 @@ T = open('/home/claude/piano/site/shell.tpl').read()
 OUT = '/home/claude/piano/site/out'
 SAMPLES = 'Piano samples: Salamander Grand.'
 pieces = [
+  dict(slug='jingle-bells', title='Jingle Bells, with a little swing: practise with MIDI', h1='Jingle Bells, with a little swing', composer='Pierpont',
+       desc="A beginner's Jingle Bells with jazz chords and a swing feel. Practise it with the score, a lit keyboard and a MIDI piano.",
+       credit='Tune by James Lord Pierpont (1857), public domain. Arrangement by Studio AI Ludo, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. ' + SAMPLES,
+       movements=[dict(key='jingle', label='Jingle Bells', file='jingle', swing=True)],
+       src='/home/claude/piano/jingle/out'),
   dict(slug='nocturne', title='Nocturne Op. 9 No. 2: practise with MIDI', h1='Nocturne in E-flat major, Op. 9 No. 2', composer='Chopin',
        desc="Practise Chopin's Nocturne in E-flat major, Op. 9 No. 2 with the real score, a lit keyboard and a MIDI piano.",
        credit='Score from the <a href="https://www.mutopiaproject.org/" target="_blank" rel="noopener">Mutopia Project</a>, after the 1881 Schirmer edition, licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. ' + SAMPLES,

@@ -6,6 +6,8 @@ OPT = json.loads(sys.argv[4]) if len(sys.argv) > 4 else {}
 PICKUP = F(OPT.get('pickup', '1/8'))          # length of the pick-up bar, 0 if none
 W = OPT.get('secPerWhole', 8 * 60 / 132)      # seconds per whole note at the reference tempo
 MARKUP_ORN = OPT.get('markupOrnaments', [[2, 72], [15, 77]])
+PAD_TOP = OPT.get('padTop', 9)
+FILL_FINGERS = OPT.get('fillFingers', False)
 
 notes = []
 for m in re.finditer(r'<g id="(n\d+)" class="nh"([^>]*)>\s*(?:<a[^>]*>\s*)?<g transform="translate\(([-\d.]+), ([-\d.]+)\)">', svg):
@@ -32,6 +34,12 @@ def sec(m, g): return float(m) * W + float(g) * W * GRACE
 for n in notes:
     if PICKUP and n['m'] < PICKUP: n['b'] = 0
 
+if FILL_FINGERS:   # carry each hand's last printed finger for a pitch forward (fixed hand positions)
+    last = {}
+    for n in sorted(notes, key=lambda n: (n['m'], n['g'])):
+        k = (n['h'], n['p'])
+        if n['f']: last[k] = n['f']
+        elif k in last: n['f'] = last[k]
 steps = {}
 for n in notes:
     if n['cont']: continue
@@ -69,7 +77,7 @@ for st in S:
 # crop viewBox to content
 ys = [n['y'] for n in notes]
 xs = [float(x) for x in re.findall(r'translate\(([-\d.]+), [-\d.]+\)', svg)]
-y0, y1 = min(ys) - 9, max(ys) + 6
+y0, y1 = min(ys) - PAD_TOP, max(ys) + 6
 x1 = max(xs) + 6
 svg = re.sub(r'<svg ([^>]*?)width="[^"]*" height="[^"]*" viewBox="[^"]*"',
              lambda mm: f'<svg {mm.group(1)}viewBox="0 {y0:.3f} {x1:.3f} {y1 - y0:.3f}" preserveAspectRatio="xMinYMid meet"', svg, 1)

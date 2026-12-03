@@ -22,3 +22,4 @@ def incipit(svg_path, json_path, upto_bar, out):
 O = '/home/claude/piano/site/out'
 incipit(f'{O}/nocturne/nocturne.svg', f'{O}/nocturne/nocturne.json', 3, f'{O}/nocturne/incipit.svg')
 incipit(f'{O}/mozart-k545/allegro.svg', f'{O}/mozart-k545/allegro.json', 3, f'{O}/mozart-k545/incipit.svg')
+incipit(f'{O}/jingle-bells/jingle.svg', f'{O}/jingle-bells/jingle.json', 3, f'{O}/jingle-bells/incipit.svg')
