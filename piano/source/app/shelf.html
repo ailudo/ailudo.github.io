@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano: practise with a MIDI keyboard</title>
+<meta name="description" content="Practise piano pieces with the real score, a lit keyboard and a MIDI piano that the score waits for. An AI project by Studio AI Ludo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#EEF0EB;--ink:#1A1C22;--night:#161A2E;--night-2:#20253D;--night-3:#2C3252;--rh:#E8B04B;--lh:#6CB6E0;--mist:#9AA3C4;--ivory:#F7F5EE}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--night);color:var(--ivory);font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rh);outline-offset:4px}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:20px 28px}
+.top a{color:var(--mist);text-decoration:none;font-size:14px}
+.top a:hover{color:var(--ivory)}
+#install{font:inherit;font-size:14px;color:var(--night);background:var(--rh);border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+@media (display-mode: standalone){.top > a{visibility:hidden}}
+main{max-width:1080px;margin:0 auto;padding:4vh 28px 40px}
+h1{font-family:Spectral,Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);margin:0;letter-spacing:-.01em}
+.lede{font-size:17px;line-height:1.5;color:var(--mist);max-width:52ch;margin:10px 0 0}
+.lede b{color:var(--ivory);font-weight:400;white-space:nowrap}
+.shelf{display:flex;flex-wrap:wrap;gap:40px 36px;margin-top:6vh;padding-bottom:22px;border-bottom:3px solid var(--night-3);align-items:flex-end}
+.sheet{display:block;width:260px;aspect-ratio:3/4;background:var(--paper);color:var(--ink);text-decoration:none;position:relative;
+  box-shadow:0 1px 0 rgba(255,255,255,.15) inset,0 14px 30px -12px rgba(0,0,0,.6);transition:transform .25s ease,box-shadow .25s ease}
+.sheet::before{content:"";position:absolute;inset:11px;border:1px solid #1A1C22;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 3.6px #1A1C22;pointer-events:none}
+.sheet:hover{transform:translateY(-6px);box-shadow:0 26px 40px -16px rgba(0,0,0,.7)}
+.cover{position:absolute;inset:26px 22px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;font-family:Spectral,Georgia,serif}
+.composer{font-style:italic;font-size:15px;margin-top:8px}
+.title{font-size:36px;line-height:1.05;margin:14px 0 6px}
+.sub{font-size:14px;line-height:1.35}
+.cover img{width:100%;height:84px;object-fit:contain;margin:auto 0 0}
+.parts{font-size:13px;font-style:italic;margin-top:12px;color:#4a4e5c}
+.hand{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 2px}
+footer{font-size:12px;color:#6f7697;margin-top:28px;line-height:1.6}
+@media (prefers-reduced-motion:reduce){.sheet{transition:none}.sheet:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="top"><a href="../">Studio AI Ludo</a><button id="install" type="button" hidden>Install as an app</button></div>
+<main>
+  <h1>Piano</h1>
+  <p class="lede">Pick a piece and connect a MIDI keyboard. The score waits while you find each chord, and the keys light up in <b><span class="hand" style="background:var(--rh)"></span>gold</b> for the right hand and <b><span class="hand" style="background:var(--lh)"></span>blue</b> for the left.</p>
+  <div class="shelf">
+    <a class="sheet" href="jingle-bells/" aria-label="Jingle Bells, with a little swing, for beginners">
+      <div class="cover">
+        <div class="composer">James Lord Pierpont</div>
+        <div class="title">Jingle Bells</div>
+        <div class="sub">in C major<br>with a little swing</div>
+        <img src="jingle-bells/incipit.svg" alt="">
+        <div class="parts">For beginners</div>
+      </div>
+    </a>
+    <a class="sheet" href="nocturne/" aria-label="Chopin, Nocturne in E-flat major, Op. 9 No. 2">
+      <div class="cover">
+        <div class="composer">Frédéric Chopin</div>
+        <div class="title">Nocturne</div>
+        <div class="sub">in E-flat major<br>Op. 9 No. 2</div>
+        <img src="nocturne/incipit.svg" alt="">
+        <div class="parts">Andante</div>
+      </div>
+    </a>
+    <a class="sheet" href="mozart-k545/" aria-label="Mozart, Sonata facile in C major, K. 545">
+      <div class="cover">
+        <div class="composer">Wolfgang Amadeus Mozart</div>
+        <div class="title">Sonata facile</div>
+        <div class="sub">in C major<br>K. 545</div>
+        <img src="mozart-k545/incipit.svg" alt="">
+        <div class="parts">Allegro, Andante, Rondo</div>
+      </div>
+    </a>
+  </div>
+  <footer>Use Chrome, Edge or Firefox on a laptop, with your piano connected by USB or Bluetooth MIDI. In Chrome or Edge you can install Piano as an app: it gets its own window and Dock icon, and works offline. Chopin and Mozart scores from the <a href="https://www.mutopiaproject.org/" target="_blank" rel="noopener">Mutopia Project</a>; Jingle Bells arranged by Studio AI Ludo. All licensed CC BY-SA 3.0. An AI project by <a href="../">Studio AI Ludo</a>.</footer>
+</main>
+<script>
+let deferred = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; document.getElementById('install').hidden = false; });
+document.getElementById('install').addEventListener('click', async () => {
+  if (!deferred) return; deferred.prompt(); await deferred.userChoice; deferred = null; document.getElementById('install').hidden = true;
+});
+addEventListener('appinstalled', () => { document.getElementById('install').hidden = true; });
+</script>
+</body>
+</html>

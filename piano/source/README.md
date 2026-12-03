@@ -28,3 +28,10 @@ Rebuild:
 
     lilypond -dbackend=svg -dno-point-and-click -o strip build.ly
     python3 build_data.py strip.svg ../nocturne/nocturne.svg ../nocturne/nocturne.json
+
+## The Mac app
+
+`/piano` is an installable web app: `manifest.webmanifest`, icons in `../icons/`, and `../sw.js`, which keeps every
+page, score and (once fetched) the piano samples and fonts available offline. After changing pages or adding a piece,
+run `make_site.py`, copy `shelf.html` to the output's `index.html`, then run `app/pwa.py`: it adds the app links to
+every page and rewrites `sw.js` with the new file list and a new version, so installed apps pick up the change.

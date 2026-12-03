@@ -17,6 +17,8 @@ a{color:inherit}
 .top{display:flex;justify-content:space-between;align-items:baseline;padding:20px 28px}
 .top a{color:var(--mist);text-decoration:none;font-size:14px}
 .top a:hover{color:var(--ivory)}
+#install{font:inherit;font-size:14px;color:var(--night);background:var(--rh);border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+@media (display-mode: standalone){.top > a{visibility:hidden}}
 main{max-width:1080px;margin:0 auto;padding:4vh 28px 40px}
 h1{font-family:Spectral,Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);margin:0;letter-spacing:-.01em}
 .lede{font-size:17px;line-height:1.5;color:var(--mist);max-width:52ch;margin:10px 0 0}
@@ -36,9 +38,14 @@ h1{font-family:Spectral,Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,6
 footer{font-size:12px;color:#6f7697;margin-top:28px;line-height:1.6}
 @media (prefers-reduced-motion:reduce){.sheet{transition:none}.sheet:hover{transform:none}}
 </style>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#161A2E">
+<link rel="icon" type="image/png" href="./icons/favicon-64.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {}));</script>
 </head>
 <body>
-<div class="top"><a href="../">Studio AI Ludo</a></div>
+<div class="top"><a href="../">Studio AI Ludo</a><button id="install" type="button" hidden>Install as an app</button></div>
 <main>
   <h1>Piano</h1>
   <p class="lede">Pick a piece and connect a MIDI keyboard. The score waits while you find each chord, and the keys light up in <b><span class="hand" style="background:var(--rh)"></span>gold</b> for the right hand and <b><span class="hand" style="background:var(--lh)"></span>blue</b> for the left.</p>
@@ -71,7 +78,15 @@ footer{font-size:12px;color:#6f7697;margin-top:28px;line-height:1.6}
       </div>
     </a>
   </div>
-  <footer>Use Chrome, Edge or Firefox on a laptop, with your piano connected by USB or Bluetooth MIDI. Chopin and Mozart scores from the <a href="https://www.mutopiaproject.org/" target="_blank" rel="noopener">Mutopia Project</a>; Jingle Bells arranged by Studio AI Ludo. All licensed CC BY-SA 3.0. An AI project by <a href="../">Studio AI Ludo</a>.</footer>
+  <footer>Use Chrome, Edge or Firefox on a laptop, with your piano connected by USB or Bluetooth MIDI. In Chrome or Edge you can install Piano as an app: it gets its own window and Dock icon, and works offline. Chopin and Mozart scores from the <a href="https://www.mutopiaproject.org/" target="_blank" rel="noopener">Mutopia Project</a>; Jingle Bells arranged by Studio AI Ludo. All licensed CC BY-SA 3.0. An AI project by <a href="../">Studio AI Ludo</a>.</footer>
 </main>
+<script>
+let deferred = null;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; document.getElementById('install').hidden = false; });
+document.getElementById('install').addEventListener('click', async () => {
+  if (!deferred) return; deferred.prompt(); await deferred.userChoice; deferred = null; document.getElementById('install').hidden = true;
+});
+addEventListener('appinstalled', () => { document.getElementById('install').hidden = true; });
+</script>
 </body>
 </html>
