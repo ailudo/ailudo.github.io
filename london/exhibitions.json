@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:44:18+00:00",
+ "updated": "2026-12-05T01:44:12+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1588,6 +1588,19 @@
    "admission": "check",
    "discipline": "Painting & works on paper",
    "url": "https://www.npg.org.uk/whatson/exhibitions/2027/peter-blake-pop-art-life"
+  },
+  {
+   "id": "ica-currents",
+   "venue": "ica",
+   "short": "Emerging London-based Artists",
+   "title": "CURRENTS",
+   "artists": "Claudia Williams, Ana Viktoria Dzinic, Louis Morlæ, Ruoru Mou, Existers and others",
+   "start": "2027-01-15",
+   "end": "2027-03-28",
+   "admission": "paid",
+   "price": "£7.50 (£5 concessions)",
+   "discipline": "Group shows",
+   "url": "https://www.ica.art/exhibitions/currents"
   }
  ]
 }
