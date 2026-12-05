@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:19:02+00:00",
+ "updated": "2026-12-05T01:18:02+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -615,7 +615,7 @@
    "end": "2027-01-24",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-kerry-james-marshall",
+   "url": "https://www.mam.paris.fr/",
    "price": "€17"
   },
   {
@@ -1009,7 +1009,7 @@
    "end": "2027-01-24",
    "admission": "paid",
    "discipline": "Sculpture & installation",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-simone-fattal",
+   "url": "https://www.mam.paris.fr/",
    "price": "up to €17"
   },
   {
@@ -1022,7 +1022,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-florian-krewer"
+   "url": "https://www.mam.paris.fr/"
   },
   {
    "id": "mam-duchamp",
@@ -1179,7 +1179,7 @@
    "end": "2027-01-10",
    "admission": "free",
    "discipline": "Sculpture & installation",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-lubaina-himid",
+   "url": "https://www.mam.paris.fr/",
    "note": "Free entry to the museum collections."
   },
   {
@@ -1298,7 +1298,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": null,
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-mariella-simoni",
+   "url": "https://www.mam.paris.fr/",
    "note": "Page only states free entry to the collections."
   },
   {
@@ -1311,7 +1311,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-daniel-dezeuze",
+   "url": "https://www.mam.paris.fr/",
    "note": "Page only states free entry to the collections."
   },
   {
@@ -1324,7 +1324,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-stephane-bordarier",
+   "url": "https://www.mam.paris.fr/",
    "note": "Page only states free entry to the collections."
   },
   {
@@ -1337,7 +1337,7 @@
    "end": "2027-01-04",
    "admission": "free",
    "discipline": "Photography & moving image",
-   "url": "https://www.mam.paris.fr/fr/expositions/exposition-jean-francois-bauret",
+   "url": "https://www.mam.paris.fr/",
    "note": "Page only states free entry to the collections."
   },
   {
@@ -1711,6 +1711,20 @@
    "admission": "check",
    "discipline": "Photography & moving image",
    "url": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027"
+  },
+  {
+   "id": "ce-madesheng",
+   "venue": "cernuschi",
+   "short": "Ma Desheng",
+   "title": "Ma Desheng. Commencements",
+   "artists": "Ma Desheng",
+   "start": "2026-12-15",
+   "end": "2027-03-07",
+   "admission": "check",
+   "discipline": "Painting & works on paper",
+   "sinophone": "lead",
+   "note": "A display within the museum.",
+   "url": "https://www.cernuschi.paris.fr/"
   }
  ]
 }
