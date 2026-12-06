@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:18:02+00:00",
+ "updated": "2026-12-06T01:18:31+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -337,7 +337,7 @@
    "id": "l-zurb",
    "venue": "louvre",
    "short": "Francisco de Zurbarán",
-   "title": "Zurbarán 1598-1664",
+   "title": "Zurbarán (1598-1664)",
    "artists": "Francisco de Zurbarán",
    "start": "2026-10-07",
    "end": "2027-01-25",
@@ -615,7 +615,7 @@
    "end": "2027-01-24",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.mam.paris.fr/",
+   "url": "https://www.parismusees.paris.fr/fr/exposition/kerry-james-marshall",
    "price": "€17"
   },
   {
@@ -942,9 +942,10 @@
    "artists": "",
    "start": "2026-11-20",
    "end": "2027-04-04",
-   "admission": "check",
+   "admission": "paid",
    "discipline": "History & collections",
-   "url": "https://parismusees.paris.fr/en/exposition/korea"
+   "url": "https://parismusees.paris.fr/en/exposition/korea",
+   "price": "€0–12 (booking required)"
   },
   {
    "id": "l-affin",
@@ -1009,7 +1010,7 @@
    "end": "2027-01-24",
    "admission": "paid",
    "discipline": "Sculpture & installation",
-   "url": "https://www.mam.paris.fr/",
+   "url": "https://www.parismusees.paris.fr/fr/exposition/simone-fattal",
    "price": "up to €17"
   },
   {
@@ -1034,7 +1035,7 @@
    "end": "2027-02-07",
    "admission": "free",
    "discipline": "Group shows",
-   "url": "https://www.mam.paris.fr/"
+   "url": "https://www.parismusees.paris.fr/fr/exposition/prix-marcel-duchamp-2026"
   },
   {
    "id": "pi-cahiers",
