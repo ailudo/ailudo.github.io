@@ -1,13 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Saturday, December 5, 2026.">
+<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Sunday, December 6, 2026.">
 <style>
 :root{--color-fg:#1d1d1f;--color-fg-muted:#6e6e73;--color-bg:#fff;--color-panel:#f5f5f7;--color-border-line:rgba(0,0,0,.12);--color-bad:#ff453a}
 @media (prefers-color-scheme:dark){:root{--color-fg:#f5f5f7;--color-fg-muted:#a1a1a6;--color-bg:#000;--color-panel:#1c1c1e;--color-border-line:rgba(255,255,255,.16)}}
 html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
 #dash-root{padding:0 clamp(8px,1.6vw,20px)}
-
-
 
 #dash-root { --dash-gutter: clamp(8px, 1.6vw, 20px); }
 .m7 {
@@ -78,13 +76,13 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
 .m7 .counting .real { display: none; }
 .m7 .big { font-size: clamp(4rem, 10cqi, 7.4rem); font-weight: 700; letter-spacing: -.05em; line-height: 1; margin-top: 1.1rem; font-variant-numeric: tabular-nums; }
 .m7 .big.long { font-size: clamp(3rem, 6.2cqi, 5.4rem); }
-.m7 [data-id=miners] { --g: linear-gradient(100deg, #ffd60a,#ff9f0a); --e: #ffb340; }
-.m7 [data-id=jobs] { --g: linear-gradient(100deg, #ff9f0a,#ff453a); --e: #d9480f; }
-.m7 [data-id=quake] { --g: linear-gradient(100deg, #c2e9fb,#7fb2ff); --e: #7fb2ff; }
-.m7 [data-id=sucker] { --g: linear-gradient(100deg, #1a9bb0,#5e5ce6); --e: #1a9bb0; }
-.m7 [data-id=japan] { --g: linear-gradient(100deg, #ff6482,#bf5af2); --e: #ff6482; }
-.m7 [data-id=nvidia] { --g: linear-gradient(100deg, #ff375f,#ff9f0a); --e: #e0244a; }
-.m7 [data-id=basel] { --g: linear-gradient(100deg, #ffd60a,#ff6482); --e: #ffd60a; }
+.m7 [data-id=channel] { --g: linear-gradient(100deg, #c2e9fb,#7fb2ff); --e: #7fb2ff; }
+.m7 [data-id=bitcoin] { --g: linear-gradient(100deg, #ffb340,#ff453a); --e: #d9480f; }
+.m7 [data-id=hormuz] { --g: linear-gradient(100deg, #ffd60a,#ff6b2c); --e: #ff9f0a; }
+.m7 [data-id=birds] { --g: linear-gradient(100deg, #1a9bb0,#5e5ce6); --e: #1a9bb0; }
+.m7 [data-id=forthood] { --g: linear-gradient(100deg, #e5e5ea,#a1a1a6); --e: #a1a1a6; }
+.m7 [data-id=outlook] { --g: linear-gradient(100deg, #0a84ff,#5e5ce6); --e: #0066cc; }
+.m7 [data-id=ban] { --g: linear-gradient(100deg, #e9c48a,#ffd60a); --e: #e9c48a; }
 .m7 .credit { text-align: center; font-size: 12px; color: var(--color-fg-muted); padding: 1rem 1rem 3rem; }
 .m7 [data-dash-source-state=empty] { color: transparent; }
 .m7 .fail { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 12rem; color: var(--sub); font-size: 13px; }
@@ -107,110 +105,110 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
     <div class="mdate" data-source="edition" data-field="label" data-row="0">—</div>
   </header>
   <div class="deck" id="deck">
-    <section class="card dark" id="s-miners" data-id="miners" data-tone="light">
+    <section class="card dark" id="s-channel" data-id="channel" data-tone="solemn">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=miners">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=miners">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=miners">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=miners">—</p>
-        <div class="big grad"><span>£</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=mi-amt">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=mi-amt"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=mi-amt">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=miners">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=miners">—</p>
-        <div class="stats"><div><div class="v"><span>£</span><span data-source="facts" data-field="value" data-where="id=mi-wk">—</span><span data-source="facts" data-field="unit" data-where="id=mi-wk"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=mi-wk">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=mi-mem">—</span><span data-source="facts" data-field="unit" data-where="id=mi-mem"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=mi-mem">—</div></div></div>
-        <div class="ctas"><a data-href="miners:1">Read at <span data-source="stories" data-field="src1" data-where="id=miners">—</span></a><a data-href="miners:2">Read at <span data-source="stories" data-field="src2" data-where="id=miners">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=channel">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=channel">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=channel">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=channel">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ch-arr">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ch-arr"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=ch-arr">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=channel">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=channel">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ch-dead">—</span><span data-source="facts" data-field="unit" data-where="id=ch-dead"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ch-dead">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ch-ytd">—</span><span data-source="facts" data-field="unit" data-where="id=ch-ytd"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ch-ytd">—</div></div></div>
+        <div class="ctas"><a data-href="channel:1">Read at <span data-source="stories" data-field="src1" data-where="id=channel">—</span></a><a data-href="channel:2">Read at <span data-source="stories" data-field="src2" data-where="id=channel">—</span></a></div>
       </div>
-      <div class="art" id="art-miners" data-source="facts"></div>
+      <div class="art" id="art-channel" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-jobs" data-id="jobs" data-tone="urgent">
+    <section class="card light" id="s-bitcoin" data-id="bitcoin" data-tone="urgent">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=jobs">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=jobs">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=jobs">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=jobs">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=jb-n">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=jb-n"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=jb-n">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=jobs">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=jobs">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=jb-fc">—</span><span data-source="facts" data-field="unit" data-where="id=jb-fc"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=jb-fc">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=jb-ur">—</span><span data-source="facts" data-field="unit" data-where="id=jb-ur"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=jb-ur">—</div></div></div>
-        <div class="ctas"><a data-href="jobs:1">Read at <span data-source="stories" data-field="src1" data-where="id=jobs">—</span></a><a data-href="jobs:2">Read at <span data-source="stories" data-field="src2" data-where="id=jobs">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=bitcoin">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=bitcoin">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=bitcoin">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=bitcoin">—</p>
+        <div class="big grad long"><span>$</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bt-px">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bt-px"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=bt-px">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=bitcoin">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=bitcoin">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bt-drop">—</span><span data-source="facts" data-field="unit" data-where="id=bt-drop"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bt-drop">—</div></div><div><div class="v"><span>$</span><span data-source="facts" data-field="value" data-where="id=bt-ath">—</span><span data-source="facts" data-field="unit" data-where="id=bt-ath"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bt-ath">—</div></div></div>
+        <div class="ctas"><a data-href="bitcoin:1">Read at <span data-source="stories" data-field="src1" data-where="id=bitcoin">—</span></a><a data-href="bitcoin:2">Read at <span data-source="stories" data-field="src2" data-where="id=bitcoin">—</span></a></div>
       </div>
-      <div class="art" id="art-jobs" data-source="facts"></div>
+      <div class="art" id="art-bitcoin" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-quake" data-id="quake" data-tone="solemn">
+    <section class="card dark" id="s-hormuz" data-id="hormuz" data-tone="urgent">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=quake">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=quake">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=quake">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=quake">—</p>
-        <div class="big grad long"><span>$</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=vq-cost">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=vq-cost"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=vq-cost">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=quake">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=quake">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=vq-rebuild">—</span><span data-source="facts" data-field="unit" data-where="id=vq-rebuild"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=vq-rebuild">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=vq-repair">—</span><span data-source="facts" data-field="unit" data-where="id=vq-repair"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=vq-repair">—</div></div></div>
-        <div class="ctas"><a data-href="quake:1">Read at <span data-source="stories" data-field="src1" data-where="id=quake">—</span></a><a data-href="quake:2">Read at <span data-source="stories" data-field="src2" data-where="id=quake">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=hormuz">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=hormuz">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=hormuz">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=hormuz">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=hz-n">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=hz-n"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=hz-n">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=hormuz">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=hormuz">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=hz-sat">—</span><span data-source="facts" data-field="unit" data-where="id=hz-sat"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=hz-sat">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=hz-fri">—</span><span data-source="facts" data-field="unit" data-where="id=hz-fri"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=hz-fri">—</div></div></div>
+        <div class="ctas"><a data-href="hormuz:1">Read at <span data-source="stories" data-field="src1" data-where="id=hormuz">—</span></a><a data-href="hormuz:2">Read at <span data-source="stories" data-field="src2" data-where="id=hormuz">—</span></a></div>
       </div>
-      <div class="art" id="art-quake" data-source="facts"></div>
+      <div class="art" id="art-hormuz" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-sucker" data-id="sucker" data-tone="wonder">
+    <section class="card light" id="s-birds" data-id="birds" data-tone="wonder">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=sucker">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=sucker">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=sucker">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=sucker">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=su-age">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=su-age"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=su-age">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=sucker">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=sucker">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-old">—</span><span data-source="facts" data-field="unit" data-where="id=su-old"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-old">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-90">—</span><span data-source="facts" data-field="unit" data-where="id=su-90"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-90">—</div></div></div>
-        <div class="ctas"><a data-href="sucker:1">Read at <span data-source="stories" data-field="src1" data-where="id=sucker">—</span></a><a data-href="sucker:2">Read at <span data-source="stories" data-field="src2" data-where="id=sucker">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=birds">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=birds">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=birds">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=birds">—</p>
+        <div class="big grad long"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bd-age">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bd-age"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=bd-age">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=birds">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=birds">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bd-len">—</span><span data-source="facts" data-field="unit" data-where="id=bd-len"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bd-len">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bd-w1">—</span><span data-source="facts" data-field="unit" data-where="id=bd-w1"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bd-w1">—</div></div></div>
+        <div class="ctas"><a data-href="birds:1">Read at <span data-source="stories" data-field="src1" data-where="id=birds">—</span></a><a data-href="birds:2">Read at <span data-source="stories" data-field="src2" data-where="id=birds">—</span></a></div>
       </div>
-      <div class="art" id="art-sucker" data-source="facts"></div>
+      <div class="art" id="art-birds" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-japan" data-id="japan" data-tone="light">
+    <section class="card dark" id="s-forthood" data-id="forthood" data-tone="solemn">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=japan">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=japan">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=japan">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=japan">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=jp-hc">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=jp-hc"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=jp-hc">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=japan">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=japan">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=jp-wed">—</span><span data-source="facts" data-field="unit" data-where="id=jp-wed"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=jp-wed">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=jp-hcn">—</span><span data-source="facts" data-field="unit" data-where="id=jp-hcn"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=jp-hcn">—</div></div></div>
-        <div class="ctas"><a data-href="japan:1">Read at <span data-source="stories" data-field="src1" data-where="id=japan">—</span></a><a data-href="japan:2">Read at <span data-source="stories" data-field="src2" data-where="id=japan">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=forthood">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=forthood">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=forthood">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=forthood">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=fh-gap">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=fh-gap"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=fh-gap">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=forthood">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=forthood">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=fh-killed">—</span><span data-source="facts" data-field="unit" data-where="id=fh-killed"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=fh-killed">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=fh-squad">—</span><span data-source="facts" data-field="unit" data-where="id=fh-squad"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=fh-squad">—</div></div></div>
+        <div class="ctas"><a data-href="forthood:1">Read at <span data-source="stories" data-field="src1" data-where="id=forthood">—</span></a><a data-href="forthood:2">Read at <span data-source="stories" data-field="src2" data-where="id=forthood">—</span></a></div>
       </div>
-      <div class="art" id="art-japan" data-source="facts"></div>
+      <div class="art" id="art-forthood" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-nvidia" data-id="nvidia" data-tone="urgent">
+    <section class="card light" id="s-outlook" data-id="outlook" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=nvidia">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=nvidia">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=nvidia">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=nvidia">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=nv-drop">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=nv-drop"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=nv-drop">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=nvidia">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=nvidia">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=nv-typ">—</span><span data-source="facts" data-field="unit" data-where="id=nv-typ"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=nv-typ">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=nv-ndx">—</span><span data-source="facts" data-field="unit" data-where="id=nv-ndx"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=nv-ndx">—</div></div></div>
-        <div class="ctas"><a data-href="nvidia:1">Read at <span data-source="stories" data-field="src1" data-where="id=nvidia">—</span></a><a data-href="nvidia:2">Read at <span data-source="stories" data-field="src2" data-where="id=nvidia">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=outlook">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=outlook">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=outlook">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=outlook">—</p>
+        <div class="big grad"><span>$</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ms-cost">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ms-cost"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=ms-cost">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=outlook">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=outlook">—</p>
+        <div class="stats"><div><div class="v"><span>$</span><span data-source="facts" data-field="value" data-where="id=ms-low">—</span><span data-source="facts" data-field="unit" data-where="id=ms-low"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ms-low">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ms-g">—</span><span data-source="facts" data-field="unit" data-where="id=ms-g"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ms-g">—</div></div></div>
+        <div class="ctas"><a data-href="outlook:1">Read at <span data-source="stories" data-field="src1" data-where="id=outlook">—</span></a><a data-href="outlook:2">Read at <span data-source="stories" data-field="src2" data-where="id=outlook">—</span></a></div>
       </div>
-      <div class="art" id="art-nvidia" data-source="facts"></div>
+      <div class="art" id="art-outlook" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-basel" data-id="basel" data-tone="light">
+    <section class="card dark" id="s-ban" data-id="ban" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=basel">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=basel">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=basel">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=basel">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ab-n">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ab-n"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=ab-n">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=basel">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=basel">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ab-ly">—</span><span data-source="facts" data-field="unit" data-where="id=ab-ly"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ab-ly">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ab-fp">—</span><span data-source="facts" data-field="unit" data-where="id=ab-fp"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ab-fp">—</div></div></div>
-        <div class="ctas"><a data-href="basel:1">Read at <span data-source="stories" data-field="src1" data-where="id=basel">—</span></a><a data-href="basel:2">Read at <span data-source="stories" data-field="src2" data-where="id=basel">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=ban">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=ban">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=ban">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=ban">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bn-yrs">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bn-yrs"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=bn-yrs">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=ban">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=ban">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bn-end">—</span><span data-source="facts" data-field="unit" data-where="id=bn-end"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bn-end">—</div></div><div><div class="v"><span>€</span><span data-source="facts" data-field="value" data-where="id=bn-p3">—</span><span data-source="facts" data-field="unit" data-where="id=bn-p3"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bn-p3">—</div></div></div>
+        <div class="ctas"><a data-href="ban:1">Read at <span data-source="stories" data-field="src1" data-where="id=ban">—</span></a><a data-href="ban:2">Read at <span data-source="stories" data-field="src2" data-where="id=ban">—</span></a></div>
       </div>
-      <div class="art" id="art-basel" data-source="facts"></div>
+      <div class="art" id="art-ban" data-source="facts"></div>
     </section>
   </div>
   <div class="credit"><span data-source="edition" data-field="edition" data-row="0">—</span>. Figures and summaries from the outlets linked on each card; BBC News could not be read. Illustrations are not to scale unless stated.</div>
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script>window.__SEVEN={"stories": [{"order": 1, "id": "miners", "section": "Britain", "weight": 3, "tone": "light", "hero": "mi-amt", "headline": "Former miners win the last £1.2bn of their pension surplus.", "hook": "Pits closed, pensions rising.", "dek": "The Treasury will hand the final £1.2bn held in the Mineworkers’ Pension Scheme’s guarantor fund to the scheme, the Chancellor, John Healey, said on Thursday. Pensions will rise by about £18 a week from April 2027, with the extra backdated to November 2024. Since coal was privatised in 1994, the government had taken half of any surplus in return for guaranteeing the pensions; the Budget ended that deal.", "so_what": "More than 100,000 former mineworkers and their families are covered, and the government guarantee stays in place.", "src1": "GOV.UK", "url1": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer", "src2": "AOL / Mirror", "url2": "https://www.aol.co.uk/articles/pensions-rise-miners-major-step-175530000.html"}, {"order": 2, "id": "jobs", "section": "Economy", "weight": 2, "tone": "urgent", "hero": "jb-n", "headline": "America lost 6,000 jobs in November as hiring stalled.", "hook": "Hiring falls, rates rise.", "dek": "US employers shed 6,000 jobs last month, the Bureau of Labor Statistics said on Friday, where economists had expected a gain of 86,000. September and October were revised down by a combined 78,000. Unemployment slipped to 4%, largely because fewer people were looking for work, and pay rose 3% on a year earlier while prices rose 3.8%.", "so_what": "Futures markets still put the odds of a Federal Reserve rate rise next week above 90%.", "src1": "ABC News", "url1": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982", "src2": "Deseret News", "url2": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"}, {"order": 3, "id": "quake", "section": "World", "weight": 2, "tone": "solemn", "hero": "vq-cost", "headline": "Venezuela’s earthquake rebuild will cost nearly $22bn, the UN says.", "hook": "Twin quakes, one bill.", "dek": "Recovering from the two earthquakes that struck Venezuela’s northern coast on 24 June will cost about $21.95bn, according to an assessment the UN released on Thursday. Housing accounts for about $17bn of it: some 91,000 homes must be rebuilt or restored and another 500,000 repaired. The quakes killed at least 6,500 people, by the government’s count.", "so_what": "The UN calls the figure a technical benchmark, not money that has been pledged.", "src1": "ThePrint (Reuters)", "url1": "https://theprint.in/world/venezuela-puts-quake-recovery-bill-at-21-95-billion-un-says/3117083/", "src2": "Devdiscourse (Reuters)", "url2": "https://www.devdiscourse.com/article/international/4016094-venezuela-puts-quake-recovery-bill-at-2195-billion-un-says"}, {"order": 4, "id": "sucker", "section": "Science", "weight": 2, "tone": "wonder", "hero": "su-age", "headline": "A river fish in Montana can live to 130, scientists find.", "hook": "Old fish, missing young.", "dek": "Blue suckers in the upper Missouri River can live about 130 years, more than three times the previous estimate of around 40, researchers report in Communications Biology. The team counted yearly growth rings in the fish’s tiny ear stones and checked them against carbon left in the water by mid-century bomb tests. More than 60% of the fish they studied were over 90.", "so_what": "Young blue suckers are now scarce: few new generations have taken hold since dams went in.", "src1": "ScienceDaily", "url1": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm", "src2": "EurekAlert", "url2": "https://www.eurekalert.org/news-releases/1152855"}, {"order": 5, "id": "japan", "section": "Society", "weight": 2, "tone": "light", "hero": "jp-hc", "headline": "A Japanese court recognises a same-sex marriage made in France.", "hook": "Court yes, government no.", "dek": "A family court in Amagasaki, near Osaka, has ruled that a Japanese woman’s 2018 marriage in France to her French wife is valid in Japan, and ordered the city to accept it; the couple’s lawyers say it is the first such ruling. The judge cited growing public acceptance. The government’s chief spokesman replied that the law does not anticipate same-sex marriage, and the city may appeal.", "so_what": "Japan is the only G7 country without same-sex marriage; the Supreme Court is expected to review six cases.", "src1": "NBC News", "url1": "https://www.nbcnews.com/world/japan/japan-court-ruling-recognises-overseas-sex-marriage-landmark-ruling-rcna612795", "src2": "Japan Today", "url2": "https://japantoday.com/category/national/japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say"}, {"order": 6, "id": "nvidia", "section": "Business", "weight": 1, "tone": "urgent", "hero": "nv-drop", "headline": "Nvidia shares slide on a report of a delayed filing.", "hook": "Earnings out, paperwork late.", "dek": "Nvidia’s shares fell nearly 8% on Friday after Semafor reported that the chipmaker was expected to delay its quarterly 10-Q filing, a sworn report it usually files on the day it announces results. No reason was given. A Wall Street Journal report that OpenAI was missing internal revenue targets dragged other chip stocks down with it.", "so_what": "The Nasdaq closed 2.37% lower; the jobs report added to the gloom.", "src1": "CNBC", "url1": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html", "src2": "GuruFocus", "url2": "https://www.gurufocus.com/news/9240221/why-nvidia-nvda-stock-is-falling-today-ai-selloff-on-openai-revenue-report"}, {"order": 7, "id": "basel", "section": "Culture", "weight": 1, "tone": "light", "hero": "ab-n", "headline": "Art Basel shrinks its Miami Beach fair, but a Picasso still fetches $12m.", "hook": "Smaller fair, big cheques.", "dek": "Art Basel’s Miami Beach fair, open to the public until Sunday, has cut its main galleries section from 226 dealers to 204 and its floor space by about 12% on last year. Sales at the top held up: Hauser & Wirth reported selling a Picasso for $12m and David Zwirner a Cecily Brown for $5.8m. Prices are as reported by the galleries.", "so_what": "Dealers describe steady optimism as the fair closes a year of recovery for the art market.", "src1": "The Art Newspaper", "url1": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market", "src2": "The Art Newspaper", "url2": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"}], "facts": [{"id": "mi-amt", "story": "miners", "value": 1.2, "unit": "bn", "label": "moved to the miners’ pension scheme"}, {"id": "mi-wk", "story": "miners", "value": 18, "unit": "a week", "label": "pension rise from April 2027, about"}, {"id": "mi-mem", "story": "miners", "value": 100000, "unit": "", "label": "former mineworkers and families covered, more than"}, {"id": "mi-share", "story": "miners", "value": 50, "unit": "%", "label": "share of surpluses the government took after 1994"}, {"id": "mi-yr", "story": "miners", "value": 1994, "unit": "year", "label": "year British Coal was privatised"}, {"id": "mi-prev", "story": "miners", "value": 1.5, "unit": "bn", "label": "released in a separate 2024 transfer"}, {"id": "mi-prevpct", "story": "miners", "value": 32, "unit": "%", "label": "pension rise from the 2024 transfer"}, {"id": "jb-n", "story": "jobs", "value": -6000, "unit": "jobs", "label": "change in US payrolls, November"}, {"id": "jb-fc", "story": "jobs", "value": 86000, "unit": "", "label": "jobs economists expected"}, {"id": "jb-sep", "story": "jobs", "value": 3000, "unit": "", "label": "jobs added in September, revised"}, {"id": "jb-oct", "story": "jobs", "value": 144000, "unit": "", "label": "jobs added in October, revised"}, {"id": "jb-rev", "story": "jobs", "value": 78000, "unit": "", "label": "jobs cut from September and October by revisions"}, {"id": "jb-ur", "story": "jobs", "value": 4, "unit": "%", "label": "unemployment rate"}, {"id": "jb-wage", "story": "jobs", "value": 3, "unit": "%", "label": "pay growth on a year earlier"}, {"id": "jb-inf", "story": "jobs", "value": 3.8, "unit": "%", "label": "annual inflation, October"}, {"id": "jb-hike", "story": "jobs", "value": 91.5, "unit": "%", "label": "market odds of a quarter-point Fed rate rise"}, {"id": "vq-cost", "story": "quake", "value": 21.95, "unit": "bn", "label": "recovery bill, by the UN’s assessment"}, {"id": "vq-house", "story": "quake", "value": 17, "unit": "bn", "label": "of it for housing"}, {"id": "vq-hpct", "story": "quake", "value": 77, "unit": "%", "label": "housing share of the bill"}, {"id": "vq-rebuild", "story": "quake", "value": 91000, "unit": "", "label": "homes to rebuild or restore"}, {"id": "vq-repair", "story": "quake", "value": 500000, "unit": "", "label": "homes needing repairs"}, {"id": "vq-dead", "story": "quake", "value": 6500, "unit": "", "label": "people killed, at least (official figure)"}, {"id": "vq-g0", "story": "quake", "value": 7, "unit": "%", "label": "2026 growth forecast before the quakes"}, {"id": "vq-g1", "story": "quake", "value": 6.62, "unit": "%", "label": "2026 growth forecast after the quakes"}, {"id": "su-age", "story": "sucker", "value": 130, "unit": "years", "label": "lifespan of blue suckers, upper Missouri River"}, {"id": "su-old", "story": "sucker", "value": 40, "unit": "years", "label": "previous lifespan estimate"}, {"id": "su-90", "story": "sucker", "value": 60, "unit": "%", "label": "of fish studied older than 90, more than"}, {"id": "su-n", "story": "sucker", "value": 50, "unit": "", "label": "fish studied, close to"}, {"id": "su-imp", "story": "sucker", "value": 22, "unit": "", "label": "states where it is imperilled"}, {"id": "su-st", "story": "sucker", "value": 23, "unit": "", "label": "states where it is native"}, {"id": "jp-hc", "story": "japan", "value": 5, "unit": "of 6", "label": "high court rulings that found the marriage ban unconstitutional"}, {"id": "jp-hcn", "story": "japan", "value": 6, "unit": "", "label": "high court rulings the Supreme Court is expected to review"}, {"id": "jp-wed", "story": "japan", "value": 2018, "unit": "year", "label": "year the couple married in France"}, {"id": "jp-sue", "story": "japan", "value": 2023, "unit": "year", "label": "year they sued the city"}, {"id": "jp-rule", "story": "japan", "value": 2026, "unit": "year", "label": "year of the family court ruling"}, {"id": "jp-g7", "story": "japan", "value": 7, "unit": "", "label": "G7 countries"}, {"id": "nv-drop", "story": "nvidia", "value": 7.8, "unit": "%", "label": "fall in Nvidia shares by 10am in New York"}, {"id": "nv-typ", "story": "nvidia", "value": 1.6, "unit": "%", "label": "Nvidia’s typical daily move"}, {"id": "nv-amd", "story": "nvidia", "value": 8.4, "unit": "%", "label": "fall in AMD shares by 10am"}, {"id": "nv-intc", "story": "nvidia", "value": 6.4, "unit": "%", "label": "fall in Intel shares by 10am"}, {"id": "nv-avgo", "story": "nvidia", "value": 6.3, "unit": "%", "label": "fall in Broadcom shares by 10am"}, {"id": "nv-mu", "story": "nvidia", "value": 5.6, "unit": "%", "label": "fall in Micron shares by 10am"}, {"id": "nv-ndx", "story": "nvidia", "value": 2.37, "unit": "%", "label": "fall in the Nasdaq at the close"}, {"id": "nv-px", "story": "nvidia", "value": 139.09, "unit": "", "label": "Nvidia’s share price at 10am"}, {"id": "ab-n", "story": "basel", "value": 204, "unit": "galleries", "label": "in the fair’s main section this year"}, {"id": "ab-ly", "story": "basel", "value": 226, "unit": "", "label": "galleries in the main section in 2025"}, {"id": "ab-fp", "story": "basel", "value": 12, "unit": "%", "label": "smaller floor space than 2025, about"}, {"id": "ab-pic", "story": "basel", "value": 12, "unit": "m", "label": "for a Picasso at Hauser & Wirth"}, {"id": "ab-cb", "story": "basel", "value": 5.8, "unit": "m", "label": "for a Cecily Brown at David Zwirner"}, {"id": "ab-all", "story": "basel", "value": 272, "unit": "", "label": "exhibitors across all sectors"}, {"id": "jp-tokyo", "story": "japan", "value": 2025, "unit": "year", "label": "year the Tokyo High Court upheld the ban"}, {"id": "mi-from", "story": "miners", "value": 2027, "unit": "year", "label": "year the pension rise starts (April)"}, {"id": "mi-back", "story": "miners", "value": 2024, "unit": "year", "label": "year the rise is backdated to (November)"}], "edition": [{"date": "2026-12-05", "label": "Saturday, December 5, 2026", "edition": "Morning edition"}]};
+<script>window.__SEVEN={"stories": [{"order": 1, "id": "channel", "section": "Britain", "weight": 3, "tone": "solemn", "hero": "ch-arr", "headline": "Three people die in the Channel in two days as small boats return.", "hook": "Crossings resume, deaths follow.", "dek": "An 11-year-old Turkish girl died on Friday after an incident on a small boat in the Channel, and two men were confirmed dead at Dover’s Western Docks on Saturday, Kent Police said. The deaths came as crossings resumed: 303 people arrived on Friday in four boats, the first since 14 November. Arrivals so far this year, 24,286, are 38% below the same point in 2025, by Home Office figures.", "so_what": "At least 32 people have died trying to cross this year, by an AFP count based on official sources. The government says it is working with France to stop the journeys.", "src1": "Great Driffield Radio (PA)", "url1": "https://greatdriffieldradio.co.uk/uk/three-migrants-including-11-year-old-girl-die-in-channel-crossings-in-two-days/", "src2": "Arab News (AFP)", "url2": "https://www.arabnews.pk/world/two-men-die-crossing-channel-in-small-boat-uk-police-3009123"}, {"order": 2, "id": "bitcoin", "section": "Economy", "weight": 2, "tone": "urgent", "hero": "bt-px", "headline": "Bitcoin sinks below $50,000 on fears for the code that guards it.", "hook": "Maths problem, money problem.", "dek": "Bitcoin fell below $50,000 on Thursday for the first time since 2024 and kept falling on Friday, TheStreet reported. The trigger was a US government advisory urging a faster move to quantum-resistant encryption after AI companies disclosed discoveries affecting some cryptography; officials said there was no immediate, widespread threat. The coin is now more than 60% below its October 2025 peak of over $126,000.", "so_what": "Holders locked in about $4bn of losses on 3 December alone, Crypto Briefing reports, one of the largest single-day capitulations on record.", "src1": "TheStreet via Yahoo Finance", "url1": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html", "src2": "Crypto Briefing", "url2": "https://cryptobriefing.com/bitcoin-falls-below-50000-since-august-2024/"}, {"order": 3, "id": "hormuz", "section": "World", "weight": 2, "tone": "urgent", "hero": "hz-n", "headline": "Iran says five tankers blew up near Hormuz, but names none of them.", "hook": "Five fires, no names.", "dek": "Iran’s Revolutionary Guards said on Saturday that five oil tankers exploded and caught fire east of the Strait of Hormuz while transferring crude at sea with their trackers switched off. They gave no cause, ships’ names or casualty figures, and the account could not be independently verified. Britain’s UKMTO separately reported a tanker struck by a projectile about 18 nautical miles off Fujairah; its crew were safe.", "so_what": "A day earlier a tanker 9 nautical miles off Fujairah caught fire after a projectile strike, injuring crew, as a US naval blockade of Iran continues.", "src1": "Geo News (Reuters)", "url1": "https://geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz", "src2": "GSM Global News", "url2": "https://gsmglobalnews.com/article/d20261205-hormuzsat1.html"}, {"order": 4, "id": "birds", "section": "Science", "weight": 2, "tone": "wonder", "hero": "bd-age", "headline": "Two Ice Age birds no bigger than a thumbnail are named find of the year.", "hook": "Tiny birds, enormous age.", "dek": "Archaeologists from the University of Tübingen found two birds carved from mammoth ivory about 40,000 years ago in Hohle Fels cave in south-west Germany. Each is about 2cm long and weighs 1.3g or 0.7g, roughly a paperclip, where other carvings of the period are usually 3 to 9cm. One looks like a resting ptarmigan, perhaps sitting on eggs; the other has its wings spread.", "so_what": "Both are on show at the urmu museum in Blaubeuren until April 2027; no other site in the region has yielded a bird carving.", "src1": "ScienceDaily", "url1": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm", "src2": "Phys.org", "url2": "https://phys.org/news/2026-07-ice-age-artists-thumbnail-size.html"}, {"order": 5, "id": "forthood", "section": "Society", "weight": 2, "tone": "solemn", "hero": "fh-gap", "headline": "The US Army executes the Fort Hood gunman, its first execution since 1961.", "hook": "Livestream promised, then overruled.", "dek": "Nidal Hasan, the former Army psychiatrist who killed 13 people and wounded more than 30 at Fort Hood, Texas, in 2009, was executed by firing squad there on Saturday and pronounced dead at 1:17pm local time. The squad had 14 soldiers: four with live rounds, nine with blanks and an officer in charge. The Supreme Court turned down his last appeal minutes before.", "so_what": "It was the military’s first firing-squad execution since 1945. The defence secretary had said it would be livestreamed; President Trump overruled him.", "src1": "NBC News", "url1": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830", "src2": "Scripps News", "url2": "https://www.scrippsnews.com/us-news/military/us-military-set-for-first-execution-in-65-years-as-fort-hood-gunman-faces-firing-squad"}, {"order": 6, "id": "outlook", "section": "Business", "weight": 1, "tone": "light", "hero": "ms-cost", "headline": "A day without Outlook may cost Microsoft nearly $500m.", "hook": "Email down, refunds up.", "dek": "Microsoft’s Outlook outage of 12–13 November, which took email offline for nearly a day, could cost close to $500m in lost revenue, Judson Althoff, who runs its commercial business, told a UBS conference this week. Most of it flows back to customers as credits under service agreements that promise a set level of uptime. At the low end the hit is more than $200m.", "so_what": "It could take 1 to 2 percentage points off growth in Microsoft 365 commercial cloud, which the company had guided to 19%.", "src1": "CNBC", "url1": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html", "src2": "Wealth Professional", "url2": "https://www.wealthprofessional.ca/news/industry-news/microsoft-outage-could-cost-nearly-half-a-billion-in-lost-revenue/394157"}, {"order": 7, "id": "ban", "section": "Culture", "weight": 1, "tone": "light", "hero": "bn-yrs", "headline": "Shigeru Ban fills the Metz museum he designed with paper and cardboard.", "hook": "Paper tubes, permanent buildings.", "dek": "The Centre Pompidou-Metz opened France’s first retrospective of the Japanese architect Shigeru Ban on Saturday, 16 years after the museum he co-designed with Jean de Gastines opened its doors. Ban curated and staged the show himself, filling one gallery with an arched colonnade of cardboard tubes. It runs from the paper log houses he built after the 1995 Kobe earthquake to Christchurch’s Cardboard Cathedral.", "so_what": "It runs until the end of August 2027; tickets cost €7 to €14, depending on how many galleries are open.", "src1": "Artdaily", "url1": "https://artdaily.com/news/203827/Shigeru-Ban-returns-to-Centre-Pompidou-Metz-for-major-retrospective-exploring-architecture-s-humanitarian-power", "src2": "Ville de Metz", "url2": "https://metz.fr/agenda/fiche-41700.php"}], "facts": [{"id": "ch-arr", "story": "channel", "value": 303, "unit": "people", "label": "arrived on Friday, the first crossings since 14 November"}, {"id": "ch-boats", "story": "channel", "value": 4, "unit": "boats", "label": "small boats that arrived on Friday"}, {"id": "ch-dead", "story": "channel", "value": 3, "unit": "", "label": "people died in two days of crossings"}, {"id": "ch-girl", "story": "channel", "value": 11, "unit": "", "label": "age of the girl who died on Friday"}, {"id": "ch-men", "story": "channel", "value": 2, "unit": "", "label": "men confirmed dead at Dover on Saturday"}, {"id": "ch-ytd", "story": "channel", "value": 24286, "unit": "", "label": "people have crossed so far this year"}, {"id": "ch-down", "story": "channel", "value": 38, "unit": "%", "label": "fewer arrivals than at the same point in 2025"}, {"id": "ch-peak", "story": "channel", "value": 44000, "unit": "", "label": "arrivals in 2022, the peak year, more than"}, {"id": "ch-yrdead", "story": "channel", "value": 32, "unit": "", "label": "deaths in the Channel this year, at least (AFP count)"}, {"id": "bt-px", "story": "bitcoin", "value": 49795, "unit": "", "label": "bitcoin’s price on Friday, at TheStreet’s press time"}, {"id": "bt-ath", "story": "bitcoin", "value": 126000, "unit": "", "label": "peak, October 2025 (more than)"}, {"id": "bt-drop", "story": "bitcoin", "value": 60, "unit": "%", "label": "below the October 2025 peak, more than"}, {"id": "bt-thu", "story": "bitcoin", "value": 14, "unit": "%", "label": "fall on Thursday alone, nearly"}, {"id": "bt-loss", "story": "bitcoin", "value": 4, "unit": "bn", "label": "losses locked in by holders on 3 December, about"}, {"id": "bt-unit", "story": "bitcoin", "value": 10000, "unit": "", "label": "dollars per coin in the illustration"}, {"id": "hz-n", "story": "hormuz", "value": 5, "unit": "tankers", "label": "Iran says exploded and caught fire on Saturday"}, {"id": "hz-sat", "story": "hormuz", "value": 18, "unit": "nm", "label": "off Fujairah: tanker struck on Saturday, per UKMTO"}, {"id": "hz-fri", "story": "hormuz", "value": 9, "unit": "nm", "label": "off Fujairah: tanker struck on Friday, per UKMTO"}, {"id": "hz-d1", "story": "hormuz", "value": 5, "unit": "", "label": "tankers Iran said hit mines on 1–2 December"}, {"id": "hz-d4", "story": "hormuz", "value": 3, "unit": "", "label": "tankers Iran said hit mines on 4 December"}, {"id": "bd-age", "story": "birds", "value": 40000, "unit": "years", "label": "age of the two ivory birds, about"}, {"id": "bd-len", "story": "birds", "value": 2, "unit": "cm", "label": "length of each bird, about"}, {"id": "bd-h", "story": "birds", "value": 1, "unit": "cm", "label": "height of each bird, about"}, {"id": "bd-w1", "story": "birds", "value": 1.3, "unit": "g", "label": "weight of the heavier bird"}, {"id": "bd-w2", "story": "birds", "value": 0.7, "unit": "g", "label": "weight of the lighter bird"}, {"id": "bd-min", "story": "birds", "value": 3, "unit": "cm", "label": "typical size of other carvings of the period, smallest"}, {"id": "bd-max", "story": "birds", "value": 9, "unit": "cm", "label": "typical size of other carvings of the period, largest"}, {"id": "bd-apart", "story": "birds", "value": 1.5, "unit": "m", "label": "distance between the two finds"}, {"id": "bd-total", "story": "birds", "value": 3, "unit": "", "label": "bird carvings found at Hohle Fels in all"}, {"id": "fh-gap", "story": "forthood", "value": 65, "unit": "years", "label": "since the US military last executed anyone"}, {"id": "fh-last", "story": "forthood", "value": 1961, "unit": "year", "label": "year of the previous US military execution"}, {"id": "fh-fs", "story": "forthood", "value": 1945, "unit": "year", "label": "year of the previous military firing-squad execution"}, {"id": "fh-exec", "story": "forthood", "value": 2026, "unit": "year", "label": "year of Hasan’s execution"}, {"id": "fh-yr", "story": "forthood", "value": 2009, "unit": "year", "label": "year of the Fort Hood shooting"}, {"id": "fh-killed", "story": "forthood", "value": 13, "unit": "", "label": "people killed at Fort Hood in 2009"}, {"id": "fh-wounded", "story": "forthood", "value": 30, "unit": "", "label": "people wounded, more than"}, {"id": "fh-squad", "story": "forthood", "value": 14, "unit": "", "label": "soldiers in the firing squad"}, {"id": "fh-live", "story": "forthood", "value": 4, "unit": "", "label": "soldiers with live rounds"}, {"id": "fh-blank", "story": "forthood", "value": 9, "unit": "", "label": "soldiers with blanks"}, {"id": "fh-off", "story": "forthood", "value": 1, "unit": "", "label": "officer in charge"}, {"id": "ms-cost", "story": "outlook", "value": 500, "unit": "m", "label": "possible lost revenue, nearly"}, {"id": "ms-low", "story": "outlook", "value": 200, "unit": "m", "label": "at the low end of the estimate, more than"}, {"id": "ms-g", "story": "outlook", "value": 19, "unit": "%", "label": "growth Microsoft had guided for 365 commercial cloud"}, {"id": "ms-h1", "story": "outlook", "value": 1, "unit": "", "label": "percentage points off growth, low end"}, {"id": "ms-h2", "story": "outlook", "value": 2, "unit": "", "label": "percentage points off growth, high end"}, {"id": "ms-d1", "story": "outlook", "value": 12, "unit": "", "label": "first day of the outage (November)"}, {"id": "ms-d2", "story": "outlook", "value": 13, "unit": "", "label": "second day of the outage (November)"}, {"id": "ms-unit", "story": "outlook", "value": 10, "unit": "m", "label": "dollars per tile in the illustration"}, {"id": "bn-yrs", "story": "ban", "value": 16, "unit": "years", "label": "after the museum he co-designed opened"}, {"id": "bn-show", "story": "ban", "value": 2026, "unit": "year", "label": "year the retrospective opens"}, {"id": "bn-end", "story": "ban", "value": 2027, "unit": "year", "label": "the show closes, at the end of August"}, {"id": "bn-born", "story": "ban", "value": 1957, "unit": "year", "label": "year Ban was born, in Tokyo"}, {"id": "bn-kobe", "story": "ban", "value": 1995, "unit": "year", "label": "Kobe earthquake; cardboard tubes certified for permanent buildings"}, {"id": "bn-cc", "story": "ban", "value": 2013, "unit": "year", "label": "Cardboard Cathedral, Christchurch, completed"}, {"id": "bn-pz", "story": "ban", "value": 2014, "unit": "year", "label": "Pritzker Prize"}, {"id": "bn-p1", "story": "ban", "value": 7, "unit": "", "label": "cheapest ticket, euros"}, {"id": "bn-p3", "story": "ban", "value": 14, "unit": "", "label": "top ticket price"}], "edition": [{"date": "2026-12-06", "label": "Sunday, December 6, 2026", "edition": "Morning edition"}]};
 window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',data:d,columns:Object.keys(d[0])}:{status:'missing',data:[]}},onData:function(f){f()},setLink:function(id){try{history.replaceState(null,'','#'+id)}catch(e){}},colors:[]};</script>
 <script>
 (function(){
@@ -346,290 +344,341 @@ window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',da
   };
 
 
-  /* ---------- 1. Britain: a hundred miners' lamps ---------- */
-  function art_miners(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), gold = '#ffd60a', amber = '#ff9f0a', dim = '#3a3a3c';
-    const per = 1000, n = Math.round(f['mi-mem'].value / per), share = f['mi-share'].value, wk = f['mi-wk'].value, amt = f['mi-amt'].value, yr = f['mi-yr'].value;
-    svg.attr('aria-label', `${n} miners' lamps, each standing for ${N(per)} former mineworkers and family members, lighting up one by one. Beside them, two bars: since ${yr} the government took ${share}% of any surplus; from now the scheme keeps all of it. A pay slip shows about £${wk} more a week.`);
-    T(svg, 30, 32, 'Who gets the surplus', {size: 21, w: 700});
-    T(svg, 30, 54, `Each lamp is ${N(per)} former mineworkers and family members.`, {size: 13, fill: 'var(--sub)'});
-    const lamps = d3.range(n).map(i => {
-      const x = 46 + (i % 10) * 26, y = 96 + Math.floor(i / 10) * 29;
-      const g = svg.append('g').attr('transform', `translate(${x},${y})`);
-      g.append('path').attr('d', 'M-10,4 Q-10,-10 0,-10 Q10,-10 10,4 Z').attr('fill', dim);
-      g.append('rect').attr('x', -12).attr('y', 3).attr('width', 24).attr('height', 3).attr('rx', 1.5).attr('fill', dim);
-      const glow = g.append('circle').attr('cy', -4).attr('r', 7).attr('fill', gold).attr('opacity', 0);
-      const bulb = g.append('circle').attr('cy', -4).attr('r', 3).attr('fill', '#8e8e93');
-      return {glow, bulb};
+  const still = set => ({ play(){ set(1); }, stop(){}, final(){ set(1); } });
+  let clipN = 0;
+
+  /* ---------- 1. Britain: four boats, one dot per person ---------- */
+  function art_channel(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), blue = '#7fb2ff', pale = '#c2e9fb', grey = '#636366';
+    const arr = f['ch-arr'].value, nb = f['ch-boats'].value, ytd = f['ch-ytd'].value, peak = f['ch-peak'].value;
+    svg.attr('aria-label', `${nb} small boats carrying ${arr} dots, one per person who arrived on Friday. Below, three plain figures for the three people who died. A bar compares ${N(ytd)} arrivals this year with more than ${N(peak)} in 2022.`);
+    T(svg, 30, 32, 'Friday’s boats', {size: 21, w: 700});
+    T(svg, 30, 54, `Each dot is one person: ${arr} people in ${nb} boats. How they were split between boats is illustrative.`, {size: 13, fill: 'var(--sub)'});
+    const per = d3.range(nb).map(i => Math.floor(arr / nb) + (i < arr % nb ? 1 : 0));
+    const cols = 19, sp = 12.5, bw = 275;
+    const dots = [];
+    per.forEach((k, b) => {
+      const x = 30 + (b % 2) * 300, y = 74 + Math.floor(b / 2) * 104;
+      const rows = Math.ceil(k / cols);
+      const hullY = y + rows * sp + 8;
+      svg.append('path').attr('d', `M${x},${hullY} L${x + bw},${hullY} L${x + bw - 26},${hullY + 20} L${x + 22},${hullY + 20} Z`).attr('fill', grey);
+      d3.range(k).forEach(i => {
+        const c = svg.append('circle').attr('cx', x + 18 + (i % cols) * sp).attr('cy', y + 6 + Math.floor(i / cols) * sp).attr('r', 4.2).attr('fill', blue).attr('opacity', 0);
+        dots.push(c);
+      });
     });
-    T(svg, 36, 392, `More than ${N(f['mi-mem'].value)} covered`, {size: 12.5, w: 700, fill: gold});
-    // the split: to scale
-    const bx = 330, bw = 270;
-    T(svg, bx, 96, `From ${yr}: surplus split`, {size: 13, w: 700});
-    svg.append('rect').attr('x', bx).attr('y', 106).attr('width', bw * share / 100).attr('height', 28).attr('rx', 6).attr('fill', gold);
-    svg.append('rect').attr('x', bx + bw * share / 100 + 2).attr('y', 106).attr('width', bw * (100 - share) / 100 - 2).attr('height', 28).attr('rx', 6).attr('fill', '#636366');
-    T(svg, bx + 10, 125, `${share}% scheme`, {size: 12, w: 700, fill: '#1d1d1f'});
-    T(svg, bx + bw * share / 100 + 12, 125, `${100 - share}% Treasury`, {size: 12, w: 700, fill: '#f5f5f7'});
-    T(svg, bx, 168, 'From now: all to the scheme', {size: 13, w: 700});
-    svg.append('rect').attr('x', bx).attr('y', 178).attr('width', bw).attr('height', 28).attr('rx', 6).attr('fill', '#636366');
-    const all = svg.append('rect').attr('x', bx).attr('y', 178).attr('height', 28).attr('rx', 6).attr('fill', gold).attr('width', 0);
-    const allT = T(svg, bx + 10, 197, '100% scheme', {size: 12, w: 700, fill: '#1d1d1f'}).attr('opacity', 0);
-    // pay slip
-    const slip = svg.append('g').attr('transform', `translate(${bx},240)`).attr('opacity', 0);
-    slip.append('rect').attr('width', bw).attr('height', 124).attr('rx', 10).attr('fill', '#f5f5f7');
-    T(slip, 16, 26, 'WEEKLY PENSION', {size: 11, w: 700, fill: '#6e6e73'});
-    T(slip, 16, 70, `+£${wk}`, {size: 40, w: 700, fill: '#1d1d1f'});
-    T(slip, 16, 94, `a week, about, from April ${f['mi-from'].value}`, {size: 12, fill: '#6e6e73'});
-    T(slip, 16, 111, `backdated to November ${f['mi-back'].value}`, {size: 12, fill: '#6e6e73'});
-    T(svg, 30, 428, `The final £${amt}bn leaves the guarantor fund; the government guarantee stays.`, {size: 12, w: 600});
-    T(svg, 30, 446, `A separate £${f['mi-prev'].value}bn released in 2024 raised pensions by ${f['mi-prevpct'].value}%.`, {size: 12, w: 600});
-    T(svg, 30, 464, 'Bars to scale. HM Treasury figures.', {size: 12, fill: 'var(--sub)'});
+    // lives lost: still, plain
+    const ly = 300;
+    T(svg, 30, ly, 'Lives lost', {size: 13, w: 700});
+    d3.range(f['ch-dead'].value).forEach(i => person(svg, 128 + i * 26, ly + 2, .95, '#f5f5f7', .9));
+    T(svg, 210, ly - 6, `A girl aged ${f['ch-girl'].value} on Friday;`, {size: 12.5, fill: '#f5f5f7'});
+    T(svg, 210, ly + 10, `${f['ch-men'].value} men at Dover on Saturday.`, {size: 12.5, fill: '#f5f5f7'});
+    // arrivals this year vs peak, to scale
+    const sx = d3.scaleLinear().domain([0, peak]).range([0, 420]);
+    T(svg, 30, 352, 'This year', {size: 12, w: 700});
+    T(svg, 30, 384, '2022 (peak)', {size: 12, w: 700});
+    const b1 = svg.append('rect').attr('x', 120).attr('y', 341).attr('height', 14).attr('rx', 4).attr('fill', blue).attr('width', 0);
+    svg.append('rect').attr('x', 120).attr('y', 373).attr('height', 14).attr('rx', 4).attr('fill', grey).attr('width', sx(peak));
+    const t1 = T(svg, 0, 353, N(ytd), {size: 12, w: 700, fill: blue});
+    T(svg, 120 + sx(peak) + 8, 385, `more than ${N(peak)}`, {size: 12, w: 700, fill: '#a1a1a6'});
+    T(svg, 30, 428, `Arrivals so far this year are ${f['ch-down'].value}% below the same point in 2025 (Home Office).`, {size: 12, w: 600});
+    T(svg, 30, 446, `At least ${f['ch-yrdead'].value} people have died crossing this year, by an AFP count.`, {size: 12, w: 600});
+    T(svg, 30, 464, 'Bars to scale. Kent Police, Home Office, AFP.', {size: 12, fill: 'var(--sub)'});
     const set = p => {
-      lamps.forEach((l, i) => { const k = stage(p, i / n * .55, i / n * .55 + .04); l.glow.attr('opacity', k * .45); l.bulb.attr('fill', k > .5 ? gold : '#8e8e93'); });
-      const k = ease(stage(p, .6, .85));
-      all.attr('width', bw * k); allT.attr('opacity', k > .95 ? 1 : 0);
-      slip.attr('opacity', stage(p, .82, 1));
+      dots.forEach((d, i) => d.attr('opacity', stage(p, i / dots.length * .7, i / dots.length * .7 + .03)));
+      const k = ease(stage(p, .7, 1));
+      b1.attr('width', sx(ytd) * k); t1.attr('x', 128 + sx(ytd) * k);
     };
     return mkTw(4200, set);
   }
 
-  /* ---------- 2. Economy: the hiring line ---------- */
-  function art_jobs(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), amber = '#ff9f0a', red = '#ff453a', grey = '#8e8e93';
-    const per = 2000, sep = f['jb-sep'].value, oct = f['jb-oct'].value, fc = f['jb-fc'].value, nov = f['jb-n'].value;
-    const nS = Math.round(sep / per), nO = Math.round(oct / per), nF = Math.round(fc / per), nN = Math.round(Math.abs(nov) / per);
-    svg.attr('aria-label', `Rows of figures, each ${N(per)} jobs. September, revised: ${nS}. October, revised: ${nO}. November forecast: ${nF} outlines. November actual: ${nN} red figures leaving, a loss of ${N(Math.abs(nov))}. Below, pay growth of ${f['jb-wage'].value}% against prices up ${f['jb-inf'].value}%.`);
-    T(svg, 30, 32, 'Jobs added each month, United States', {size: 21, w: 700});
-    T(svg, 30, 54, `Each figure is ${N(per)} jobs, rounded. September and October as revised.`, {size: 13, fill: 'var(--sub)'});
-    const x0 = 150, dx = 12.6, cols = 36;
-    const row = (k, y, fill, op) => d3.range(k).map(i => person(svg, x0 + (i % cols) * dx, y + Math.floor(i / cols) * 24, .5, fill, op));
-    T(svg, 30, 104, 'September', {size: 13, w: 700}); T(svg, 30, 120, N(sep), {size: 12, fill: 'var(--sub)'});
-    const pS = row(nS, 110, amber, 0);
-    T(svg, 30, 158, 'October', {size: 13, w: 700}); T(svg, 30, 174, N(oct), {size: 12, fill: 'var(--sub)'});
-    const pO = row(nO, 164, amber, 0);
-    T(svg, 30, 236, 'November', {size: 13, w: 700}); T(svg, 30, 252, `forecast ${N(fc)}`, {size: 12, fill: 'var(--sub)'});
-    const pF = d3.range(nF).map(i => { const g = person(svg, x0 + (i % cols) * dx, 242 + Math.floor(i / cols) * 24, .5, 'none', 0); g.selectAll('*').attr('stroke', grey).attr('stroke-width', 1.6).attr('stroke-dasharray', '2 2'); return g; });
-    T(svg, 30, 306, 'November', {size: 13, w: 700, fill: red}); T(svg, 30, 322, `actual ${d3.format(',')(nov)}`, {size: 12, w: 700, fill: red});
-    svg.append('line').attr('x1', x0 - 8).attr('x2', x0 - 8).attr('y1', 286).attr('y2', 326).attr('stroke', 'var(--fg)').attr('stroke-width', 1.5);
-    const pN = d3.range(nN).map(i => ({g: person(svg, x0 + 6 + i * dx, 312, .5, red, 0), i}));
-    const nT = T(svg, x0 + 8 + nN * dx + 8, 316, '← jobs lost, not gained', {size: 12, w: 700, fill: red}).attr('opacity', 0);
-    // pay vs prices, to scale
-    const sx = d3.scaleLinear().domain([0, 4]).range([0, 300]);
-    T(svg, 30, 364, 'Pay', {size: 12, w: 700}); T(svg, 30, 388, 'Prices', {size: 12, w: 700});
-    const bP = svg.append('rect').attr('x', 80).attr('y', 353).attr('height', 14).attr('rx', 4).attr('fill', amber);
-    const bI = svg.append('rect').attr('x', 80).attr('y', 377).attr('height', 14).attr('rx', 4).attr('fill', red);
-    const tP = T(svg, 0, 365, `+${f['jb-wage'].value}% a year`, {size: 12, w: 700, fill: amber});
-    const tI = T(svg, 0, 389, `+${f['jb-inf'].value}% a year`, {size: 12, w: 700, fill: red});
-    T(svg, 30, 428, `Unemployment ${f['jb-ur'].value}%. September and October revised down by ${N(f['jb-rev'].value)} combined.`, {size: 12, w: 600});
-    T(svg, 30, 446, `Markets put the odds of a Fed rate rise next week at ${f['jb-hike'].value}% (CME FedWatch).`, {size: 12, w: 600});
-    T(svg, 30, 464, 'Bureau of Labor Statistics figures, via ABC News and Deseret News. Bars to scale.', {size: 12, fill: 'var(--sub)'});
+  /* ---------- 2. Economy: a row of coins melting away ---------- */
+  function art_bitcoin(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), gold = '#ff9f0a', amb = '#ffd60a', red = '#ff453a';
+    const unit = f['bt-unit'].value, ath = f['bt-ath'].value, px = f['bt-px'].value;
+    const nA = ath / unit, nP = px / unit, r = 19, sp = 44, x0 = 50;
+    svg.attr('aria-label', `Two rows of coins, each coin ${N(unit)} dollars. At the October 2025 peak, more than ${N(ath)} dollars: ${nA.toFixed(1)} coins. On Friday, ${N(px)} dollars: ${nP.toFixed(1)} coins; the rest fade to outlines.`);
+    T(svg, 30, 32, 'What one bitcoin was worth', {size: 21, w: 700});
+    T(svg, 30, 54, `Each coin is $${N(unit)}. Part-coins are cut, not shrunk.`, {size: 13, fill: 'var(--sub)'});
+    const coinRow = (y, n, fill) => d3.range(Math.ceil(n)).map(i => {
+      const g = svg.append('g').attr('transform', `translate(${x0 + i * sp},${y})`);
+      const frac = Math.min(1, n - i);
+      let host = g;
+      if (frac < 1) {
+        const id = 'btc' + (++clipN);
+        g.append('clipPath').attr('id', id).append('rect').attr('x', -r).attr('y', -r).attr('width', 2 * r * frac).attr('height', 2 * r);
+        host = g.append('g').attr('clip-path', `url(#${id})`);
+      }
+      host.append('circle').attr('r', r).attr('fill', fill);
+      host.append('circle').attr('r', r - 4).attr('fill', 'none').attr('stroke', '#fff').attr('stroke-opacity', .45).attr('stroke-width', 1.5);
+      return {g, i};
+    });
+    T(svg, 30, 98, 'October 2025 peak', {size: 13, w: 700});
+    T(svg, 30, 114, `more than $${N(ath)}`, {size: 12, fill: 'var(--sub)'});
+    coinRow(146, nA, amb);
+    T(svg, 30, 208, 'Friday', {size: 13, w: 700, fill: red});
+    T(svg, 30, 224, `$${N(px)}`, {size: 12, w: 700, fill: red});
+    // ghost outline of what was lost
+    d3.range(Math.ceil(nA)).forEach(i => svg.append('circle').attr('cx', x0 + i * sp).attr('cy', 256).attr('r', r - .5).attr('fill', 'none').attr('stroke', '#8e8e93').attr('stroke-dasharray', '3 3'));
+    const lost = coinRow(256, nA, gold);
+    const keep = coinRow(256, nP, gold);
+    lost.forEach(c => c.g.attr('opacity', 0));
+    const drop = T(svg, x0 + nP * sp + 8, 300, `more than ${f['bt-drop'].value}% gone`, {size: 13, w: 700, fill: red}).attr('opacity', 0);
+    T(svg, 30, 350, `Thursday alone: down nearly ${f['bt-thu'].value}%.`, {size: 13, w: 700});
+    T(svg, 30, 370, `Holders locked in about $${f['bt-loss'].value}bn of losses on 3 December.`, {size: 13});
+    T(svg, 30, 446, 'Prices move by the minute; Friday’s is the figure at TheStreet’s press time.', {size: 12, w: 600});
+    T(svg, 30, 464, 'Coins to scale with each other. TheStreet, Crypto Briefing.', {size: 12, fill: 'var(--sub)'});
     const set = p => {
-      pS.forEach(g => g.attr('opacity', stage(p, 0, .05)));
-      pO.forEach((g, i) => g.attr('opacity', stage(p, .05 + i / nO * .3, .08 + i / nO * .3)));
-      pF.forEach((g, i) => g.attr('opacity', stage(p, .4 + i / nF * .2, .43 + i / nF * .2)));
-      const k = ease(stage(p, .65, .85));
-      pN.forEach(d => d.g.attr('opacity', k).attr('transform', `translate(${x0 + 6 + d.i * dx - (1 - k) * -20},312) scale(.5)`));
-      nT.attr('opacity', stage(p, .85, .95));
-      const b = ease(stage(p, .85, 1));
-      bP.attr('width', sx(f['jb-wage'].value) * b); bI.attr('width', sx(f['jb-inf'].value) * b);
-      tP.attr('x', 88 + sx(f['jb-wage'].value) * b); tI.attr('x', 88 + sx(f['jb-inf'].value) * b);
+      // start full at peak, then coins beyond today's price fall away right to left
+      const k = stage(p, .25, .9);
+      lost.forEach(c => {
+        if (c.i < Math.floor(nP)) { c.g.attr('opacity', 0); return; }
+        const order = (Math.ceil(nA) - 1 - c.i) / Math.max(1, Math.ceil(nA) - Math.floor(nP));
+        const a = 1 - stage(k, order * .85, order * .85 + .15);
+        c.g.attr('opacity', a).attr('transform', `translate(${x0 + c.i * sp},${256 + (1 - a) * 26})`);
+      });
+      keep.forEach(c => c.g.attr('opacity', p > 0 ? 1 : 0));
+      drop.attr('opacity', stage(p, .9, 1));
     };
     return mkTw(4200, set);
   }
 
-  /* ---------- 3. World: homes to rebuild ---------- */
-  function art_quake(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), blue = '#7fb2ff', grey = '#8e8e93';
-    const per = 5000, nR = Math.round(f['vq-rebuild'].value / per), nP = Math.round(f['vq-repair'].value / per);
-    const cost = f['vq-cost'].value, house = f['vq-house'].value;
-    svg.attr('aria-label', `Rows of houses, each standing for ${N(per)} homes: ${nR} filled for the ${N(f['vq-rebuild'].value)} homes to rebuild or restore, ${nP} outlined for the ${N(f['vq-repair'].value)} needing repairs. Below, the $${cost}bn bill, $${house}bn of it housing.`);
-    T(svg, 30, 32, 'The homes behind the bill', {size: 21, w: 700});
-    T(svg, 30, 54, `Each house is ${N(per)} homes. Filled: to rebuild or restore. Outline: to repair.`, {size: 13, fill: 'var(--sub)'});
-    const cols = 20, hx = d => 40 + (d % cols) * 28.5, hy = d => 92 + Math.floor(d / cols) * 34;
-    const shape = 'M-9,0 L-9,-10 L0,-18 L9,-10 L9,0 Z';
-    const houses = d3.range(nR + nP).map(i => {
-      const rb = i < nR;
-      return svg.append('path').attr('d', shape).attr('transform', `translate(${hx(i)},${hy(i) + 18})`)
-        .attr('fill', rb ? blue : 'none').attr('stroke', rb ? blue : grey).attr('stroke-width', 1.3).attr('opacity', 0);
+  /* ---------- 3. World: five fires east of Hormuz ---------- */
+  function art_hormuz(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fire = '#ff9f0a', red = '#ff453a', land = '#2c2c2e', sea = '#0b1a2b';
+    const n = f['hz-n'].value;
+    svg.attr('aria-label', `Schematic map of the Strait of Hormuz with ${n} tanker silhouettes on fire east of it, positions illustrative. Off Fujairah, UKMTO's two reported strikes at ${f['hz-fri'].value} and ${f['hz-sat'].value} nautical miles. Below, a tally of tankers Iran says were hit this week.`);
+    T(svg, 30, 32, 'What Iran says happened', {size: 21, w: 700, fill: '#f5f5f7'});
+    T(svg, 30, 54, 'Schematic, not to scale. Iran named no ships and gave no positions.', {size: 13, fill: '#a1a1a6'});
+    svg.append('rect').attr('x', 20).attr('y', 66).attr('width', 600).attr('height', 236).attr('rx', 16).attr('fill', sea);
+    const map = svg.append('g');
+    map.append('path').attr('d', 'M20,66 H620 V140 C560,142 500,124 440,116 C390,110 350,132 300,128 C250,124 200,104 150,106 C100,108 60,118 20,124 Z').attr('fill', land);
+    map.append('path').attr('d', 'M20,302 V214 C70,210 140,214 196,200 L232,152 L254,148 L258,190 C264,230 276,268 292,302 Z').attr('fill', land);
+    T(map, 520, 96, 'IRAN', {size: 12, w: 700, fill: '#8e8e93', a: 'middle'});
+    T(map, 100, 260, 'UAE', {size: 12, w: 700, fill: '#8e8e93', a: 'middle'});
+    T(map, 268, 142, 'Strait of Hormuz', {size: 11, w: 600, fill: '#8e8e93'});
+    const fx = 280, fy = 262;
+    map.append('circle').attr('cx', fx).attr('cy', fy).attr('r', 3.5).attr('fill', '#f5f5f7');
+    T(map, fx - 8, fy + 4, 'Fujairah', {size: 11, w: 600, fill: '#f5f5f7', a: 'end'});
+    // UKMTO strikes, distances proportional to each other
+    const pxnm = 5.2;
+    [['hz-fri', 'Fri'], ['hz-sat', 'Sat']].forEach(([id, d], j) => {
+      const x = fx + f[id].value * pxnm;
+      map.append('line').attr('x1', fx).attr('x2', x).attr('y1', fy + j * 18).attr('y2', fy + j * 18).attr('stroke', '#a1a1a6').attr('stroke-dasharray', '2 3');
+      map.append('circle').attr('cx', x).attr('cy', fy + j * 18).attr('r', 4).attr('fill', red);
+      T(map, x + 8, fy + 4 + j * 18, `${d}: ${f[id].value} nm (UKMTO)`, {size: 11, w: 600, fill: '#f5f5f7'});
     });
-    // the bill, to scale
-    const by = 340, bw = 580, sx = d3.scaleLinear().domain([0, cost]).range([0, bw]);
-    T(svg, 30, by - 10, `The $${cost}bn recovery bill`, {size: 13, w: 700});
-    svg.append('rect').attr('x', 30).attr('y', by).attr('width', sx(house)).attr('height', 26).attr('rx', 5).attr('fill', blue);
-    svg.append('rect').attr('x', 32 + sx(house)).attr('y', by).attr('width', sx(cost - house) - 2).attr('height', 26).attr('rx', 5).attr('fill', '#48484a');
-    T(svg, 40, by + 18, `Housing $${house}bn · ${f['vq-hpct'].value}%`, {size: 12, w: 700, fill: '#0b0b0c'});
-    T(svg, 40 + sx(house), by + 18, 'Everything else', {size: 11.5, w: 600, fill: '#f5f5f7'});
-    T(svg, 30, 410, `The quakes on 24 June killed at least ${N(f['vq-dead'].value)} people, by the government’s count.`, {size: 12, w: 600});
-    T(svg, 30, 428, `The UN expects 2026 growth of ${f['vq-g1'].value}%, against ${f['vq-g0'].value}% forecast before.`, {size: 12, w: 600});
-    T(svg, 30, 446, 'Assessment by UN, EU and World Bank teams for the Venezuelan government.', {size: 12, w: 600});
-    T(svg, 30, 464, `Houses rounded to the nearest ${N(per)} homes. Bill bar to scale.`, {size: 12, fill: 'var(--sub)'});
-    const set = p => houses.forEach((h, i) => h.attr('opacity', stage(p, i / houses.length * .9, i / houses.length * .9 + .08)));
-    return mkTw(3600, set);
-  }
-
-  /* ---------- 4. Science: the rings in an ear stone ---------- */
-  function art_sucker(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), teal = '#1a9bb0', violet = '#5e5ce6', red = '#ff375f';
-    const age = f['su-age'].value, old = f['su-old'].value, pct = f['su-90'].value;
-    svg.attr('aria-label', `A blue sucker's ear stone in cross-section, growing ${age} rings, one a year; a dashed ring marks the old ${old}-year estimate. Beside it, ten fish, ${pct / 10} highlighted: more than ${pct}% of those studied were over 90.`);
-    T(svg, 30, 32, 'One ring a year', {size: 21, w: 700});
-    T(svg, 30, 54, 'A blue sucker’s ear stone, sliced, with a growth ring for each year.', {size: 13, fill: 'var(--sub)'});
-    const cx = 196, cy = 232, rx = d3.scaleSqrt().domain([0, age]).range([6, 160]);
-    svg.append('ellipse').attr('cx', cx).attr('cy', cy).attr('rx', rx(age) + 6).attr('ry', (rx(age) + 6) * .72).attr('fill', teal).attr('opacity', .07);
-    const rings = d3.range(1, age + 1).map(i => svg.append('ellipse').attr('cx', cx).attr('cy', cy).attr('rx', rx(i)).attr('ry', rx(i) * .72)
-      .attr('fill', 'none').attr('stroke', i % 10 === 0 ? violet : teal).attr('stroke-width', i % 10 === 0 ? 1.2 : .6).attr('opacity', 0));
-    const oldR = svg.append('ellipse').attr('cx', cx).attr('cy', cy).attr('rx', rx(old)).attr('ry', rx(old) * .72).attr('fill', 'none').attr('stroke', red).attr('stroke-width', 2).attr('stroke-dasharray', '5 4').attr('opacity', 0);
-    const oldT = svg.append('g').attr('opacity', 0);
-    oldT.append('line').attr('x1', cx).attr('x2', cx).attr('y1', cy - rx(old) * .72).attr('y2', cy - rx(age) * .72 - 14).attr('stroke', red).attr('stroke-width', 1.5);
-    T(oldT, cx, cy - rx(age) * .72 - 18, `old estimate: ~${old} years`, {size: 12, w: 700, a: 'middle', fill: red});
-    const ctr = T(svg, cx, cy + rx(age) * .72 + 30, '', {size: 15, w: 700, a: 'middle', fill: violet}).attr('font-variant-numeric', 'tabular-nums');
-    // ten fish
-    const gx = 410;
-    T(svg, gx, 104, 'Of every ten fish studied,', {size: 12.5, w: 700});
-    T(svg, gx, 120, `more than ${pct / 10} were over 90`, {size: 12.5, w: 700, fill: violet});
-    const fish = d3.range(10).map(i => {
-      const g = svg.append('g').attr('transform', `translate(${gx + 30 + (i % 2) * 96},${150 + Math.floor(i / 2) * 40})`);
-      const on = i < pct / 10, c = on ? violet : '#c7c7cc';
-      g.append('ellipse').attr('rx', 26).attr('ry', 8).attr('fill', c);
-      g.append('path').attr('d', 'M24,0 L38,-9 L38,9 Z').attr('fill', c);
-      g.append('circle').attr('cx', -17).attr('cy', -2).attr('r', 1.8).attr('fill', '#fff');
-      return g.attr('opacity', 0);
-    });
-    T(svg, 30, 428, `Close to ${f['su-n'].value} fish from one Montana population, aged by bomb-carbon-checked rings.`, {size: 12, w: 600});
-    T(svg, 30, 446, `Imperilled in ${f['su-imp'].value} of the ${f['su-st'].value} US states where it is native. Few young fish since the dams.`, {size: 12, w: 600});
-    T(svg, 30, 464, 'Ring spacing not to scale; every tenth ring darker.', {size: 12, fill: 'var(--sub)'});
-    const set = p => {
-      const k = stage(p, 0, .75), shown = Math.round(k * age);
-      rings.forEach((r, i) => r.attr('opacity', i < shown ? .9 : 0));
-      ctr.text(`${shown} years`);
-      const ok = shown >= old ? 1 : 0; oldR.attr('opacity', ok); oldT.attr('opacity', ok);
-      fish.forEach((g, i) => g.attr('opacity', stage(p, .75 + i * .02, .8 + i * .02)));
+    const tanker = (g, x, y, s) => {
+      const t = g.append('g').attr('transform', `translate(${x},${y}) scale(${s})`);
+      t.append('path').attr('d', 'M-22,0 L20,0 L26,-6 L-24,-6 Z').attr('fill', '#8e8e93');
+      t.append('rect').attr('x', -22).attr('y', -12).attr('width', 8).attr('height', 6).attr('fill', '#8e8e93');
+      return t;
     };
-    return mkTw(5200, set);
+    const spots = [[330, 172], [372, 160], [410, 182], [452, 166], [492, 188]].slice(0, n);
+    const flames = spots.map(([x, y]) => {
+      tanker(map, x, y, 1);
+      const fl = map.append('path').attr('d', `M${x - 4},${y - 6} Q${x - 8},${y - 18} ${x},${y - 28} Q${x + 8},${y - 18} ${x + 4},${y - 6} Z`).attr('fill', fire).attr('opacity', 0);
+      return fl;
+    });
+    // tally of the week
+    T(svg, 30, 330, 'Tankers Iran says were hit or blew up this week', {size: 13, w: 700, fill: '#f5f5f7'});
+    const rows = [['1–2 Dec, mines', f['hz-d1'].value], ['4 Dec, mines', f['hz-d4'].value], ['5 Dec, explosions', n]];
+    const tal = [];
+    rows.forEach(([lab, k], j) => {
+      const x = 30 + j * 200;
+      T(svg, x, 352, lab, {size: 11.5, fill: '#a1a1a6'});
+      d3.range(k).forEach(i => tal.push(tanker(svg, x + 22 + i * 34, 382, .62).attr('opacity', 0)));
+    });
+    T(svg, 30, 428, 'Iran says the ships were moving crude on unapproved routes with trackers off.', {size: 12, w: 600, fill: '#f5f5f7'});
+    T(svg, 30, 446, 'Its account could not be independently verified. No casualties were reported on Saturday.', {size: 12, w: 600, fill: '#f5f5f7'});
+    T(svg, 30, 464, 'IRGC statements via Reuters and AP; UKMTO.', {size: 12, fill: '#a1a1a6'});
+    let flick = null;
+    const set = p => {
+      flames.forEach((fl, i) => fl.attr('opacity', stage(p, .1 + i * .1, .18 + i * .1)));
+      tal.forEach((t, i) => t.attr('opacity', stage(p, .6 + i / tal.length * .35, .63 + i / tal.length * .35)));
+    };
+    const tw = tween(3600, set, () => {
+      if (calm) return;
+      flick = d3.timer(el => flames.forEach((fl, i) => fl.attr('opacity', .75 + .25 * Math.sin(el / 160 + i * 1.7))));
+    });
+    return {
+      play(){ if (flick) { flick.stop(); flick = null; } tw.start(); },
+      stop(){ tw.stop(); if (flick) { flick.stop(); flick = null; } },
+      final(){ tw.stop(); if (flick) { flick.stop(); flick = null; } set(1); }
+    };
   }
 
-  /* ---------- 5. Society: a ruling, and the courts behind it ---------- */
-  function art_japan(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), pink = '#ff6482', violet = '#bf5af2', grey = '#48484a';
-    const yes = f['jp-hc'].value, all = f['jp-hcn'].value, g7 = f['jp-g7'].value;
-    const ev = [[f['jp-wed'].value, 'Married in France'], [f['jp-sue'].value, 'Sue Amagasaki city'], [f['jp-rule'].value, 'Family court: valid']];
-    svg.attr('aria-label', `A timeline: ${ev.map(e => `${e[0]}, ${e[1]}`).join('; ')}. Below, ${all} high court pillars, ${yes} lit for rulings that the marriage ban is unconstitutional. Then ${g7} circles for the G7, one hollow for Japan.`);
-    T(svg, 30, 32, 'Two women, three dates', {size: 21, w: 700});
-    T(svg, 30, 54, 'Rei and Coralie Watanabe-Prosper’s marriage, on its way to recognition.', {size: 13, fill: 'var(--sub)'});
-    const tx = d3.scaleLinear().domain([ev[0][0], ev[2][0]]).range([60, 580]);
-    svg.append('line').attr('x1', tx(ev[0][0])).attr('x2', tx(ev[2][0])).attr('y1', 110).attr('y2', 110).attr('stroke', 'var(--line)').attr('stroke-width', 2);
-    const prog = svg.append('line').attr('x1', tx(ev[0][0])).attr('y1', 110).attr('y2', 110).attr('stroke', pink).attr('stroke-width', 3);
-    const dots = ev.map((e, i) => {
+  /* ---------- 4. Science: two birds against the ruler ---------- */
+  function art_birds(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), ivory = '#e9dcc0', teal = '#1a9bb0', ink = '#5e5ce6';
+    const cm = 28, len = f['bd-len'].value, ht = f['bd-h'].value, mn = f['bd-min'].value, mx = f['bd-max'].value;
+    svg.attr('aria-label', `A centimetre ruler. Typical Ice Age figurines of ${mn} and ${mx} centimetres beside the two new birds, each about ${len} by ${ht} centimetres, all drawn to the same scale.`);
+    T(svg, 30, 32, 'The smallest of their age', {size: 21, w: 700});
+    T(svg, 30, 54, 'Everything here is drawn to the same scale. Silhouettes are simplified.', {size: 13, fill: 'var(--sub)'});
+    const base = 340, x0 = 40, rl = 20;
+    // ruler
+    const ruler = svg.append('g');
+    ruler.append('line').attr('x1', x0).attr('x2', x0 + rl * cm).attr('y1', base + 12).attr('y2', base + 12).attr('stroke', 'var(--fg)').attr('stroke-width', 1.2);
+    const ticks = d3.range(0, rl * 2 + 1).map(i => {
+      const x = x0 + i * cm / 2, major = i % 2 === 0;
+      const tk = ruler.append('line').attr('x1', x).attr('x2', x).attr('y1', base + 12).attr('y2', base + (major ? 22 : 18)).attr('stroke', 'var(--fg)').attr('opacity', 0);
+      const tx = major ? T(ruler, x, base + 36, String(i / 2), {size: 10.5, fill: 'var(--sub)', a: 'middle'}).attr('opacity', 0) : null;
+      return {tk, tx};
+    });
+    T(ruler, x0 + rl * cm + 8, base + 22, 'cm', {size: 10.5, fill: 'var(--sub)'});
+    // typical figurines: simple ivory pebbles, height = their size
+    const fig = (x, h, lab) => {
       const g = svg.append('g').attr('opacity', 0);
-      g.append('circle').attr('cx', tx(e[0])).attr('cy', 110).attr('r', 7).attr('fill', i === 2 ? pink : 'var(--fg)');
-      T(g, tx(e[0]), 92, String(e[0]), {size: 14, w: 700, a: 'middle'});
-      T(g, tx(e[0]), 134, e[1], {size: 12, a: 'middle', fill: 'var(--sub)'});
+      g.append('path').attr('d', `M${x},${base} C${x - h * .28},${base} ${x - h * .3},${base - h * .7} ${x - h * .12},${base - h} L${x + h * .12},${base - h} C${x + h * .3},${base - h * .7} ${x + h * .28},${base} ${x},${base} Z`).attr('fill', ivory).attr('stroke', '#c9b892');
+      T(g, x, base - h - 8, lab, {size: 12, w: 600, fill: 'var(--sub)', a: 'middle'});
+      return g;
+    };
+    const fMx = fig(x0 + 14 * cm, mx * cm, `${mx} cm`);
+    const fMn = fig(x0 + 9 * cm, mn * cm, `${mn} cm`);
+    T(svg, x0 + 11.5 * cm, base + 58, 'Typical figurines of the period', {size: 12, w: 600, fill: 'var(--sub)', a: 'middle'});
+    // the birds, drawn at length len cm
+    const s = len * cm / 80;
+    const bird1 = svg.append('g').attr('transform', `translate(${x0 + .3 * cm},${base - ht * cm}) scale(${s})`).attr('opacity', 0);
+    bird1.append('path').attr('d', 'M4,30 C4,18 16,10 30,12 C38,4 52,2 60,8 C66,10 72,12 79,14 L68,18 C66,26 58,36 40,38 C24,40 8,38 4,30 Z').attr('fill', ivory).attr('stroke', teal).attr('stroke-width', 2.4 / s);
+    bird1.append('circle').attr('cx', 61).attr('cy', 11).attr('r', 2).attr('fill', teal);
+    const bird2 = svg.append('g').attr('transform', `translate(${x0 + 2.8 * cm},${base - ht * cm}) scale(${s})`).attr('opacity', 0);
+    bird2.append('path').attr('d', 'M8,30 L30,24 L18,2 L42,18 L50,18 L72,4 L62,24 C60,32 48,38 32,36 C22,36 12,34 8,30 Z').attr('fill', ivory).attr('stroke', teal).attr('stroke-width', 2.4 / s);
+    const call = svg.append('g').attr('opacity', 0);
+    call.append('line').attr('x1', x0 + 1.3 * cm).attr('x2', x0 + 1.3 * cm).attr('y1', base - ht * cm - 6).attr('y2', 146).attr('stroke', teal);
+    T(call, x0, 120, 'The new birds', {size: 15, w: 700, fill: teal});
+    T(call, x0, 138, `about ${len} × ${ht} cm each`, {size: 12, fill: 'var(--sub)'});
+    T(svg, 30, 428, `They weigh ${f['bd-w1'].value} g and ${f['bd-w2'].value} g, about as much as a paperclip each.`, {size: 12, w: 600});
+    T(svg, 30, 446, `Found ${f['bd-apart'].value} m apart in the same layer; Hohle Fels has now yielded ${f['bd-total'].value} bird carvings.`, {size: 12, w: 600});
+    T(svg, 30, 464, 'On-screen size varies; proportions are exact. University of Tübingen via ScienceDaily.', {size: 12, fill: 'var(--sub)'});
+    const set = p => {
+      ticks.forEach((t, i) => { const a = stage(p, i / ticks.length * .3, i / ticks.length * .3 + .04); t.tk.attr('opacity', a); if (t.tx) t.tx.attr('opacity', a); });
+      fMx.attr('opacity', stage(p, .3, .42)); fMn.attr('opacity', stage(p, .4, .52));
+      bird1.attr('opacity', stage(p, .6, .72)); bird2.attr('opacity', stage(p, .7, .82));
+      call.attr('opacity', stage(p, .82, .95));
+    };
+    return mkTw(3800, set);
+  }
+
+  /* ---------- 5. Society: a still record ---------- */
+  function art_forthood(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', dim = '#48484a';
+    const fs = f['fh-fs'].value, last = f['fh-last'].value, now = f['fh-exec'].value, yr = f['fh-yr'].value;
+    svg.attr('aria-label', `A plain timeline: last military firing-squad execution ${fs}, last military execution ${last}, then ${f['fh-gap'].value} years until ${now}. The squad: ${f['fh-live'].value} soldiers with live rounds, ${f['fh-blank'].value} with blanks, ${f['fh-off'].value} officer. ${f['fh-killed'].value} marks for the people killed in ${yr}.`);
+    T(svg, 30, 32, 'The long gap, and the squad', {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, 'US military executions. Shown still.', {size: 13, fill: sub});
+    const sx = d3.scaleLinear().domain([fs - 5, now + 4]).range([40, 600]);
+    const ty = 130;
+    svg.append('line').attr('x1', sx(fs - 5)).attr('x2', sx(now + 4)).attr('y1', ty).attr('y2', ty).attr('stroke', dim).attr('stroke-width', 2);
+    svg.append('line').attr('x1', sx(last)).attr('x2', sx(now)).attr('y1', ty).attr('y2', ty).attr('stroke', '#7fb2ff').attr('stroke-width', 2);
+    [[fs, 'last by firing squad'], [last, 'last military execution'], [now, 'Hasan']].forEach(([y, lab], i) => {
+      svg.append('circle').attr('cx', sx(y)).attr('cy', ty).attr('r', 5).attr('fill', fg);
+      T(svg, sx(y), ty - 14, String(y), {size: 13, w: 700, fill: fg, a: i === 2 ? 'end' : 'middle'});
+      T(svg, sx(y), ty + 22, lab, {size: 11.5, fill: sub, a: i === 2 ? 'end' : i === 0 ? 'start' : 'middle'});
+    });
+    T(svg, (sx(last) + sx(now)) / 2, ty - 14, `${f['fh-gap'].value} years`, {size: 13, w: 700, fill: '#7fb2ff', a: 'middle'});
+    // the squad
+    T(svg, 30, 206, `The squad: ${f['fh-squad'].value} soldiers`, {size: 13, w: 700, fill: fg});
+    const kinds = [].concat(d3.range(f['fh-live'].value).map(() => 'live'), d3.range(f['fh-blank'].value).map(() => 'blank'), d3.range(f['fh-off'].value).map(() => 'off'));
+    kinds.forEach((k, i) => {
+      const x = 30 + i * 22 + (k === 'blank' ? 14 : 0) + (k === 'off' ? 28 : 0);
+      svg.append('rect').attr('x', x).attr('y', 220).attr('width', 14).attr('height', 30).attr('rx', 4)
+        .attr('fill', k === 'live' ? fg : 'none').attr('stroke', k === 'off' ? '#7fb2ff' : fg).attr('stroke-width', 1.4).attr('stroke-dasharray', k === 'blank' ? '3 2' : null);
+    });
+    T(svg, 30, 268, `${f['fh-live'].value} live rounds`, {size: 11.5, fill: sub});
+    T(svg, 30 + 4 * 22 + 14, 268, `${f['fh-blank'].value} blanks`, {size: 11.5, fill: sub});
+    T(svg, 30 + 13 * 22 + 28, 268, 'officer', {size: 11.5, fill: '#7fb2ff'});
+    // the victims, still
+    T(svg, 30, 316, `Killed at Fort Hood in ${yr}`, {size: 13, w: 700, fill: fg});
+    d3.range(f['fh-killed'].value).forEach(i => svg.append('circle').attr('cx', 38 + i * 22).attr('cy', 336).attr('r', 7).attr('fill', sub));
+    T(svg, 30, 366, `${f['fh-killed'].value} people. More than ${f['fh-wounded'].value} were wounded.`, {size: 12, fill: sub});
+    T(svg, 30, 428, 'The Supreme Court turned down his final appeal minutes before the execution.', {size: 12, w: 600, fill: fg});
+    T(svg, 30, 446, 'A planned livestream was dropped after the president overruled it.', {size: 12, w: 600, fill: fg});
+    T(svg, 30, 464, 'Timeline to scale. US Army, NBC News, Scripps News.', {size: 12, fill: sub});
+    return still(() => {});
+  }
+
+  /* ---------- 6. Business: the bill, in credits ---------- */
+  function art_outlook(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), blue = '#0a84ff', pale = '#9ccfff', grey = '#8e8e93';
+    const unit = f['ms-unit'].value, hi = f['ms-cost'].value, lo = f['ms-low'].value;
+    const nH = Math.round(hi / unit), nL = Math.round(lo / unit);
+    svg.attr('aria-label', `${nH} credit slips, each ${unit} million dollars: ${nL} solid for the low-end estimate of more than ${lo} million, the rest lighter up to nearly ${hi} million. Below, growth guidance of ${f['ms-g'].value}% with ${f['ms-h1'].value} to ${f['ms-h2'].value} points shaded off.`);
+    T(svg, 30, 32, 'Refunds for a day without email', {size: 21, w: 700});
+    T(svg, 30, 54, `Each slip is $${unit}m of service credits or lost revenue.`, {size: 13, fill: 'var(--sub)'});
+    const cols = 10, sw = 48, sh = 30;
+    const slips = d3.range(nH).map(i => {
+      const x = 40 + (i % cols) * (sw + 8), y = 76 + Math.floor(i / cols) * (sh + 8);
+      const g = svg.append('g').attr('transform', `translate(${x},${y})`).attr('opacity', 0);
+      g.append('rect').attr('width', sw).attr('height', sh).attr('rx', 5).attr('fill', i < nL ? blue : pale);
+      g.append('path').attr('d', `M8,10 L${sw - 8},10 M8,18 L${sw - 18},18`).attr('stroke', '#fff').attr('stroke-opacity', .8).attr('stroke-width', 2);
       return g;
     });
-    // high court pillars
-    T(svg, 30, 182, 'High court rulings on the marriage ban', {size: 13, w: 700});
-    const pillars = d3.range(all).map(i => {
-      const x = 50 + i * 60, on = i < yes, g = svg.append('g').attr('transform', `translate(${x},200)`);
-      g.append('path').attr('d', 'M0,12 L22,0 L44,12 Z').attr('fill', on ? pink : grey);
-      [6, 18, 30].forEach(cx => g.append('rect').attr('x', cx).attr('y', 16).attr('width', 7).attr('height', 46).attr('fill', on ? pink : grey));
-      g.append('rect').attr('y', 64).attr('width', 44).attr('height', 6).attr('fill', on ? pink : grey);
-      return g.attr('opacity', 0);
-    });
-    T(svg, 50, 296, `${yes} of ${all}: unconstitutional`, {size: 12.5, w: 700, fill: pink});
-    T(svg, 50 + yes * 60, 296, `Tokyo, ${f['jp-tokyo'].value}`, {size: 11.5, fill: 'var(--sub)'});
-    // G7
-    T(svg, 410, 182, 'The G7', {size: 13, w: 700});
-    const ring = d3.range(g7).map(i => {
-      const a = -Math.PI / 2 + i * 2 * Math.PI / g7, x = 500 + Math.cos(a) * 58, y = 252 + Math.sin(a) * 52, jp = i === 0;
-      const c = svg.append('circle').attr('cx', x).attr('cy', y).attr('r', 13).attr('fill', jp ? 'none' : violet).attr('stroke', jp ? pink : violet).attr('stroke-width', 2).attr('opacity', 0);
-      return c;
-    });
-    T(svg, 500, 256, 'Japan ↑', {size: 11.5, w: 700, a: 'middle', fill: pink});
-    T(svg, 410, 340, 'Hollow: the one G7 country', {size: 11.5, fill: 'var(--sub)'});
-    T(svg, 410, 355, 'without same-sex marriage.', {size: 11.5, fill: 'var(--sub)'});
-    T(svg, 30, 410, 'The judge: same-sex unions “fall within the definition of marriage”.', {size: 12, w: 600});
-    T(svg, 30, 428, 'The government: the law does not anticipate marriage between people of the same sex.', {size: 12, w: 600});
-    T(svg, 30, 446, 'The ruling sets no binding precedent; the city is considering an appeal.', {size: 12, w: 600});
-    T(svg, 30, 464, 'Timeline to scale by year. Via NBC News and Japan Today.', {size: 12, fill: 'var(--sub)'});
+    const yb = 76 + Math.ceil(nH / cols) * (sh + 8) + 8;
+    T(svg, 40, yb + 8, `Low end: more than $${lo}m`, {size: 12.5, w: 700, fill: blue});
+    T(svg, 600, yb + 8, `High end: nearly $${hi}m`, {size: 12.5, w: 700, fill: '#5aa9ff', a: 'end'});
+    // growth bar
+    const sx = d3.scaleLinear().domain([0, 20]).range([0, 520]);
+    const gy = yb + 54, g = f['ms-g'].value, h1 = f['ms-h1'].value, h2 = f['ms-h2'].value;
+    T(svg, 40, gy - 10, 'Microsoft 365 commercial cloud: growth guided', {size: 13, w: 700});
+    svg.append('rect').attr('x', 40).attr('y', gy).attr('width', sx(g)).attr('height', 22).attr('rx', 5).attr('fill', grey).attr('opacity', .35);
+    const keep = svg.append('rect').attr('x', 40).attr('y', gy).attr('height', 22).attr('rx', 5).attr('fill', blue).attr('width', sx(g));
+    const cut = svg.append('rect').attr('x', 40 + sx(g - h2)).attr('y', gy).attr('width', sx(h2)).attr('height', 22).attr('fill', 'none').attr('stroke', '#ff453a').attr('stroke-dasharray', '3 2').attr('opacity', 0);
+    T(svg, 40 + sx(g) + 8, gy + 16, `${g}%`, {size: 13, w: 700});
+    const cutT = T(svg, 40 + sx(g - h2), gy + 42, `the outage could take ${h1}–${h2} points off`, {size: 12, w: 700, fill: '#ff453a'}).attr('opacity', 0);
+    T(svg, 30, 428, `Outlook went down on ${f['ms-d1'].value}–${f['ms-d2'].value} November for nearly a day; Europe and Asia fared worst.`, {size: 12, w: 600});
+    T(svg, 30, 446, 'Customers get credits when uptime falls below what their contracts promise.', {size: 12, w: 600});
+    T(svg, 30, 464, 'Estimate by Judson Althoff, Microsoft. Slips and bar to scale. CNBC.', {size: 12, fill: 'var(--sub)'});
     const set = p => {
-      const k = ease(stage(p, 0, .4)), xNow = tx(ev[0][0]) + (tx(ev[2][0]) - tx(ev[0][0])) * k;
-      prog.attr('x2', xNow);
-      dots.forEach((d, i) => d.attr('opacity', xNow >= tx(ev[i][0]) - 1 ? 1 : 0));
-      pillars.forEach((g, i) => g.attr('opacity', stage(p, .45 + i * .05, .5 + i * .05)));
-      ring.forEach((c, i) => c.attr('opacity', stage(p, .78 + i * .03, .82 + i * .03)));
+      slips.forEach((s, i) => s.attr('opacity', stage(p, i / nH * .6, i / nH * .6 + .03)));
+      const k = ease(stage(p, .7, .95));
+      keep.attr('width', sx(g) - sx(h1) * k);
+      cut.attr('opacity', k); cutT.attr('opacity', stage(p, .9, 1));
     };
     return mkTw(4000, set);
   }
 
-  /* ---------- 6. Business: lifts dropping down a shaft ---------- */
-  function art_nvidia(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), red = '#ff375f', grey = '#8e8e93';
-    const rows = [['Nvidia', 'nv-drop', true], ['AMD', 'nv-amd'], ['Intel', 'nv-intc'], ['Broadcom', 'nv-avgo'], ['Micron', 'nv-mu']].map(([n, k, hi]) => ({n, v: f[k].value, hi: !!hi}));
-    const typ = f['nv-typ'].value;
-    svg.attr('aria-label', `Five lift shafts, one per chipmaker, each car dropping by its share-price fall by 10am on Friday: ${rows.map(r => `${r.n} ${r.v}%`).join(', ')}. A dashed line marks Nvidia's typical daily move of ${typ}%.`);
-    T(svg, 30, 32, 'Going down: chip shares on Friday morning', {size: 21, w: 700});
-    T(svg, 30, 54, 'Fall by 10am in New York. Each floor is one percentage point.', {size: 13, fill: 'var(--sub)'});
-    const sy = d3.scaleLinear().domain([0, 10]).range([96, 366]);
-    d3.range(0, 11).forEach(v => { svg.append('line').attr('x1', 62).attr('x2', 560).attr('y1', sy(v)).attr('y2', sy(v)).attr('stroke', 'var(--line)'); T(svg, 54, sy(v) + 4, v === 0 ? '0' : `−${v}%`, {size: 10.5, a: 'end', fill: 'var(--sub)'}); });
-    svg.append('line').attr('x1', 62).attr('x2', 560).attr('y1', sy(typ)).attr('y2', sy(typ)).attr('stroke', 'var(--fg)').attr('stroke-dasharray', '5 4');
-    T(svg, 566, sy(typ) - 2, 'Nvidia’s', {size: 10.5, fill: 'var(--sub)'}); T(svg, 566, sy(typ) + 11, 'typical day', {size: 10.5, fill: 'var(--sub)'});
-    const cars = rows.map((r, i) => {
-      const x = 92 + i * 96;
-      svg.append('rect').attr('x', x - 4).attr('y', sy(0)).attr('width', 64).attr('height', sy(10) - sy(0)).attr('fill', 'none').attr('stroke', 'var(--line)');
-      svg.append('line').attr('x1', x + 28).attr('x2', x + 28).attr('y1', sy(0)).attr('y2', sy(10)).attr('stroke', 'var(--line)').attr('stroke-dasharray', '1 3');
-      T(svg, x + 28, 86, r.n, {size: 12.5, w: 700, a: 'middle', fill: r.hi ? red : 'var(--fg)'});
-      const cable = svg.append('line').attr('x1', x + 28).attr('x2', x + 28).attr('y1', sy(0)).attr('stroke', r.hi ? red : grey).attr('stroke-width', 1.5);
-      const car = svg.append('g');
-      car.append('rect').attr('x', 0).attr('y', -22).attr('width', 56).attr('height', 22).attr('rx', 3).attr('fill', r.hi ? red : grey);
-      const lbl = T(car, 28, -7, '', {size: 11.5, w: 700, a: 'middle', fill: '#fff'});
-      return {x, v: r.v, car, lbl, cable};
+  /* ---------- 7. Culture: an arch of cardboard tubes ---------- */
+  function art_ban(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), card = '#c8a06a', cardD = '#8a6a3e', gold = '#ffd60a', fg = '#f5f5f7', sub = '#a1a1a6';
+    const show = f['bn-show'].value, yrs = f['bn-yrs'].value;
+    svg.attr('aria-label', `An arch built from the ends of cardboard tubes, appearing one by one; the number of tubes is illustrative. Below, a timeline of Shigeru Ban's career from ${f['bn-born'].value} to ${show}, with the ${yrs} years since the museum opened marked.`);
+    T(svg, 30, 32, 'An arch of paper', {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, 'Tube ends, seen head-on. Number of tubes illustrative.', {size: 13, fill: sub});
+    const cx = 320, cy = 262, R = 170, rt = 13, nT = 33;
+    const tubes = d3.range(nT).map(i => {
+      const a = Math.PI - i / (nT - 1) * Math.PI;
+      const x = cx + R * Math.cos(a), y = cy - R * Math.sin(a);
+      const g = svg.append('g').attr('transform', `translate(${x},${y})`).attr('opacity', 0);
+      g.append('circle').attr('r', rt).attr('fill', card);
+      g.append('circle').attr('r', rt - 4).attr('fill', cardD);
+      return g;
     });
-    T(svg, 30, 410, `Nvidia traded at $${f['nv-px'].value} at 10am.`, {size: 12, w: 600});
-    T(svg, 30, 428, 'Trigger: a Semafor report that its 10-Q filing would be late. No reason given.', {size: 12, w: 600});
-    T(svg, 30, 446, `Rivals fell on a report that OpenAI is missing revenue targets. Nasdaq closed down ${f['nv-ndx'].value}%.`, {size: 12, w: 600});
-    T(svg, 30, 464, 'Falls to scale. 10am figures from GuruFocus.', {size: 12, fill: 'var(--sub)'});
-    const set = p => cars.forEach((c, i) => {
-      const k = d3.easeBounceOut(stage(p, i * .06, .7 + i * .06)), v = c.v * k;
-      c.car.attr('transform', `translate(${c.x},${sy(v)})`); c.cable.attr('y2', sy(v) - 22);
-      c.lbl.text(`−${v.toFixed(1)}%`);
+    svg.append('line').attr('x1', cx - R - 40).attr('x2', cx + R + 40).attr('y1', cy + rt + 2).attr('y2', cy + rt + 2).attr('stroke', '#48484a');
+    // timeline
+    const born = f['bn-born'].value, sx = d3.scaleLinear().domain([born, f['bn-end'].value]).range([40, 600]), ty = 340;
+    svg.append('line').attr('x1', sx(born)).attr('x2', sx(f['bn-end'].value)).attr('y1', ty).attr('y2', ty).attr('stroke', '#636366').attr('stroke-width', 2);
+    const span = svg.append('line').attr('x1', sx(show - yrs)).attr('y1', ty).attr('y2', ty).attr('stroke', gold).attr('stroke-width', 4).attr('x2', sx(show - yrs));
+    const spanT = T(svg, sx(show), ty - 12, `${yrs} years since the museum opened`, {size: 11.5, w: 700, fill: gold, a: 'end'}).attr('opacity', 0);
+    const marks = [['bn-born', 'born, Tokyo', 'start'], ['bn-kobe', 'Kobe: paper houses', 'middle'], ['bn-cc', 'Christchurch', 'end'], ['bn-pz', 'Pritzker', 'start'], ['bn-end', 'show closes', 'end']];
+    marks.forEach(([id, lab, a], i) => {
+      const x = sx(f[id].value), dy = i % 2 ? 0 : 0;
+      svg.append('circle').attr('cx', x).attr('cy', ty).attr('r', 3.5).attr('fill', fg);
+      const lo = i === 2 || i === 4 ? 1 : 0;
+      T(svg, x, ty + 20 + lo * 30, String(f[id].value), {size: 12, w: 700, fill: fg, a});
+      T(svg, x, ty + 34 + lo * 30, lab, {size: 11, fill: sub, a});
     });
-    return mkTw(3400, set);
-  }
-
-  /* ---------- 7. Culture: the floor plan, thinned ---------- */
-  function art_basel(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), gold = '#ffd60a', pink = '#ff6482', dim = '#3a3a3c';
-    const ly = f['ab-ly'].value, now = f['ab-n'].value, gone = ly - now;
-    svg.attr('aria-label', `A fair floor plan of ${ly} booths, one per gallery in the main section last year. ${gone} fade to empty outlines, leaving ${now}. One booth glows gold for a $${f['ab-pic'].value}m Picasso.`);
-    T(svg, 30, 32, 'The main hall, thinned out', {size: 21, w: 700, fill: '#f5f5f7'});
-    T(svg, 30, 54, `Each square is one gallery in the main section. Outlines: the ${gone} gone since 2025.`, {size: 13, fill: '#a1a1a6'});
-    const cols = 19, bw = 24, bh = 15;
-    const xy = i => { const c = i % cols, r = Math.floor(i / cols); return [32 + c * 30 + (c >= 10 ? 8 : 0), 80 + r * 22 + (r >= 6 ? 10 : 0)]; };
-    const rng = d3.randomLcg(7), order = d3.shuffler(rng)(d3.range(ly)), goneSet = new Set(order.slice(0, gone)), star = order[gone + 40];
-    const booths = d3.range(ly).map(i => {
-      const [x, y] = xy(i);
-      return {el: svg.append('rect').attr('x', x).attr('y', y).attr('width', bw).attr('height', bh).attr('rx', 3).attr('fill', '#636366').attr('stroke', 'none').attr('opacity', 0), out: goneSet.has(i), star: i === star, x, y};
-    });
-    const sb = booths.find(b => b.star);
-    const call = svg.append('g').attr('opacity', 0);
-    call.append('line').attr('x1', sb.x + bw / 2).attr('y1', sb.y + bh).attr('x2', sb.x + bw / 2).attr('y2', 378).attr('stroke', gold);
-    T(call, Math.min(sb.x + bw / 2, 420), 394, `A Picasso, $${f['ab-pic'].value}m`, {size: 13, w: 700, fill: gold, a: 'middle'});
-    T(svg, 30, 428, `Floor space down about ${f['ab-fp'].value}%. ${f['ab-all'].value} exhibitors across all sections. Open until Sunday.`, {size: 12, w: 600, fill: '#f5f5f7'});
-    T(svg, 30, 446, `Also sold: a Cecily Brown for $${f['ab-cb'].value}m at David Zwirner. Prices as reported by galleries.`, {size: 12, w: 600, fill: '#f5f5f7'});
-    T(svg, 30, 464, 'Booth layout illustrative; counts exact. The Art Newspaper.', {size: 12, fill: '#a1a1a6'});
+    T(svg, 30, 446, `Tickets €${f['bn-p1'].value} to €${f['bn-p3'].value}, depending on how many galleries are open.`, {size: 12, w: 600, fill: fg});
+    T(svg, 30, 464, 'Timeline to scale. Centre Pompidou-Metz via Artdaily and the City of Metz.', {size: 12, fill: sub});
     const set = p => {
-      booths.forEach((b, i) => {
-        const a = stage(p, i / ly * .4, i / ly * .4 + .05), k = stage(p, .55, .8);
-        b.el.attr('opacity', a);
-        if (b.out) b.el.attr('fill', k > .5 ? 'none' : '#636366').attr('stroke', k > .5 ? pink : 'none').attr('stroke-dasharray', '3 2').attr('opacity', a * (1 - k * .4));
-        if (b.star) b.el.attr('fill', p > .85 ? gold : '#636366');
-      });
-      call.attr('opacity', stage(p, .85, 1));
+      tubes.forEach((t, i) => { const a = stage(p, i / nT * .6, i / nT * .6 + .05); t.attr('opacity', a).attr('transform', `translate(${cx + R * Math.cos(Math.PI - i / (nT - 1) * Math.PI)},${cy - R * Math.sin(Math.PI - i / (nT - 1) * Math.PI) + (1 - a) * 18})`); });
+      const k = ease(stage(p, .7, .92));
+      span.attr('x2', sx(show - yrs) + (sx(show) - sx(show - yrs)) * k);
+      spanT.attr('opacity', stage(p, .9, 1));
     };
     return mkTw(4200, set);
   }
 
-  const BUILD = {miners: art_miners, jobs: art_jobs, quake: art_quake, sucker: art_sucker, japan: art_japan, nvidia: art_nvidia, basel: art_basel};
+  const BUILD = {channel: art_channel, bitcoin: art_bitcoin, hormuz: art_hormuz, birds: art_birds, forthood: art_forthood, outlook: art_outlook, ban: art_ban};
 
 
 
