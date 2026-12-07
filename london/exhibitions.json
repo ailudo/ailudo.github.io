@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:43:35+00:00",
+ "updated": "2026-12-07T01:45:03+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -759,18 +759,6 @@
    "url": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend"
   },
   {
-   "id": "ch-wakaliga",
-   "venue": "chisenhale",
-   "short": "Wakaliga Uganda",
-   "title": "Kibuuka Omumbaale",
-   "artists": "Wakaliga Uganda",
-   "start": "2026-10-02",
-   "end": "2026-12-06",
-   "admission": "free",
-   "discipline": "Photography & moving image",
-   "url": "https://chisenhale.org.uk/project/wakaliga-uganda/"
-  },
-  {
    "id": "rr-sturtevant",
    "venue": "raven-row",
    "short": "Sturtevant",
@@ -1451,20 +1439,6 @@
    "site": "South Kensington"
   },
   {
-   "id": "ica-momostar",
-   "venue": "ica",
-   "short": "Maite de Orbe",
-   "title": "MOMOSTAR: Unbaptising Exhibition",
-   "artists": "Maite de Orbe",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "admission": "paid",
-   "price": "£3 (opening night free, booking essential)",
-   "discipline": null,
-   "url": "https://www.ica.art/talks/momostar",
-   "note": "In the Upper Gallery"
-  },
-  {
    "id": "saatchi-deadly-prey",
    "venue": "saatchi",
    "short": "Art of Ghana's Mobile Cinema",
@@ -1486,7 +1460,8 @@
    "end": null,
    "admission": "free",
    "discipline": "Sculpture & installation",
-   "url": "https://www.saatchigallery.com/exhibition/conversations-with-strangers"
+   "url": "https://www.saatchigallery.com/exhibition/conversations-with-strangers",
+   "endText": "January 2027"
   },
   {
    "id": "cac-merlin-james",
@@ -1508,10 +1483,10 @@
    "short": "Phillip King",
    "artists": "Phillip King",
    "start": "2027-01-29",
-   "end": "2027-03-14",
+   "end": "2027-04-25",
    "admission": "check",
    "price": null,
-   "url": "https://www.e-flux.com/announcements/6784261/exhibition-programme-2026-27",
+   "url": "https://www.e-flux.com/announcements/6788214/exhibition-programme-2027-28",
    "discipline": "Sculpture & installation"
   },
   {
