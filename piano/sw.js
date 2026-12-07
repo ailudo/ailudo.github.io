@@ -1,6 +1,6 @@
 // Offline support for the Piano app. Same-origin files: network first, so new pieces and fixes
 // arrive straight away, with the cached copy when offline. Fonts and piano samples: cache first.
-const VERSION = '898d1af0af';
+const VERSION = '64e0a3c982';
 const CACHE = 'piano-' + VERSION;
 const BASE = new URL('./', self.location).pathname;   // /piano/ on the site
 const PRECACHE = [

@@ -72,3 +72,9 @@ footer a{color:inherit}
 #mvts{display:inline-flex;gap:2px;background:var(--night-2);border-radius:8px;padding:2px;align-self:center}
 #mvts a{padding:4px 10px;border-radius:6px;color:var(--mist);text-decoration:none;font-size:14px}
 #mvts a[aria-current="page"]{background:var(--night-3);color:var(--ivory)}
+#micMeter{display:none;width:46px;height:6px;border-radius:3px;background:var(--night-3);overflow:hidden}
+#micMeter b{display:block;height:100%;width:0;background:#7FD49A;transition:width .08s linear}
+#midi.mic #micMeter{display:inline-block}
+#midi.mic i{background:#7FD49A;box-shadow:0 0 8px #7FD49A}
+#midi.mic{color:var(--ivory)}
+#midi button + button{margin-left:-2px}

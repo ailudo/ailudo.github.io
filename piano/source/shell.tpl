@@ -16,7 +16,7 @@
     <a id="back" href="../">All pieces</a>
     <h1>{H1}<span>{COMPOSER}</span></h1>{MVTS}
     <div id="where" aria-live="polite">Bar <b id="barNo">0</b> of <span id="barTotal"></span></div>
-    <div id="midi"><i></i><span id="midiName">No MIDI keyboard</span><button id="midiBtn" type="button">Connect</button></div>
+    <div id="midi"><i></i><span id="midiName">No MIDI keyboard</span><button id="midiBtn" type="button">Connect</button><button id="micBtn" type="button">Use microphone</button><span id="micMeter" aria-hidden="true"><b></b></span></div>
   </header>
 
   <div id="controls">
@@ -39,13 +39,14 @@
     <div class="group"><label class="lbl" for="tempo">Tempo</label><input type="range" id="tempo" min="30" max="120" value="80"><span id="tempoVal">80%</span></div>
     <div class="group"><label class="lbl" for="sound">App sound</label><select id="sound">
       <option value="laptop">Laptop</option><option value="piano">Through my piano</option><option value="off">Off</option></select></div>
+    <div class="group" id="micGroup" hidden><label class="lbl" for="micSens">Mic sensitivity</label><input type="range" id="micSens" min="0" max="100" value="50"></div>
     <div class="group"><button class="btn" id="restart" type="button">Start again</button></div>
     <div id="stats" aria-live="polite"></div>
   </div>
 
   <div id="score" title="Click a note to start from there">
     <div id="strip"><div id="cursor"></div></div>
-    <div class="hint">Click any note to start there. Arrow keys step, space plays.</div>
+    <div class="hint">Click or tap any note to start there. Arrow keys step, space plays.</div>
   </div>
   <div id="bars" aria-label="Bars"></div>
   <div id="fall"><canvas id="fallC" aria-hidden="true"></canvas><div id="msg"></div></div>

@@ -35,3 +35,13 @@ Rebuild:
 page, score and (once fetched) the piano samples and fonts available offline. After changing pages or adding a piece,
 run `make_site.py`, copy `shelf.html` to the output's `index.html`, then run `app/pwa.py`: it adds the app links to
 every page and rewrites `sw.js` with the new file list and a new version, so installed apps pick up the change.
+
+## Microphone mode
+
+`player.js` can listen through the microphone instead of MIDI (for iPad, or any piano without MIDI). The score
+already knows which notes come next, so it only confirms them: a note counts when its fundamental and first
+harmonics rise clearly (one attack can satisfy only one step), rises explained by a lower note's overtones or by the
+chord just played are ignored, and once one note of a chord is heard the rest only need to be sounding.
+`mictest/render.py` synthesises piano performances as WAV files (right, wrong, soft, bright, pedalled, noisy) and
+`mictest/evaluate.py` plays them through the detector with `piano.micTest(url)` and scores every step as on time,
+late or early.

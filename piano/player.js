@@ -41,6 +41,7 @@ function audio() {
 }
 function playNote(p, dur, when = 0, vel = 0.6) {
   if (S.sound === 'off') return;
+  if (typeof mic !== 'undefined') { const end = performance.now() + (when + Math.max(0.25, dur) + 0.6) * 1000; mic.appNotes.set(p, Math.max(mic.appNotes.get(p) || 0, end)); }
   if (S.sound === 'piano' && midiOut) {
     const t0 = performance.now() + when * 1000;
     midiOut.send([0x90, p, Math.round(vel * 110)], t0);
@@ -159,7 +160,7 @@ let autoTimer = null;
 function goto(k, instant) {
   clearTimeout(autoTimer);
   if (k >= S.steps.length) { finish(); return; }
-  S.i = Math.max(0, k); S.satisfied = new Set();
+  S.i = Math.max(0, k); S.satisfied = new Set(); mic.prevFirst = mic.curFirst ?? performance.now(); mic.curFirst = null; mic.stepAt = performance.now(); mic.chordUntil = 0; mic.chordStep = -1;
   $('#barNo').textContent = S.steps[S.i].b; $('#msg').innerHTML = '';
   placeStrip(instant || reduceMotion); paintScore(); paintBars(); drawKeys();
   if (instant) S.tView = S.steps[S.i].t;
@@ -223,13 +224,13 @@ function noteOn(p, vel = 80, fromScreen = false) {
   updateStats(); checkDone();
 }
 function noteOff(p) { S.held.delete(p); drawKeys(); }
-function updateStats() { $('#stats').textContent = S.right + S.wrong ? `${S.right} right, ${S.wrong} wrong` : ''; }
+function updateStats() { $('#stats').textContent = !(S.right + S.wrong) ? '' : (mic.on && !S.wrong) ? `${S.right} notes heard` : `${S.right} right, ${S.wrong} wrong`; }
 
 // Web MIDI
 let midiAccess = null;
 async function connectMIDI() {
   if (!navigator.requestMIDIAccess) {
-    $('#midiName').textContent = 'This browser can’t read MIDI. Try Chrome, Edge or Firefox.'; $('#midiBtn').hidden = true; return;
+    noMidiMessage(); return;
   }
   try {
     midiAccess = await navigator.requestMIDIAccess();
@@ -248,6 +249,188 @@ function onMIDI(e) {
   if (cmd === 0x90 && d2 > 0) noteOn(d1, d2);
   else if (cmd === 0x80 || (cmd === 0x90 && d2 === 0)) noteOff(d1);
   else if (cmd === 0xB0 && d1 === 64) { S.pedal = d2 >= 64; drawKeys(); }
+}
+
+
+// ---------- microphone ----------
+// The score already knows which notes come next, so the microphone only has to confirm them:
+// an expected note counts when its fundamental and first harmonics jump clearly above both the
+// room's noise and their own level a moment before. Once one note of a chord is heard, the
+// others only need to be sounding.
+const SUBS = [12, 19, 24, 28];
+const HARM = [12, 19, 24, 28, 31, 34, 36];   // octave, twelfth, two octaves, and so on up to the 8th harmonic   // a lower note's 2nd, 3rd, 4th and 5th harmonics
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const mic = { prevFirst: 0, curFirst: null, startedAt: 0, on: false, stream: null, an: [], buf: [], floor: -95, hist: new Map(), fhist: new Map(), onsets: new Map(), lastSat: new Map(), stepAt: 0, chordUntil: 0, sens: 0.5, appNotes: new Map(), last: 0, meter: 0 };
+function noMidiMessage() {
+  $('#midiName').textContent = isIOS
+    ? 'This browser can’t read MIDI. Open this page in the MIDIWeb Browser app, or use the microphone.'
+    : 'This browser can’t read MIDI. Try Chrome or Edge, or use the microphone.';
+  $('#midiBtn').hidden = true;
+}
+async function startMic() {
+  const a = audio();
+  try {
+    mic.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+  } catch (e) {
+    $('#msg').innerHTML = 'The microphone is blocked.<small>Allow microphone access for this site in your browser settings, then tap Use microphone again.</small>';
+    return;
+  }
+  attachMic(a.createMediaStreamSource(mic.stream));
+}
+function attachMic(src) {
+  const a = ac;
+  const sink = a.createGain(); sink.gain.value = 0; sink.connect(a.destination);
+  // long windows resolve the bass and middle, a short one reacts quickly in the treble
+  mic.an = [16384, 8192, 4096].map(n => { const x = a.createAnalyser(); x.fftSize = n; x.smoothingTimeConstant = 0; src.connect(x); x.connect(sink); return x; });
+  mic.buf = mic.an.map(x => new Float32Array(x.frequencyBinCount));
+  mic.on = true; mic.hist.clear(); mic.fhist.clear(); mic.onsets.clear(); mic.lastSat.clear(); mic.stepAt = mic.startedAt = performance.now(); mic.floor = -95;
+  $('#micBtn').textContent = 'Stop microphone'; $('#micGroup').hidden = false; $('#midi').classList.add('mic');
+  $('#midiName').textContent = 'Listening through the microphone';
+  $('#msg').innerHTML = 'Play the lit keys.<small>The score moves on when it hears them. If it misses a note, tap the key on screen or press the right arrow.</small>';
+  updateStats();
+}
+// test hook: run the detector on a recording, with a clock tied to the recording's own position
+async function micTest(url) {
+  const a = audio(); const el = new Audio(url); el.preload = 'auto';
+  await new Promise(r => { el.oncanplaythrough = r; el.load(); });
+  attachMic(a.createMediaElementSource(el)); mic.testEl = el; mic.log = [];
+  await el.play();
+}
+function stopMic() {
+  if (mic.stream) mic.stream.getTracks().forEach(t => t.stop());
+  if (mic.testEl) { mic.testEl.pause(); mic.testEl = null; }
+  mic.on = false; mic.stream = null; mic.an = [];
+  $('#micBtn').textContent = 'Use microphone'; $('#micGroup').hidden = true; $('#midi').classList.remove('mic');
+  if (midiAccess) bindMIDI(); else if (!navigator.requestMIDIAccess) noMidiMessage(); else $('#midiName').textContent = 'No MIDI keyboard';
+  updateStats();
+}
+function pitchLevel(p) {
+  // weighted sum of the note's first harmonics, counting a harmonic only when it stands above the
+  // spots a semitone either side, so a neighbouring note (or its harmonics) cannot pass for this one
+  const f0 = 440 * Math.pow(2, (p - 69) / 12), sr = ac.sampleRate;
+  const k = p < 55 ? 0 : p < 84 ? 1 : 2, x = mic.an[k], b = mic.buf[k], hz = sr / x.fftSize;
+  const at = f => { const c = f / hz, i = Math.floor(c); return Math.max(b[i] ?? -200, b[i + 1] ?? -200); };
+  const W = p < 48 ? [0.4, 1, 0.9, 0.7, 0.5] : p < 72 ? [1, 0.8, 0.6, 0.4, 0.3] : [1, 0.6, 0.3, 0, 0];
+  const semi = Math.pow(2, 1 / 12);
+  let s = 0, lead = 0;
+  for (let h = 1; h <= 5; h++) {
+    if (!W[h - 1]) continue;
+    const f = f0 * h * Math.sqrt(1 + 0.0004 * h * h);   // piano strings run slightly sharp in the upper partials
+    if (f * semi > sr / 2 - 200) break;
+    const v = at(f), side = Math.max(at(f / semi), at(f * semi));
+    const g = Math.max(0, Math.min(1, (v - side - 1) / 6));   // 0 when a neighbour is as loud, 1 when 7 dB clear of it
+    if (h <= 2) lead = Math.max(lead, g);
+    s += W[h - 1] * g * Math.pow(10, v / 20);
+  }
+  return 20 * Math.log10(s * (0.25 + 0.75 * lead) + 1e-12);
+}
+function fundLevel(p) {   // just the note's own fundamental, and only if it stands above its neighbours
+  const f = 440 * Math.pow(2, (p - 69) / 12), k = p < 55 ? 0 : p < 84 ? 1 : 2, x = mic.an[k], b = mic.buf[k], hz = ac.sampleRate / x.fftSize;
+  const at = g => { const i = Math.floor(g / hz); return Math.max(b[i] ?? -200, b[i + 1] ?? -200); };
+  const semi = Math.pow(2, 1 / 12), v = at(f);
+  const g = Math.max(0, Math.min(1, (v - Math.max(at(f / semi), at(f * semi)) - 1) / 6));
+  return Math.max(0, v - mic.floor) * g;
+}
+function masked(p, now) {   // the app's own sound, or a harmonic of it
+  for (const [q, end] of mic.appNotes) {
+    if (end < now) { mic.appNotes.delete(q); continue; }
+    const d = Math.abs(p - q); if (d === 0 || d === 12 || d === 19 || d === 24 || d === 28) return true;
+  }
+  return false;
+}
+function micTick(now) {
+  if (!mic.on || S.mode !== 'wait' || now - mic.last < 18) return;
+  mic.last = now;
+  mic.an.forEach((x, k) => x.getFloatFrequencyData(mic.buf[k]));
+  // room noise: median level between 80 Hz and 4 kHz in the short window
+  const b = mic.buf[2], hz = ac.sampleRate / mic.an[2].fftSize, lo = Math.round(80 / hz), hi = Math.round(4000 / hz);
+  const band = Array.from(b.subarray(lo, hi), v => (isFinite(v) ? Math.max(v, -140) : -140)).sort((x, y) => x - y);
+  const med = band[band.length >> 1], peak = band[band.length - 1];
+  if (now - mic.startedAt < 600) { mic.floor = isFinite(mic.floor) && now - mic.startedAt > 300 ? Math.max(mic.floor, med) : med; return; }   // listen to the room first
+  // the floor follows quieter rooms quickly but rises only slowly, so the music itself doesn't lift it
+  mic.floor = med < mic.floor ? mic.floor * 0.7 + med * 0.3 : mic.floor * 0.995 + med * 0.005;
+  mic.meter = Math.max(0, Math.min(1, (peak - mic.floor - 15) / 45));
+  $('#micMeter b').style.width = (mic.meter * 100) + '%';
+  const st = S.steps[S.i]; if (!st) return;
+  const P = 26 - 16 * mic.sens, R = 9 - 5 * mic.sens;   // presence and rise thresholds, in dB
+
+  // 1. levels: every note of this step and the next two, plus fundamentals around them for the octave checks
+  const watch = new Set(); for (let k = S.i; k < Math.min(S.steps.length, S.i + 3); k++) S.steps[k].n.forEach(n => watch.add(n.p));
+  const fw = new Set(); for (const p of watch) { fw.add(p); fw.add(p + 12); for (const d of SUBS) { fw.add(p - d); fw.add(p - d + 12); } }
+  const track = (map, keys, fn) => {
+    for (const p of keys) { let h = map.get(p); if (!h) map.set(p, h = []); h.push([now, fn(p)]); while (h.length && h[0][0] < now - 700) h.shift(); }
+    for (const p of map.keys()) if (!keys.has(p)) map.delete(p);
+  };
+  track(mic.hist, watch, p => Math.max(0, pitchLevel(p) - mic.floor - 9));
+  track(mic.fhist, fw, fundLevel);
+  // rise: the level now against the loudest it was just before an attack could have entered this note's
+  // analysis window, so a steady or beating note shows no rise while a fresh attack shows all of it
+  const winMs = p => 1000 * mic.an[p < 55 ? 0 : p < 84 ? 1 : 2].fftSize / ac.sampleRate;
+  const rise = (h, p) => {
+    if (!h || h.length < 4) return [0, 0];
+    const l = h[h.length - 1][1], L = winMs(p); let m = -Infinity;
+    for (const [t, v] of h) if (t >= now - L - 140 && t <= now - L) m = Math.max(m, v);
+    return [l, m === -Infinity ? 0 : l - m];
+  };
+
+  // 2. note starts: each is recorded once, when the note's harmonics jump, and can satisfy one step only
+  for (const p of watch) {
+    const [lvl, r] = rise(mic.hist.get(p), p);
+    let o = mic.onsets.get(p); if (!o) mic.onsets.set(p, o = { armed: true, t: 0, used: true });
+    const [lf, rf] = rise(mic.fhist.get(p), p), [l2, r2] = rise(mic.fhist.get(p + 12), p + 12);
+    // the note's own fundamental must rise with its harmonics (for bass notes, the fundamental or its octave),
+    // or this was another note's attack or overtone; a big jump in the fundamental is enough on its own,
+    // because a note still ringing an octave above can hide this one's harmonics
+    const own = (rf > R - 2 && lf > P - 6) || (p < 48 && r2 > R - 2 && l2 > P - 6);
+    const strong = (rf > R + 3 && lf > P) || (p < 48 && r2 > R + 3 && l2 > P);
+    if (o.armed && ((r > R && lvl > P && own) || strong)) {
+      o.armed = false;
+      if (masked(p, now)) continue;
+      let explained = false;
+      for (const d of SUBS) {   // a fresh note an octave, a twelfth or two octaves below, which this step doesn't ask for
+        const q = p - d; if (st.n.some(m => m.p === q) && st.n.some(m => m.p === p)) continue;   // both in this chord: fine
+        const [lq, rq] = rise(mic.fhist.get(q), q); if (rq > R + 3 && lq > P) { explained = true; break; }
+        // bass notes have weak fundamentals: their 2nd harmonic is evidence too, unless that pitch is itself being played
+        const near = st.n.concat(S.i > 0 ? S.steps[S.i - 1].n : []);
+        if (q < 48 && !near.some(m => m.p === q + 12)) { const [l2, r2] = rise(mic.fhist.get(q + 12), q + 12); if (r2 > R + 3 && l2 > P) { explained = true; break; } }
+      }
+      const [, rUp] = rise(mic.fhist.get(p + 12), p + 12), [, rOwn] = rise(mic.fhist.get(p), p);
+      // a harmonic of a note in this chord, when this chord doesn't ask for it (the score says what was just played)
+      const struckNow = q => now - (mic.lastSat.get(q) || -1e9) < 400 || rise(mic.hist.get(q), q)[1] > R / 2;
+      if (!st.n.some(m => m.p === p) && st.n.some(m => HARM.includes(p - m.p) && struckNow(m.p))) explained = true;
+      const prevNotes = S.i > 0 ? S.steps[S.i - 1].n : [];
+      const nextNotes = S.i + 1 < S.steps.length ? S.steps[S.i + 1].n : [];
+      const upPlayed = [st.n, prevNotes, nextNotes].some(ns => ns.some(m => m.p === p + 12));
+      if (p < 60 && upPlayed && !st.n.some(m => m.p === p) && rUp > R + 3 && rOwn < R) explained = true;   // its octave above is what was just played
+      if (!explained) { o.t = now; o.used = false; }
+      if (mic.log) mic.log.push([mic.testEl ? +mic.testEl.currentTime.toFixed(3) : Math.round(now), 'onset', p, Math.round(lvl), Math.round(r), explained ? 'explained' : 'ok', masked(p, now) ? 'masked' : '']);
+    } else if (!o.armed && r < R / 2 && rf < R / 2) o.armed = true;
+  }
+
+  // 3. this step: a fresh start for each note; once one note is heard, the rest of the chord only needs to be sounding
+  const exp = expected(st).filter(n => !S.satisfied.has(n.p));
+  const heard = [];
+  for (const n of exp) {
+    const o = mic.onsets.get(n.p);
+    const fresh = t => t > (mic.lastSat.get(n.p) || -1e9) + 250;   // one attack can't serve two steps
+    // a start heard before this step began may have been an overtone of the previous chord's notes: check again now
+    const prev = S.i > 0 ? S.steps[S.i - 1].n : [];
+    const echo = t => t < mic.stepAt && !prev.some(m => m.p === n.p) &&
+      prev.some(m => HARM.includes(n.p - m.p) && Math.abs((mic.lastSat.get(m.p) || -1e9) - t) < 300);
+    if (o && !o.used && o.t >= mic.stepAt - 250 && fresh(o.t)) { o.used = true; if (!echo(o.t)) { heard.push(n.p); continue; } }
+    if (mic.chordStep === S.i && now < mic.chordUntil && !masked(n.p, now) && fresh(now)) {
+      // sounding and freshly so, or sounding and repeated from the last chord (re-struck under the pedal barely rises)
+      const [l, r] = rise(mic.hist.get(n.p), n.p);
+      const repeated = S.i > 0 && S.steps[S.i - 1].n.some(m => m.p === n.p);
+      if (l > P - 2 && (r > R / 3 || repeated)) heard.push(n.p);
+    }
+  }
+  if (mic.log && heard.length) mic.log.push([mic.testEl ? +mic.testEl.currentTime.toFixed(3) : Math.round(now), S.i, heard.join('+')]);
+  if (heard.length) {
+    if (mic.chordStep !== S.i) { mic.chordStep = S.i; mic.chordUntil = now + 220; mic.curFirst = now; }
+    for (const p of heard) { mic.lastSat.set(p, now); S.satisfied.add(p); S.right++; S.held.set(p, now); setTimeout(() => { S.held.delete(p); drawKeys(); }, 220); }
+    $('#msg').innerHTML = ''; updateStats(); checkDone();
+  }
 }
 
 // on-screen keys
@@ -365,6 +548,7 @@ function mix(a, b, t) { const pa = parseInt(a.slice(1), 16), pb = parseInt(b.sli
 
 let lastFlashDraw = 0;
 function frame(now) {
+  micTick(now);
   if (S.mode === 'listen' && S.playing) { tickListen(now); drawKeys(); }
   else {
     const target = S.steps[S.i] ? S.steps[S.i].t : 0;
@@ -408,6 +592,9 @@ $('#tempo').addEventListener('input', e => { S.tempo = e.target.value / 100; $('
 $('#sound').addEventListener('change', e => { S.sound = e.target.value; if (S.sound === 'piano' && !midiOut) $('#msg').innerHTML = 'No MIDI output found.<small>Connect your piano first, then choose Through my piano again.</small>'; if (S.sound === 'laptop') audio(); });
 $('#restart').addEventListener('click', () => { stopListen(); S.right = S.wrong = 0; S.wrongByBar = {}; updateStats(); goto(S.loop ? (barFirst[S.loopA] ?? 0) : 0); });
 $('#midiBtn').addEventListener('click', connectMIDI);
+$('#micBtn').addEventListener('click', () => (mic.on ? stopMic() : startMic()));
+$('#micSens').addEventListener('input', e => { mic.sens = e.target.value / 100; });
+if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) $('#micBtn').hidden = true;
 addEventListener('keydown', e => {
   if (e.target.matches('input, select')) return;
   if (e.key === 'ArrowRight') { e.preventDefault(); stopListen(); goto(Math.min(S.steps.length - 1, S.i + 1)); }
@@ -418,13 +605,15 @@ addEventListener('resize', layout);
 document.addEventListener('pointerdown', () => { if (S.sound === 'laptop') audio(); }, { once: true });
 
 // test hook
-window.piano = { noteOn, noteOff, state: S, goto };
+window.piano = { noteOn, noteOff, state: S, goto, mic, micTest, pitchLevel: p => pitchLevel(p) - mic.floor - 9 };
 
 load().then(() => {
   if (navigator.requestMIDIAccess && navigator.permissions) {
     navigator.permissions.query({ name: 'midi' }).then(r => { if (r.state === 'granted') connectMIDI(); }).catch(() => {});
   }
-  $('#msg').innerHTML = 'Connect your MIDI keyboard, then play the lit keys.<small>The score waits for you. Gold is the right hand, blue the left.</small>';
+  if (!navigator.requestMIDIAccess) noMidiMessage();
+  $('#msg').innerHTML = (navigator.requestMIDIAccess ? 'Connect your MIDI keyboard, or use the microphone, then play the lit keys.' : 'Tap Use microphone, then play the lit keys.')
+    + '<small>The score waits for you. Gold is the right hand, blue the left.</small>';
   if (S.loop) goto(barFirst[S.loopA] ?? 0, true);
 });
 })();
