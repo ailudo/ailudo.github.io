@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:18:31+00:00",
+ "updated": "2026-12-07T01:18:43+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -541,42 +541,29 @@
    "note": "A display within the museum."
   },
   {
-   "id": "o-brac",
-   "venue": "orsay",
-   "short": "Marie and Félix Bracquemond",
-   "title": "Decorative arts drawings",
-   "artists": "Marie Bracquemond, Félix Bracquemond",
-   "start": "2026-09-22",
-   "end": "2026-12-06",
-   "admission": "paid",
-   "discipline": "Design & architecture",
-   "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/marie-bracquemond",
-   "note": "A display within the museum."
-  },
-  {
    "id": "o-denis",
    "venue": "orsay",
    "short": "Maurice Denis",
-   "title": "Illustrating Christian mysticism",
+   "title": "Maurice Denis. Illustrer la mystique chrétienne",
    "artists": "Maurice Denis",
    "start": "2026-10-08",
    "end": "2027-01-10",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/maurice-denis-mystical-illustrator",
+   "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/maurice-denis-illustrer-la-mystique-chretienne",
    "note": "A display within the museum."
   },
   {
    "id": "o-legray",
    "venue": "orsay",
    "short": "Gustave Le Gray",
-   "title": "Painter and Photographer",
+   "title": "Gustave Le Gray. Peintre photographe",
    "artists": "Gustave Le Gray",
    "start": "2026-11-10",
    "end": "2027-02-07",
    "admission": "paid",
    "discipline": "Photography & moving image",
-   "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/gustave-le-gray-painter-and-photographer",
+   "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/gustave-le-gray-peintre-photographe",
    "note": "A display within the museum."
   },
   {
@@ -854,7 +841,7 @@
    "admission": "paid",
    "discipline": "Photography & moving image",
    "url": "https://www.le-bal.fr/2026/05/lespace-entre-nous",
-   "price": "€10"
+   "price": "€10 full / €6 reduced"
   },
   {
    "id": "gal-vest",
@@ -946,20 +933,6 @@
    "discipline": "History & collections",
    "url": "https://parismusees.paris.fr/en/exposition/korea",
    "price": "€0–12 (booking required)"
-  },
-  {
-   "id": "l-affin",
-   "venue": "louvre",
-   "short": "Islamic arts among the decorative arts",
-   "title": "Affinités: Les merveilles des arts de l’Islam aux Objets d’art",
-   "artists": "",
-   "start": "2026-06-24",
-   "end": "2026-12-06",
-   "admission": "paid",
-   "discipline": "History & collections",
-   "url": "https://www.louvre.fr/agenda/expositions/affinites-0",
-   "note": "Richelieu wing, Objets d’art rooms.",
-   "price": "Included in museum admission"
   },
   {
    "id": "l-lacoste",
@@ -1194,7 +1167,7 @@
    "admission": "check",
    "discipline": "Photography & moving image",
    "url": "https://www.fondationcartier.com/programme/exposition/james-barnor-le-style-dans-le-viseur",
-   "note": "Shown at Galerie Valois."
+   "note": "Shown in the alcoves of the Galerie Valois (Palais-Royal – Musée du Louvre metro station), with the RATP."
   },
   {
    "id": "or-celmins",
@@ -1646,7 +1619,7 @@
    "admission": "paid",
    "price": "16 EUR full / 12 EUR reduced",
    "discipline": "Painting & works on paper",
-   "note": "A display within the permanent collection route: 12 works by Bacon, centred on Three Studies of Figures at the Base of a Crucifixion (second version), with loans from Tate Modern and MB Art Collection.",
+   "note": "A display within the permanent collection route: 12 works by Bacon set against works by Picasso, centred on Three Studies of Figures at the Base of a Crucifixion (second version), with loans from Tate Modern, MB Art Collection (Monaco) and the Hugh Lane Gallery (Dublin).",
    "url": "https://www.museepicassoparis.fr/fr/agenda/bacon-face-a-picasso/"
   },
   {
