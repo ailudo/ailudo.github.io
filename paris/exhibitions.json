@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:18:43+00:00",
+ "updated": "2026-12-08T01:19:04+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1164,7 +1164,7 @@
    "artists": "James Barnor",
    "start": "2026-10-19",
    "end": "2027-03-31",
-   "admission": "check",
+   "admission": "free",
    "discipline": "Photography & moving image",
    "url": "https://www.fondationcartier.com/programme/exposition/james-barnor-le-style-dans-le-viseur",
    "note": "Shown in the alcoves of the Galerie Valois (Palais-Royal – Musée du Louvre metro station), with the RATP."
@@ -1620,7 +1620,7 @@
    "price": "16 EUR full / 12 EUR reduced",
    "discipline": "Painting & works on paper",
    "note": "A display within the permanent collection route: 12 works by Bacon set against works by Picasso, centred on Three Studies of Figures at the Base of a Crucifixion (second version), with loans from Tate Modern, MB Art Collection (Monaco) and the Hugh Lane Gallery (Dublin).",
-   "url": "https://www.museepicassoparis.fr/fr/agenda/bacon-face-a-picasso/"
+   "url": "https://www.museepicassoparis.fr/fr/agenda/bacon-face-a-picasso-2/"
   },
   {
    "id": "or-monettravail",
@@ -1697,8 +1697,21 @@
    "admission": "check",
    "discipline": "Painting & works on paper",
    "sinophone": "lead",
-   "note": "A display within the museum.",
+   "note": "A display in the museum's salle Peinture.",
    "url": "https://www.cernuschi.paris.fr/"
+  },
+  {
+   "id": "gu-sanxingdui",
+   "venue": "guimet",
+   "short": "Bronze Age China: Sanxingdui and Jinsha",
+   "title": "Trésors de Sanxingdui et Jinsha. Une fascinante civilisation chinoise",
+   "artists": "",
+   "start": "2026-12-23",
+   "end": "2027-03-01",
+   "admission": "paid",
+   "price": "Free under 26",
+   "discipline": "History & collections",
+   "url": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha-une-fascinante-civilisation-chinoise"
   }
  ]
 }
