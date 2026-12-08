@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:43:20+00:00",
+ "updated": "2026-12-08T01:44:54+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1043,7 +1043,7 @@
    "id": "ch-celestino",
    "venue": "chisenhale",
    "short": "Wisrah C. V. da R. Celestino",
-   "title": "Wisrah C. V. da R. Celestino",
+   "title": "Trust",
    "artists": "Wisrah C. V. da R. Celestino",
    "start": "2027-01-16",
    "end": "2027-03-14",
@@ -1576,6 +1576,18 @@
    "price": "£7.50 (£5 concessions)",
    "discipline": "Group shows",
    "url": "https://www.ica.art/exhibitions/currents"
+  },
+  {
+   "id": "dpg-longe",
+   "venue": "dulwich",
+   "short": "Sahara Longe",
+   "title": "Sahara Longe",
+   "artists": "Sahara Longe",
+   "start": "2027-02-16",
+   "end": "2027-06-13",
+   "admission": "check",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/"
   }
  ]
 }
