@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:19:04+00:00",
+ "updated": "2026-12-09T01:18:10+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -424,7 +424,7 @@
    "admission": "paid",
    "discipline": "Painting & works on paper",
    "url": "https://www.musee-jacquemart-andre.com/fr/eternel-tintoret",
-   "price": "€19"
+   "price": "€19 full / €18 seniors / €16 reduced / €10 ages 7-18"
   },
   {
    "id": "pp-gonzales",
@@ -1140,7 +1140,7 @@
    "end": "2027-01-03",
    "admission": "paid",
    "discipline": "Design & architecture",
-   "url": "https://madparis.fr/SUR-INVITATION-DESIGN-Paris-Kyoto-Paris-Quatre-designers-de-retour-du-Japon",
+   "url": "https://madparis.fr/Paris-Kyoto-Paris-Quatre-designers-de-retour-du-Japon",
    "note": "Shown within the museum's permanent galleries; museum ticket required."
   },
   {
@@ -1712,6 +1712,19 @@
    "price": "Free under 26",
    "discipline": "History & collections",
    "url": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha-une-fascinante-civilisation-chinoise"
+  },
+  {
+   "id": "lux-laurencin",
+   "venue": "luxembourg",
+   "short": "Marie Laurencin",
+   "title": "Marie Laurencin",
+   "artists": "Marie Laurencin",
+   "start": "2027-02-17",
+   "end": "2027-07-04",
+   "admission": "paid",
+   "discipline": "Painting & works on paper",
+   "url": "https://museeduluxembourg.fr/fr/agenda/evenement/marie-laurencin",
+   "price": "€14 full / €10 reduced; free under 16"
   }
  ]
 }
