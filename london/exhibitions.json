@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:44:25+00:00",
+ "updated": "2026-12-10T01:44:45+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1588,6 +1588,30 @@
    "admission": "check",
    "discipline": "Painting & works on paper",
    "url": "https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/"
+  },
+  {
+   "id": "dpg-marval",
+   "venue": "dulwich",
+   "short": "Jacqueline Marval",
+   "title": "Jacqueline Marval: When in Paris",
+   "artists": "Jacqueline Marval",
+   "start": "2027-02-02",
+   "end": "2027-05-09",
+   "admission": "paid",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/"
+  },
+  {
+   "id": "ib-hum-iii",
+   "venue": "ibraaz",
+   "short": "Hajra Waheed",
+   "title": "HUM III: From Port to Port",
+   "artists": "Hajra Waheed",
+   "start": "2027-01-15",
+   "end": "2027-03-07",
+   "admission": "check",
+   "discipline": "Sculpture & installation",
+   "url": "https://ibraaz.org/whats-on/hum-iii"
   }
  ]
 }
