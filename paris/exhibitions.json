@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:18:10+00:00",
+ "updated": "2026-12-10T01:17:54+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -931,7 +931,7 @@
    "end": "2027-04-04",
    "admission": "paid",
    "discipline": "History & collections",
-   "url": "https://parismusees.paris.fr/en/exposition/korea",
+   "url": "https://parismusees.paris.fr/fr/exposition/coree",
    "price": "€0–12 (booking required)"
   },
   {
@@ -1725,6 +1725,20 @@
    "discipline": "Painting & works on paper",
    "url": "https://museeduluxembourg.fr/fr/agenda/evenement/marie-laurencin",
    "price": "€14 full / €10 reduced; free under 16"
+  },
+  {
+   "id": "qb-vanuatu",
+   "venue": "branly",
+   "short": "Early photographs of Vanuatu, 1885-1895",
+   "title": "Vanuatu, archipel sous tension. Premières photographies dans les collections (1885-1895)",
+   "artists": "Félix Gaillard, Philippe François, James Peace, Charles Kerry, John William Lindt and others",
+   "start": "2026-10-22",
+   "end": "2027-04-04",
+   "admission": "paid",
+   "price": "€14 full, €11 reduced (museum ticket)",
+   "discipline": "Photography & moving image",
+   "note": "Shown in the Boîte arts graphiques; included in the museum ticket.",
+   "url": "https://www.quaibranly.fr/fr/expositions/vanuatu-archipel-sous-tension"
   }
  ]
 }
