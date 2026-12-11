@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:44:45+00:00",
+ "updated": "2026-12-11T01:46:21+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1599,7 +1599,8 @@
    "end": "2027-05-09",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/"
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/",
+   "price": "From £20"
   },
   {
    "id": "ib-hum-iii",
