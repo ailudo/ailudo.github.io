@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:16:56+00:00",
+ "updated": "2026-12-12T01:18:50+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1665,7 +1665,7 @@
    "id": "mep-shook",
    "venue": "mep",
    "short": "Melissa Shook",
-   "title": "Daily Self-Portraits, 1972-1973",
+   "title": "Daily Self-Portraits 1972-1973",
    "artists": "Melissa Shook",
    "start": "2027-02-03",
    "end": "2027-04-25",
@@ -1711,7 +1711,7 @@
    "admission": "paid",
    "price": "Free under 26",
    "discipline": "History & collections",
-   "url": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha-une-fascinante-civilisation-chinoise"
+   "url": "https://www.guimet.fr/fr/expositions/exposition-tresors-de-sanxingdui-et-jinsha"
   },
   {
    "id": "lux-laurencin",
@@ -1738,7 +1738,7 @@
    "price": "€14 full, €11 reduced (museum ticket)",
    "discipline": "Photography & moving image",
    "note": "Shown in the Boîte arts graphiques; included in the museum ticket.",
-   "url": "https://www.quaibranly.fr/fr/expositions/vanuatu-archipel-sous-tension"
+   "url": "https://m.quaibranly.fr/fr/collections/vie-des-collections/actualites/boite-arts-graphiques/vanuatu-archipel-sous-tension-premieres-photographies-dans-les-collections-1885-1895"
   }
  ]
 }
