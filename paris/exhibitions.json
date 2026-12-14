@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:18:18+00:00",
+ "updated": "2026-12-14T01:17:01+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1209,32 +1209,6 @@
    "url": "https://www.mep-fr.org/event/vetement-du-quotidien/",
    "note": "Shown in the Petite Galerie.",
    "price": "€14 full / €9 reduced online; €13 / €8 at the desk (general MEP entry)"
-  },
-  {
-   "id": "ce-hashi",
-   "venue": "cernuschi",
-   "short": "Matsutani Takesada: Hashigakari",
-   "title": "Hashigakari",
-   "artists": "Matsutani Takesada",
-   "start": "2026-09-08",
-   "end": "2026-12-13",
-   "admission": "free",
-   "discipline": "Painting & works on paper",
-   "url": "https://www.cernuschi.paris.fr/fr/expositions/hashigakari",
-   "note": "A display of three donated works in the painting room."
-  },
-  {
-   "id": "ce-shim",
-   "venue": "cernuschi",
-   "short": "Shim Moon Seup: Perspective d’argile",
-   "title": "Perspective d’argile",
-   "artists": "Shim Moon Seup",
-   "start": "2026-10-20",
-   "end": "2026-12-13",
-   "admission": "free",
-   "discipline": "Sculpture & installation",
-   "url": "https://www.cernuschi.paris.fr/fr/expositions/perspective-dargile",
-   "note": "Clay works installed in the Buddha room among Han and Tang funerary terracottas."
   },
   {
    "id": "ima-blida",
