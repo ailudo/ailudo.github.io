@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:17:01+00:00",
+ "updated": "2026-12-15T01:17:53+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -375,19 +375,6 @@
    "price": "Included in museum admission"
   },
   {
-   "id": "l-hotes",
-   "venue": "louvre",
-   "short": "Kader Attia and Elizabeth Peyton",
-   "title": "Les Hôtes du Louvre",
-   "artists": "Kader Attia, Elizabeth Peyton",
-   "start": "2026-09-24",
-   "end": "2026-12-14",
-   "admission": "paid",
-   "discipline": "Group shows",
-   "url": "https://www.louvre.fr/agenda/expositions/les-hotes-du-louvre",
-   "price": "Included in museum admission"
-  },
-  {
    "id": "l-eau",
    "venue": "louvre",
    "short": "Mesopotamia",
@@ -715,7 +702,7 @@
    "id": "bc-depardon",
    "venue": "bourse",
    "short": "Raymond Depardon",
-   "title": "Raymond Depardon",
+   "title": "Raymond Depardon. La France",
    "artists": "Raymond Depardon",
    "start": null,
    "end": "2027-01-25",
@@ -1712,7 +1699,21 @@
    "price": "€14 full, €11 reduced (museum ticket)",
    "discipline": "Photography & moving image",
    "note": "Shown in the Boîte arts graphiques; included in the museum ticket.",
-   "url": "https://m.quaibranly.fr/fr/collections/vie-des-collections/actualites/boite-arts-graphiques/vanuatu-archipel-sous-tension-premieres-photographies-dans-les-collections-1885-1895"
+   "url": "https://www.quaibranly.fr/fr/actualites/vanuatu-archipel-sous-tension-premieres-photographies-dans-les-collections-1885-1895"
+  },
+  {
+   "id": "pp-courbet",
+   "venue": "petitpalais",
+   "short": "Juliette Courbet and her brother Gustave's legacy",
+   "title": "Juliette Courbet. Hériter, transmettre",
+   "artists": "Gustave Courbet",
+   "start": "2027-02-23",
+   "end": "2027-06-06",
+   "admission": "free",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/juliette-courbet",
+   "price": "Free (included with access to the permanent collections)",
+   "note": "A display within the museum's permanent collections, with the Musée Courbet, Ornans."
   }
  ]
 }
