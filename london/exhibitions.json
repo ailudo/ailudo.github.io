@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:35:29+00:00",
+ "updated": "2026-12-17T01:36:13+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -470,7 +470,7 @@
    "admission": "paid",
    "discipline": "Painting & works on paper",
    "url": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
-   "price": "£18"
+   "price": "£18 (£13 concessions)"
   },
   {
    "id": "npg-walker",
@@ -948,7 +948,7 @@
    "artists": "Gabrielle Goliath",
    "start": "2026-10-08",
    "end": "2027-01-17",
-   "admission": "check",
+   "admission": "free",
    "discipline": "Sculpture & installation",
    "url": "https://ibraaz.org/whats-on/elegy-gabrielle-goliath"
   },
@@ -961,7 +961,7 @@
    "artists": "Joe Namy",
    "start": null,
    "end": "2027-03-07",
-   "admission": "check",
+   "admission": "free",
    "discipline": "Sculpture & installation",
    "url": "https://ibraaz.org/whats-on/cosmic-breath-joe-namy"
   },
@@ -1586,9 +1586,35 @@
    "artists": "Hajra Waheed",
    "start": "2027-01-15",
    "end": "2027-03-07",
-   "admission": "check",
+   "admission": "free",
    "discipline": "Sculpture & installation",
    "url": "https://ibraaz.org/whats-on/hum-iii"
+  },
+  {
+   "id": "tm-monet",
+   "venue": "tate-modern",
+   "short": "Claude Monet",
+   "title": "Monet: Painting Time",
+   "artists": "Claude Monet",
+   "start": "2027-02-25",
+   "end": "2027-06-27",
+   "admission": "paid",
+   "price": "£26 (£25 concessions)",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.tate.org.uk/whats-on/tate-modern/monet"
+  },
+  {
+   "id": "ra-constable",
+   "venue": "ra",
+   "short": "John Constable and the RA",
+   "title": "In the cradle of British art: John Constable and the RA",
+   "artists": "John Constable",
+   "start": "2026-10-13",
+   "end": "2027-01-31",
+   "admission": "free",
+   "price": null,
+   "discipline": "History & collections",
+   "url": "https://www.royalacademy.org.uk/exhibition/john-constable-at-ra"
   }
  ]
 }
