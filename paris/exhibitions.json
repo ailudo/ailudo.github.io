@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:17:48+00:00",
+ "updated": "2026-12-17T01:12:59+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1521,7 +1521,7 @@
    "id": "jp-klein",
    "venue": "jeudepaume",
    "short": "William Klein",
-   "title": "Revoir New York",
+   "title": "William Klein: Revoir New York",
    "artists": "William Klein",
    "start": "2027-01-26",
    "end": "2027-05-30",
@@ -1639,7 +1639,7 @@
    "id": "bal-calle",
    "venue": "bal",
    "short": "Johanna Calle",
-   "title": "JOHANNA CALLE. PHOTO GRAPHIAS, 2007-2027",
+   "title": "Johanna Calle. Photo Graphias, 2007-2027",
    "artists": "Johanna Calle",
    "start": "2027-01-15",
    "end": "2027-05-23",
