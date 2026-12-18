@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:12:59+00:00",
+ "updated": "2026-12-18T01:12:36+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1714,6 +1714,19 @@
    "url": "https://www.petitpalais.paris.fr/decouvrir-la-programmation/expositions/juliette-courbet",
    "price": "Free (included with access to the permanent collections)",
    "note": "A display within the museum's permanent collections, with the Musée Courbet, Ornans."
+  },
+  {
+   "id": "qb-sentiment",
+   "venue": "branly",
+   "short": "Centre Pompidou carte blanche at the quai Branly",
+   "title": "Le Sentiment du Monde. Carte blanche au Centre Pompidou",
+   "artists": "Hervé Télémaque, Omar Ba, Bang Hai Ja, Jaider Esbell",
+   "start": "2027-01-19",
+   "end": "2027-08-26",
+   "admission": "paid",
+   "discipline": "Group shows",
+   "url": "https://www.quaibranly.fr/fr/expositions/le-sentiment-du-monde",
+   "price": "€14 full, €11 reduced (museum ticket)"
   }
  ]
 }
