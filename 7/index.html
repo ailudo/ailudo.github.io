@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Thursday, December 17, 2026.">
+<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Friday, December 18, 2026.">
 <style>
 :root{--color-fg:#1d1d1f;--color-fg-muted:#6e6e73;--color-bg:#fff;--color-panel:#f5f5f7;--color-border-line:rgba(0,0,0,.12);--color-bad:#ff453a}
 @media (prefers-color-scheme:dark){:root{--color-fg:#f5f5f7;--color-fg-muted:#a1a1a6;--color-bg:#000;--color-panel:#1c1c1e;--color-border-line:rgba(255,255,255,.16)}}
@@ -76,13 +76,13 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
 .m7 .counting .real { display: none; }
 .m7 .big { font-size: clamp(4rem, 10cqi, 7.4rem); font-weight: 700; letter-spacing: -.05em; line-height: 1; margin-top: 1.1rem; font-variant-numeric: tabular-nums; }
 .m7 .big.long { font-size: clamp(3rem, 6.2cqi, 5.4rem); }
-.m7 [data-id=bbc] { --g: linear-gradient(100deg, #ffd60a,#ff9f0a); --e: #ff9f0a; }
-.m7 [data-id=cpi] { --g: linear-gradient(100deg, #0a84ff,#ff9f0a); --e: #0a64c8; }
-.m7 [data-id=golan] { --g: linear-gradient(100deg, #f5f5f7,#6ea8fe); --e: #6ea8fe; }
-.m7 [data-id=esa] { --g: linear-gradient(100deg, #5e5ce6,#30b0c7); --e: #5e5ce6; }
-.m7 [data-id=calls] { --g: linear-gradient(100deg, #ff9f0a,#ff453a); --e: #ff6b5e; }
-.m7 [data-id=criteo] { --g: linear-gradient(100deg, #30d158,#0a84ff); --e: #1f9e48; }
-.m7 [data-id=museum] { --g: linear-gradient(100deg, #bf5af2,#ff9f0a); --e: #d08cf5; }
+.m7 [data-id=heat] { --g: linear-gradient(100deg, #ffd60a,#ff453a); --e: #ff9f0a; }
+.m7 [data-id=boe] { --g: linear-gradient(100deg, #0a84ff,#ff9f0a); --e: #0a64c8; }
+.m7 [data-id=epstein] { --g: linear-gradient(100deg, #30d158,#ff453a); --e: #30d158; }
+.m7 [data-id=galaxy] { --g: linear-gradient(100deg, #5e5ce6,#30b0c7); --e: #5e5ce6; }
+.m7 [data-id=strike] { --g: linear-gradient(100deg, #ff9f0a,#ff453a); --e: #ff6b5e; }
+.m7 [data-id=sothebys] { --g: linear-gradient(100deg, #e0a800,#ff6b00); --e: #b07d00; }
+.m7 [data-id=supper] { --g: linear-gradient(100deg, #ffd60a,#bf5af2); --e: #d08cf5; }
 .m7 .credit { text-align: center; font-size: 12px; color: var(--color-fg-muted); padding: 1rem 1rem 3rem; }
 .m7 [data-dash-source-state=empty] { color: transparent; }
 .m7 .fail { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 12rem; color: var(--sub); font-size: 13px; }
@@ -97,6 +97,7 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
 }
 
 
+
 </style></head>
 <body><div id="dash-root"><div class="m7" id="m7">
   <header class="mast" id="mast">
@@ -105,110 +106,110 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
     <div class="mdate" data-source="edition" data-field="label" data-row="0">—</div>
   </header>
   <div class="deck" id="deck">
-    <section class="card dark" id="s-bbc" data-id="bbc" data-tone="urgent">
+    <section class="card dark" id="s-heat" data-id="heat" data-tone="urgent">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=bbc">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=bbc">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=bbc">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=bbc">—</p>
-        <div class="big grad"><span>£</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bb-levy">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bb-levy"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=bb-levy">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=bbc">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=bbc">—</p>
-        <div class="stats"><div><div class="v"><span>£</span><span data-source="facts" data-field="value" data-where="id=bb-fee">—</span><span data-source="facts" data-field="unit" data-where="id=bb-fee"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bb-fee">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bb-pay">—</span><span data-source="facts" data-field="unit" data-where="id=bb-pay"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bb-pay">—</div></div></div>
-        <div class="ctas"><a data-href="bbc:1">Read at <span data-source="stories" data-field="src1" data-where="id=bbc">—</span></a><a data-href="bbc:2">Read at <span data-source="stories" data-field="src2" data-where="id=bbc">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=heat">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=heat">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=heat">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=heat">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=he-uk">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=he-uk"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=he-uk">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=heat">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=heat">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=he-ytd">—</span><span data-source="facts" data-field="unit" data-where="id=he-ytd"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=he-ytd">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=he-eng">—</span><span data-source="facts" data-field="unit" data-where="id=he-eng"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=he-eng">—</div></div></div>
+        <div class="ctas"><a data-href="heat:1">Read at <span data-source="stories" data-field="src1" data-where="id=heat">—</span></a><a data-href="heat:2">Read at <span data-source="stories" data-field="src2" data-where="id=heat">—</span></a></div>
       </div>
-      <div class="art" id="art-bbc" data-source="facts"></div>
+      <div class="art" id="art-heat" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-cpi" data-id="cpi" data-tone="light">
+    <section class="card light" id="s-boe" data-id="boe" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=cpi">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=cpi">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=cpi">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=cpi">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=cp-cpi">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=cp-cpi"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=cp-cpi">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=cpi">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=cpi">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cp-pet">—</span><span data-source="facts" data-field="unit" data-where="id=cp-pet"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cp-pet">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cp-fuel">—</span><span data-source="facts" data-field="unit" data-where="id=cp-fuel"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cp-fuel">—</div></div></div>
-        <div class="ctas"><a data-href="cpi:1">Read at <span data-source="stories" data-field="src1" data-where="id=cpi">—</span></a><a data-href="cpi:2">Read at <span data-source="stories" data-field="src2" data-where="id=cpi">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=boe">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=boe">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=boe">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=boe">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bo-rate">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bo-rate"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=bo-rate">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=boe">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=boe">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bo-mkt">—</span><span data-source="facts" data-field="unit" data-where="id=bo-mkt"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bo-mkt">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bo-cpi">—</span><span data-source="facts" data-field="unit" data-where="id=bo-cpi"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bo-cpi">—</div></div></div>
+        <div class="ctas"><a data-href="boe:1">Read at <span data-source="stories" data-field="src1" data-where="id=boe">—</span></a><a data-href="boe:2">Read at <span data-source="stories" data-field="src2" data-where="id=boe">—</span></a></div>
       </div>
-      <div class="art" id="art-cpi" data-source="facts"></div>
+      <div class="art" id="art-boe" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-golan" data-id="golan" data-tone="solemn">
+    <section class="card dark" id="s-epstein" data-id="epstein" data-tone="urgent">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=golan">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=golan">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=golan">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=golan">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=gl-dead">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=gl-dead"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=gl-dead">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=golan">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=golan">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=gl-scene">—</span><span data-source="facts" data-field="unit" data-where="id=gl-scene"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=gl-scene">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=gl-whi">—</span><span data-source="facts" data-field="unit" data-where="id=gl-whi"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=gl-whi">—</div></div></div>
-        <div class="ctas"><a data-href="golan:1">Read at <span data-source="stories" data-field="src1" data-where="id=golan">—</span></a><a data-href="golan:2">Read at <span data-source="stories" data-field="src2" data-where="id=golan">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=epstein">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=epstein">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=epstein">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=epstein">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ep-house">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ep-house"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=ep-house">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=epstein">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=epstein">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ep-sen">—</span><span data-source="facts" data-field="unit" data-where="id=ep-sen"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ep-sen">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ep-held">—</span><span data-source="facts" data-field="unit" data-where="id=ep-held"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ep-held">—</div></div></div>
+        <div class="ctas"><a data-href="epstein:1">Read at <span data-source="stories" data-field="src1" data-where="id=epstein">—</span></a><a data-href="epstein:2">Read at <span data-source="stories" data-field="src2" data-where="id=epstein">—</span></a></div>
       </div>
-      <div class="art" id="art-golan" data-source="facts"></div>
+      <div class="art" id="art-epstein" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-esa" data-id="esa" data-tone="wonder">
+    <section class="card light" id="s-galaxy" data-id="galaxy" data-tone="wonder">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=esa">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=esa">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=esa">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=esa">—</p>
-        <div class="big grad"><span>€</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=es-move">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=es-move"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=es-move">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=esa">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=esa">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=es-year">—</span><span data-source="facts" data-field="unit" data-where="id=es-year"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=es-year">—</div></div><div><div class="v"><span>€</span><span data-source="facts" data-field="value" data-where="id=es-full">—</span><span data-source="facts" data-field="unit" data-where="id=es-full"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=es-full">—</div></div></div>
-        <div class="ctas"><a data-href="esa:1">Read at <span data-source="stories" data-field="src1" data-where="id=esa">—</span></a><a data-href="esa:2">Read at <span data-source="stories" data-field="src2" data-where="id=esa">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=galaxy">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=galaxy">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=galaxy">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=galaxy">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ga-c">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ga-c"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=ga-c">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=galaxy">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=galaxy">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ga-stars">—</span><span data-source="facts" data-field="unit" data-where="id=ga-stars"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ga-stars">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ga-age">—</span><span data-source="facts" data-field="unit" data-where="id=ga-age"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ga-age">—</div></div></div>
+        <div class="ctas"><a data-href="galaxy:1">Read at <span data-source="stories" data-field="src1" data-where="id=galaxy">—</span></a><a data-href="galaxy:2">Read at <span data-source="stories" data-field="src2" data-where="id=galaxy">—</span></a></div>
       </div>
-      <div class="art" id="art-esa" data-source="facts"></div>
+      <div class="art" id="art-galaxy" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-calls" data-id="calls" data-tone="urgent">
+    <section class="card dark" id="s-strike" data-id="strike" data-tone="urgent">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=calls">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=calls">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=calls">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=calls">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ca-week">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ca-week"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=ca-week">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=calls">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=calls">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ca-diff">—</span><span data-source="facts" data-field="unit" data-where="id=ca-diff"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ca-diff">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ca-sec">—</span><span data-source="facts" data-field="unit" data-where="id=ca-sec"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ca-sec">—</div></div></div>
-        <div class="ctas"><a data-href="calls:1">Read at <span data-source="stories" data-field="src1" data-where="id=calls">—</span></a><a data-href="calls:2">Read at <span data-source="stories" data-field="src2" data-where="id=calls">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=strike">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=strike">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=strike">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=strike">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=st-n">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=st-n"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=st-n">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=strike">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=strike">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=st-emp">—</span><span data-source="facts" data-field="unit" data-where="id=st-emp"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=st-emp">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=st-yes">—</span><span data-source="facts" data-field="unit" data-where="id=st-yes"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=st-yes">—</div></div></div>
+        <div class="ctas"><a data-href="strike:1">Read at <span data-source="stories" data-field="src1" data-where="id=strike">—</span></a><a data-href="strike:2">Read at <span data-source="stories" data-field="src2" data-where="id=strike">—</span></a></div>
       </div>
-      <div class="art" id="art-calls" data-source="facts"></div>
+      <div class="art" id="art-strike" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-criteo" data-id="criteo" data-tone="light">
+    <section class="card light" id="s-sothebys" data-id="sothebys" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=criteo">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=criteo">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=criteo">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=criteo">—</p>
-        <div class="big grad"><span>$</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=cr-deal">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=cr-deal"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=cr-deal">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=criteo">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=criteo">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cr-prem">—</span><span data-source="facts" data-field="unit" data-where="id=cr-prem"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cr-prem">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cr-adv">—</span><span data-source="facts" data-field="unit" data-where="id=cr-adv"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cr-adv">—</div></div></div>
-        <div class="ctas"><a data-href="criteo:1">Read at <span data-source="stories" data-field="src1" data-where="id=criteo">—</span></a><a data-href="criteo:2">Read at <span data-source="stories" data-field="src2" data-where="id=criteo">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=sothebys">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=sothebys">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=sothebys">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=sothebys">—</p>
+        <div class="big grad"><span>$</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=so-tot">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=so-tot"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=so-tot">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=sothebys">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=sothebys">—</p>
+        <div class="stats"><div><div class="v"><span>$</span><span data-source="facts" data-field="value" data-where="id=so-chr">—</span><span data-source="facts" data-field="unit" data-where="id=so-chr"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=so-chr">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=so-up">—</span><span data-source="facts" data-field="unit" data-where="id=so-up"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=so-up">—</div></div></div>
+        <div class="ctas"><a data-href="sothebys:1">Read at <span data-source="stories" data-field="src1" data-where="id=sothebys">—</span></a><a data-href="sothebys:2">Read at <span data-source="stories" data-field="src2" data-where="id=sothebys">—</span></a></div>
       </div>
-      <div class="art" id="art-criteo" data-source="facts"></div>
+      <div class="art" id="art-sothebys" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-museum" data-id="museum" data-tone="wonder">
+    <section class="card dark" id="s-supper" data-id="supper" data-tone="wonder">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=museum">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=museum">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=museum">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=museum">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=mu-n">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=mu-n"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=mu-n">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=museum">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=museum">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=mu-day">—</span><span data-source="facts" data-field="unit" data-where="id=mu-day"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=mu-day">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=mu-cap">—</span><span data-source="facts" data-field="unit" data-where="id=mu-cap"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=mu-cap">—</div></div></div>
-        <div class="ctas"><a data-href="museum:1">Read at <span data-source="stories" data-field="src1" data-where="id=museum">—</span></a><a data-href="museum:2">Read at <span data-source="stories" data-field="src2" data-where="id=museum">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=supper">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=supper">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=supper">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=supper">—</p>
+        <div class="big grad"><span>€</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=su-new">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=su-new"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=su-new">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=supper">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=supper">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-slot">—</span><span data-source="facts" data-field="unit" data-where="id=su-slot"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-slot">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-day">—</span><span data-source="facts" data-field="unit" data-where="id=su-day"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-day">—</div></div></div>
+        <div class="ctas"><a data-href="supper:1">Read at <span data-source="stories" data-field="src1" data-where="id=supper">—</span></a><a data-href="supper:2">Read at <span data-source="stories" data-field="src2" data-where="id=supper">—</span></a></div>
       </div>
-      <div class="art" id="art-museum" data-source="facts"></div>
+      <div class="art" id="art-supper" data-source="facts"></div>
     </section>
   </div>
-  <div class="credit"><span data-source="edition" data-field="edition" data-row="0">—</span>. Figures and summaries from the outlets linked on each card; BBC News could not be read directly. Illustrations are not to scale unless stated.</div>
+  <div class="credit"><span data-source="edition" data-field="edition" data-row="0">—</span>. Figures and summaries from the outlets linked on each card; BBC News was read via syndicated copy only. Illustrations are not to scale unless stated.</div>
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script>window.__SEVEN={"stories": [{"order": 1, "id": "bbc", "section": "Britain", "headline": "Every household would pay for the BBC from 2028, at £150 a year.", "hook": "Lower fee, everyone pays.", "dek": "The government’s White Paper on the BBC’s next charter, published on Wednesday, proposes replacing the £180 TV licence with a £150 levy on every household, whether or not it watches television. A £100 rate is planned for households that struggle to pay. Only about 80% of households now buy a licence, down from more than 90% in 2016/17, although about 94% of adults use the BBC each month.", "so_what": "The levy needs new legislation next year, and the licence-fee rise planned for April has been scrapped. Lisa Nandy, the culture secretary, warned that without change the BBC would “die”; Kemi Badenoch called the plan the “worst of all worlds”.", "weight": 3, "tone": "urgent", "hero": "bb-levy", "src1": "BBC report via Yahoo News", "url1": "https://www.yahoo.com/news/politics/articles/bbc-licence-fee-plan-every-180136534.html", "src2": "GSM Global News", "url2": "https://gsmglobalnews.com/article/d20261216-bbclevy1.html"}, {"order": 2, "id": "cpi", "section": "Economy", "headline": "Inflation holds at 3.6% as cheaper petrol offsets dearer food and clothes.", "hook": "Pumps cheaper, plates dearer.", "dek": "Consumer prices rose 3.6% in the year to November, the same rate as in October, the Office for National Statistics said on Wednesday. Petrol fell 8.7p in a month to an average 166.0p a litre, yet motor fuel still costs 27.8% more than a year ago. Food inflation rose to 1.5% from 0.9%, its first rise since March.", "so_what": "Core inflation, which strips out energy and food, stayed at 2.8%. The Bank of England, which raised Bank Rate to 4% in November, announces its next decision at noon today.", "weight": 2, "tone": "light", "hero": "cp-cpi", "src1": "ONS", "url1": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026", "src2": "Generation Money", "url2": "https://generationmoney.co.uk/news/uk-inflation-november-2026/"}, {"order": 3, "id": "golan", "section": "World", "headline": "Israeli shell kills four Nepalese peacekeepers on the Golan Heights.", "hook": "Buffer zone, no buffer.", "dek": "An Israeli artillery shell struck a UN observer-force position in the demilitarised zone between Israel and Syria early on Wednesday, killing four Nepalese peacekeepers: two at the scene and two on the way to hospital. UN accounts put the number of other peacekeepers wounded at 10 or 12. Israel’s military said a reserve battery’s shell had gone off course “inadvertently”, expressed regret and ordered an investigation.", "so_what": "The UN first confirmed two deaths before its peacekeeping chief raised the toll to four. Syria’s foreign ministry called the strike a “blatant violation of international law”.", "weight": 2, "tone": "solemn", "hero": "gl-dead", "src1": "UN News", "url1": "https://news.un.org/en/story/2026/12/1169017", "src2": "Al Jazeera", "url2": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"}, {"order": 4, "id": "esa", "section": "Science", "headline": "Europe takes a first step towards launching its own astronauts.", "hook": "€260m down, €9bn ahead.", "dek": "Meeting in Rome on Tuesday, the European Space Agency’s member states backed a plan for Europe to carry its own crews to orbit, after the US paused the Gateway lunar station in which Europe had invested. They moved €260m within existing budgets: €100m for crew-transport studies built around Ariane 6, €100m for robotic Moon missions and €60m for Orion service modules. ESA aims for a working capability by 2036.", "so_what": "The real money comes later: reports put the full cost near €9bn, with funding decisions due in 2028. “Today, Europe has made a historic decision,” said Josef Aschbacher, ESA’s director general.", "weight": 2, "tone": "wonder", "hero": "es-move", "src1": "ESA", "url1": "https://esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration", "src2": "Euronews", "url2": "https://euronews.com/2026/12/08/rockets-moon-mars-europe-sets-out-its-space-exploration-priorities"}, {"order": 5, "id": "calls", "section": "Society", "headline": "London’s ambulance service logs its busiest week ever for 999 calls.", "hook": "Party season beats heatwave.", "dek": "The London Ambulance Service took 54,577 emergency calls in the first week of December, it said on Tuesday, 1,235 more than the record set during June’s heatwave. That is roughly one call every 11 seconds, day and night. It expects demand to climb further as the office-party season peaks.", "so_what": "The service urged Londoners to drink sensibly: in December it usually receives about 130 alcohol- and drug-related calls a day, which can triple at weekends and leave sick people waiting longer.", "weight": 2, "tone": "urgent", "hero": "ca-week", "src1": "London Ambulance Service", "url1": "https://www.londonambulance.nhs.uk/2026/12/15/londoners-urged-to-drink-sensibly-following-busiest-week-ever-for-999-calls/", "src2": "LAS (June record)", "url2": "https://www.londonambulance.nhs.uk/2026/06/29/london-ambulance-service-breaks-record-for-busiest-ever-week-during-the-heatwave/"}, {"order": 6, "id": "criteo", "section": "Business", "headline": "AppLovin bids $1.5bn for the French ad-tech firm Criteo.", "hook": "Paris firm, Californian cash.", "dek": "AppLovin, the California mobile-advertising group, made a binding cash offer on Wednesday of $27.50 a share for Criteo, valuing its equity at about $1.5bn, or $1.2bn net of cash. That is a 55% premium to Criteo’s average price before takeover talk surfaced in July. AppLovin wants Criteo’s roughly 17,000 advertisers and a route into Europe.", "so_what": "Criteo can accept only after consulting its employee representatives, and the deal also needs shareholder and regulatory approval; the companies expect it to close in mid-2027.", "weight": 1, "tone": "light", "hero": "cr-deal", "src1": "AppLovin (SEC filing)", "url1": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm", "src2": "Criteo (SEC filing)", "url2": "https://www.sec.gov/Archives/edgar/data/0001576427/000119312526498526/d169843dex991.htm"}, {"order": 7, "id": "museum", "section": "Culture", "headline": "Korea’s national museum passes 7 million visitors in a year, a first.", "hook": "Built for 15,000, gets 20,000.", "dek": "The National Museum of Korea in Seoul welcomed its 7 millionth visitor of the year on Wednesday, the first time in its 81-year history it has passed that mark. Attendance has roughly doubled since 2019, helped by a blockbuster on Admiral Yi Sun-sin and K-pop tie-ins. Last year’s 6.5 million already ranked it third in the world, behind the Louvre and the Vatican Museums.", "so_what": "The building, finished in 2005, is meant for 15,000 visitors a day; it now averages 20,000.", "weight": 1, "tone": "wonder", "hero": "mu-n", "src1": "Korea Times", "url1": "https://www.koreatimes.co.kr/lifestyle/others/20261216/national-museum-of-korea-draws-record-7-mil-visitors-in-2026", "src2": "Seoul Economic Daily", "url2": "https://en.sedaily.com/culture/2026/12/16/national-museum-of-korea-tops-7-million-visitors-eyes-no-2"}], "facts": [{"id": "bb-levy", "story": "bbc", "value": 150, "unit": "", "label": "pounds a year per household under the proposed levy, from 2028"}, {"id": "bb-fee", "story": "bbc", "value": 180, "unit": "", "label": "pounds, today’s TV licence fee"}, {"id": "bb-low", "story": "bbc", "value": 100, "unit": "", "label": "pounds, the planned reduced rate"}, {"id": "bb-year", "story": "bbc", "value": 2028, "unit": "year", "label": "year the levy would start"}, {"id": "bb-pay", "story": "bbc", "value": 80, "unit": "%", "label": "of households now pay the licence fee, about"}, {"id": "bb-pay0", "story": "bbc", "value": 90, "unit": "%", "label": "of households paid in 2016/17, more than"}, {"id": "bb-use", "story": "bbc", "value": 94, "unit": "%", "label": "of adults use the BBC each month, about"}, {"id": "bb-unit", "story": "bbc", "value": 1, "unit": "%", "label": "of households per house symbol (illustration)"}, {"id": "cp-cpi", "story": "cpi", "value": 3.6, "unit": "%", "label": "consumer price inflation, year to November 2026"}, {"id": "cp-core", "story": "cpi", "value": 2.8, "unit": "%", "label": "core inflation, excluding energy, food, alcohol and tobacco"}, {"id": "cp-serv", "story": "cpi", "value": 3.7, "unit": "%", "label": "services inflation"}, {"id": "cp-food", "story": "cpi", "value": 1.5, "unit": "%", "label": "food and non-alcoholic drink inflation"}, {"id": "cp-food0", "story": "cpi", "value": 0.9, "unit": "%", "label": "food inflation in October"}, {"id": "cp-fuel", "story": "cpi", "value": 27.8, "unit": "%", "label": "rise in motor fuel prices over the year"}, {"id": "cp-pet", "story": "cpi", "value": 166, "unit": "p", "label": "average petrol price per litre, November"}, {"id": "cp-pet0", "story": "cpi", "value": 174.7, "unit": "p", "label": "average petrol price per litre, October"}, {"id": "cp-drop", "story": "cpi", "value": 8.7, "unit": "p", "label": "fall in the petrol price in a month"}, {"id": "cp-rate", "story": "cpi", "value": 4, "unit": "%", "label": "Bank Rate, set in November"}, {"id": "gl-dead", "story": "golan", "value": 4, "unit": "", "label": "Nepalese peacekeepers killed"}, {"id": "gl-scene", "story": "golan", "value": 2, "unit": "", "label": "died at the scene"}, {"id": "gl-hosp", "story": "golan", "value": 2, "unit": "", "label": "died on the way to hospital"}, {"id": "gl-wlo", "story": "golan", "value": 10, "unit": "", "label": "other peacekeepers wounded, UN News account"}, {"id": "gl-whi", "story": "golan", "value": 12, "unit": "", "label": "other peacekeepers wounded, Guterres’s account"}, {"id": "es-move", "story": "esa", "value": 260, "unit": "m", "label": "euros redirected to European space exploration"}, {"id": "es-crew", "story": "esa", "value": 100, "unit": "m", "label": "euros for crew-transport studies"}, {"id": "es-moon", "story": "esa", "value": 100, "unit": "m", "label": "euros for robotic lunar missions"}, {"id": "es-esm", "story": "esa", "value": 60, "unit": "m", "label": "euros for Orion service modules 7 and 8"}, {"id": "es-full", "story": "esa", "value": 9, "unit": "bn", "label": "euros, reported full cost of a crew capability"}, {"id": "es-cm", "story": "esa", "value": 2028, "unit": "year", "label": "next ministerial meeting, for funding decisions"}, {"id": "es-launch", "story": "esa", "value": 2031, "unit": "year", "label": "meeting expected to choose the launcher"}, {"id": "es-year", "story": "esa", "value": 2036, "unit": "year", "label": "target year for European crew launches"}, {"id": "es-unit", "story": "esa", "value": 10, "unit": "m", "label": "euros per dot (illustration)"}, {"id": "ca-week", "story": "calls", "value": 54577, "unit": "", "label": "999 calls in the first week of December"}, {"id": "ca-prev", "story": "calls", "value": 53342, "unit": "", "label": "999 calls in the previous record week, 22–28 June"}, {"id": "ca-diff", "story": "calls", "value": 1235, "unit": "", "label": "more calls than the June heatwave record"}, {"id": "ca-sec", "story": "calls", "value": 11, "unit": "s", "label": "between calls on average (derived: a week ÷ 54,577)"}, {"id": "ca-alc", "story": "calls", "value": 130, "unit": "", "label": "alcohol- and drug-related calls a day in a typical December, about"}, {"id": "ca-unit", "story": "calls", "value": 500, "unit": "", "label": "calls per handset (illustration)"}, {"id": "cr-deal", "story": "criteo", "value": 1.5, "unit": "bn", "label": "equity value of AppLovin’s offer for Criteo, about"}, {"id": "cr-net", "story": "criteo", "value": 1.2, "unit": "bn", "label": "dollars net of cash and securities, about"}, {"id": "cr-px", "story": "criteo", "value": 27.5, "unit": "", "label": "dollars a share, in cash"}, {"id": "cr-pre", "story": "criteo", "value": 17.74, "unit": "", "label": "dollars, implied 30-day average before July reports (derived: $27.50 ÷ 1.55)"}, {"id": "cr-prem", "story": "criteo", "value": 55, "unit": "%", "label": "premium to Criteo’s price before takeover reports"}, {"id": "cr-adv", "story": "criteo", "value": 17000, "unit": "", "label": "performance advertisers on Criteo’s network, about"}, {"id": "cr-unit", "story": "criteo", "value": 100, "unit": "", "label": "advertisers per dot (illustration)"}, {"id": "mu-n", "story": "museum", "value": 7, "unit": "million", "label": "visitors in 2026, a first in 81 years"}, {"id": "mu-2019", "story": "museum", "value": 3.35, "unit": "million", "label": "visitors in 2019"}, {"id": "mu-2024", "story": "museum", "value": 3.78, "unit": "million", "label": "visitors in 2024"}, {"id": "mu-2025", "story": "museum", "value": 6.5, "unit": "million", "label": "visitors in 2025"}, {"id": "mu-louvre", "story": "museum", "value": 9.04, "unit": "million", "label": "Louvre visitors last year"}, {"id": "mu-vatican", "story": "museum", "value": 6.93, "unit": "million", "label": "Vatican Museums visitors last year"}, {"id": "mu-cap", "story": "museum", "value": 15000, "unit": "", "label": "visitors a day the building is designed for"}, {"id": "mu-day", "story": "museum", "value": 20000, "unit": "", "label": "visitors a day on average now"}, {"id": "mu-yi", "story": "museum", "value": 407000, "unit": "", "label": "visitors to the Admiral Yi Sun-sin exhibition, more than"}, {"id": "mu-unit", "story": "museum", "value": 100000, "unit": "", "label": "visitors per figure (illustration)"}], "edition": [{"date": "2026-12-17", "label": "Thursday, December 17, 2026", "edition": "Morning edition"}]};
+<script>window.__SEVEN={"stories": [{"order": 1, "id": "heat", "section": "Britain", "headline": "Britain heads for its warmest year on record, the Met Office says.", "hook": "Cold December, record anyway.", "dek": "The Met Office said on Thursday that 2026 is virtually certain to be the UK’s warmest year in records going back to 1884. Its provisional mean of 10.24°C would beat last year’s record of 10.10°C, even allowing for a December that usually drags the average down. England, at about 11.38°C, would clear its old record by more than 0.4°C.", "so_what": "It would be only the third UK year to average above 10°C, after 2022 and 2025. Wales is also set for a record; Scotland and Northern Ireland for top-10 years. The Met Office’s Mike Kendon put the records down to greenhouse gas emissions.", "weight": 3, "tone": "urgent", "hero": "he-uk", "src1": "BBC report via Yahoo News", "url1": "https://www.yahoo.com/news/world/articles/2026-warmest-ever-uk-met-005125466.html", "src2": "Nature World News", "url2": "https://www.natureworldnews.com/articles/74623/20261217/met-office-2026-virtually-certain-uks-warmest-year-record.htm"}, {"order": 2, "id": "boe", "section": "Economy", "headline": "The Bank of England holds rates at 4% by a single vote.", "hook": "80% odds, no rise.", "dek": "The Bank’s Monetary Policy Committee voted 5–4 to keep Bank Rate at 4%, it said on Thursday, with Governor Andrew Bailey in the majority. Four members wanted a rise to 4.25%, which markets had priced as an 80% likelihood. Cheaper oil and gas since November have cut the Bank’s expected inflation peak to about 4% in mid-2027, from about 5%.", "so_what": "Inflation is 3.6%, and Ofgem’s price cap still rises about 26%, to £2,166, in January. The committee left open a rise as early as February.", "weight": 2, "tone": "light", "hero": "bo-rate", "src1": "Bank of England", "url1": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026", "src2": "Newshub", "url2": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"}, {"order": 3, "id": "epstein", "section": "World", "headline": "Congress overrides Trump’s veto of the second Epstein files bill.", "hook": "His ‘disaster’, their law.", "dek": "The House voted 415–5 and the Senate 98–1 on Thursday to override President Trump’s veto, turning into law a bill that lets survivors, members of Congress and state attorneys general sue the Justice Department if it fails to release its Epstein files. Trump had called the bill a “disaster” and “completely Unconstitutional”. Only six Republicans voted to sustain the veto.", "so_what": "The department has found about 6 million pages of Epstein material and withheld roughly 3 million, CBS News reports. NBC News says the House margin was the most lopsided of its kind since at least 1913.", "weight": 2, "tone": "urgent", "hero": "ep-house", "src1": "NBC News", "url1": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136", "src2": "CBS News", "url2": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"}, {"order": 4, "id": "galaxy", "section": "Science", "headline": "Astronomers find the most pristine galaxy yet, almost free of carbon.", "hook": "Old light, fresh gas.", "dek": "A team using the Gemini South telescope in Chile has found a galaxy, UMP-DLA-1, whose gas holds about 11,000 times less carbon, relative to hydrogen, than the Sun. Seen as it was about 1.1 billion years after the Big Bang, it is four times more pristine than any galaxy measured before, the researchers report in Nature. It appears to contain fewer than 10,000 stars.", "so_what": "Heavier elements are forged inside stars, so gas this clean may preserve the chemical fingerprints of the universe’s first or second generation of stars. The Milky Way, for comparison, has 100 to 400 billion.", "weight": 2, "tone": "wonder", "hero": "ga-c", "src1": "ScienceDaily", "url1": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm", "src2": "arXiv (Bosman et al.)", "url2": "https://arxiv.org/abs/2610.16509v1"}, {"order": 5, "id": "strike", "section": "Society", "headline": "About 100,000 civil servants walk out over pay, their union says.", "hook": "Offered 2.4%, asking 10%.", "dek": "Members of the PCS union struck for 24 hours on Thursday at 86 employers across Great Britain and Northern Ireland, including the DWP and HMRC; the union put the number taking part at more than 100,000. The government has proposed pay rises of 2.3% to 2.4% for 2027/28, against inflation of 3.6%. PCS wants 10% and a minimum of £18 an hour.", "so_what": "An overtime ban and work-to-contract begin today, with no end date. On a turnout just above 50%, 74% of those voting backed strikes; seven departments, including the Treasury and the Home Office, missed the 50% legal threshold.", "weight": 2, "tone": "urgent", "hero": "st-n", "src1": "Civil Service World", "url1": "https://www.civilserviceworld.com/professions/article/pcs-announces-crossdepartment-strike-next-week", "src2": "WSWS", "url2": "https://www.wsws.org/en/articles/2026/12/17/uofh-d17.html"}, {"order": 6, "id": "sothebys", "section": "Business", "headline": "Sotheby’s heads for its best year ever, with $9.7bn of sales.", "hook": "Christie’s record, Sotheby’s bigger.", "dek": "Sotheby’s expects 2026 sales of $9.7bn, 36% more than last year and the most in its history, The Art Newspaper reported on Thursday. Auctions account for $7.9bn and private sales for $1.8bn. The year’s top lot was Van Gogh’s Châtaigniers en fleurs, sold for $190.4m with fees.", "so_what": "Christie’s, which also projects a record, expects $8.5bn. Strip out $852m of Sotheby’s real-estate sales and its total would be $8.8bn. Its chief executive says wealth creation is at an “all-time high”.", "weight": 1, "tone": "light", "hero": "so-tot", "src1": "The Art Newspaper", "url1": "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026", "src2": "ARTnews", "url2": "https://www.artnews.com/art-news/market/sothebys-projected-2026-sales-results-luxury-masterpieces-1234810871/"}, {"order": 7, "id": "supper", "section": "Culture", "headline": "Seeing Leonardo’s Last Supper will cost €25 from January, up from €15.", "hook": "Same fifteen minutes, dearer.", "dek": "Grande Brera, which runs the Milan refectory where Leonardo painted The Last Supper, says the standard ticket will rise by two-thirds, to €25, on January 1. Visits stay at 15 minutes, but each slot will admit 45 people instead of 40, lifting daily capacity to 1,950 from 1,720. The room has been cleaned and relit with 116 spotlights.", "so_what": "About 500,000 people a year see the mural. One critic called the 67% rise “crazy”; Angelo Crespi, the director, says the site is doing everything it can to widen access.", "weight": 1, "tone": "wonder", "hero": "su-new", "src1": "The Art Newspaper", "url1": "https://www.theartnewspaper.com/2026/12/16/cost-of-seeing-leonardos-the-last-supper-rises-drawing-criticism", "src2": "The Star (AFP)", "url2": "https://www.thestar.com.my/lifestyle/culture/2026/12/15/price-to-see-leonardo-da-vinci039s-039last-supper039-in-milan-hiked-after-renovation"}], "facts": [{"id": "he-uk", "story": "heat", "value": 10.24, "unit": "°C", "label": "provisional UK mean temperature for 2026"}, {"id": "he-uk0", "story": "heat", "value": 10.1, "unit": "°C", "label": "previous UK record, set in 2025"}, {"id": "he-ytd", "story": "heat", "value": 10.53, "unit": "°C", "label": "UK mean so far this year, before December’s chill"}, {"id": "he-eng", "story": "heat", "value": 11.38, "unit": "°C", "label": "England’s projected mean, a record"}, {"id": "he-eng0", "story": "heat", "value": 10.95, "unit": "°C", "label": "England’s previous record"}, {"id": "he-wal", "story": "heat", "value": 10.67, "unit": "°C", "label": "Wales’s projected mean, a record"}, {"id": "he-wal0", "story": "heat", "value": 10.4, "unit": "°C", "label": "Wales’s previous record"}, {"id": "he-since", "story": "heat", "value": 1884, "unit": "year", "label": "year UK records begin"}, {"id": "he-axis", "story": "heat", "value": 9.5, "unit": "°C", "label": "where the thermometer scale starts (illustration)"}, {"id": "bo-rate", "story": "boe", "value": 4, "unit": "%", "label": "Bank Rate, held"}, {"id": "bo-alt", "story": "boe", "value": 4.25, "unit": "%", "label": "rate the four dissenters wanted"}, {"id": "bo-hold", "story": "boe", "value": 5, "unit": "", "label": "members voting to hold"}, {"id": "bo-hike", "story": "boe", "value": 4, "unit": "", "label": "members voting to raise"}, {"id": "bo-mkt", "story": "boe", "value": 80, "unit": "%", "label": "chance of a rise markets had priced in"}, {"id": "bo-cpi", "story": "boe", "value": 3.6, "unit": "%", "label": "CPI inflation, November"}, {"id": "bo-peak", "story": "boe", "value": 4, "unit": "%", "label": "expected inflation peak, mid-2027, about"}, {"id": "bo-peak0", "story": "boe", "value": 5, "unit": "%", "label": "peak expected in November, about"}, {"id": "bo-cap", "story": "boe", "value": 26, "unit": "%", "label": "rise in Ofgem’s price cap in January, about"}, {"id": "bo-capv", "story": "boe", "value": 2166, "unit": "", "label": "pounds, typical annual bill under the new cap"}, {"id": "ep-house", "story": "epstein", "value": 415, "unit": "", "label": "House votes to override"}, {"id": "ep-hno", "story": "epstein", "value": 5, "unit": "", "label": "House votes to sustain the veto"}, {"id": "ep-sen", "story": "epstein", "value": 98, "unit": "", "label": "Senate votes to override, against 1"}, {"id": "ep-sno", "story": "epstein", "value": 1, "unit": "", "label": "Senate vote to sustain the veto"}, {"id": "ep-pages", "story": "epstein", "value": 6, "unit": "million", "label": "pages of Epstein material found by the Justice Department, about"}, {"id": "ep-held", "story": "epstein", "value": 3, "unit": "million", "label": "pages withheld, roughly"}, {"id": "ep-unit", "story": "epstein", "value": 1, "unit": "million", "label": "pages per sheet (illustration)"}, {"id": "ga-c", "story": "galaxy", "value": 11000, "unit": "×", "label": "less carbon, relative to hydrogen, than the Sun"}, {"id": "ga-age", "story": "galaxy", "value": 1.1, "unit": "bn", "label": "years after the Big Bang, as we see it"}, {"id": "ga-stars", "story": "galaxy", "value": 10000, "unit": "", "label": "stars at most, fewer than"}, {"id": "ga-x", "story": "galaxy", "value": 4, "unit": "×", "label": "more pristine than the previous record"}, {"id": "ga-mwlo", "story": "galaxy", "value": 100, "unit": "bn", "label": "stars in the Milky Way, low estimate"}, {"id": "ga-mwhi", "story": "galaxy", "value": 400, "unit": "bn", "label": "stars in the Milky Way, high estimate"}, {"id": "st-n", "story": "strike", "value": 100000, "unit": "", "label": "civil servants on strike, by the union’s count"}, {"id": "st-emp", "story": "strike", "value": 86, "unit": "", "label": "employers hit by the walkout"}, {"id": "st-offlo", "story": "strike", "value": 2.3, "unit": "%", "label": "proposed pay rise for 2027/28, low end"}, {"id": "st-offer", "story": "strike", "value": 2.4, "unit": "%", "label": "proposed pay rise for 2027/28, high end"}, {"id": "st-cpi", "story": "strike", "value": 3.6, "unit": "%", "label": "CPI inflation, November"}, {"id": "st-claim", "story": "strike", "value": 10, "unit": "%", "label": "pay rise PCS is claiming"}, {"id": "st-wage", "story": "strike", "value": 18, "unit": "", "label": "pounds an hour, the minimum PCS wants"}, {"id": "st-yes", "story": "strike", "value": 74, "unit": "%", "label": "of voters backed strikes, on a turnout just above 50%"}, {"id": "st-miss", "story": "strike", "value": 7, "unit": "", "label": "departments that missed the 50% turnout threshold"}, {"id": "st-unit", "story": "strike", "value": 1000, "unit": "", "label": "strikers per figure (illustration)"}, {"id": "st-coin", "story": "strike", "value": 0.2, "unit": "%", "label": "percentage points per coin (illustration)"}, {"id": "so-tot", "story": "sothebys", "value": 9.7, "unit": "bn", "label": "dollars of sales projected for 2026"}, {"id": "so-up", "story": "sothebys", "value": 36, "unit": "%", "label": "rise on 2025"}, {"id": "so-auc", "story": "sothebys", "value": 7.9, "unit": "bn", "label": "dollars from auctions"}, {"id": "so-pvt", "story": "sothebys", "value": 1.8, "unit": "bn", "label": "dollars from private sales"}, {"id": "so-chr", "story": "sothebys", "value": 8.5, "unit": "bn", "label": "Christie’s projection, also a record"}, {"id": "so-vg", "story": "sothebys", "value": 190.4, "unit": "m", "label": "dollars for Van Gogh’s Châtaigniers en fleurs, with fees"}, {"id": "so-re", "story": "sothebys", "value": 852, "unit": "m", "label": "dollars of Sotheby’s real-estate sales"}, {"id": "so-ex", "story": "sothebys", "value": 8.8, "unit": "bn", "label": "dollars, Sotheby’s total without real estate"}, {"id": "so-unit", "story": "sothebys", "value": 100, "unit": "m", "label": "dollars per gold bar (illustration)"}, {"id": "su-new", "story": "supper", "value": 25, "unit": "", "label": "euros, standard ticket from January 1"}, {"id": "su-old", "story": "supper", "value": 15, "unit": "", "label": "euros, today’s ticket"}, {"id": "su-up", "story": "supper", "value": 67, "unit": "%", "label": "price rise"}, {"id": "su-slot", "story": "supper", "value": 45, "unit": "", "label": "visitors per slot from January, up from 40"}, {"id": "su-slot0", "story": "supper", "value": 40, "unit": "", "label": "visitors per slot now"}, {"id": "su-min", "story": "supper", "value": 15, "unit": "min", "label": "length of each visit"}, {"id": "su-day", "story": "supper", "value": 1950, "unit": "", "label": "visitors a day at most, up from 1,720"}, {"id": "su-day0", "story": "supper", "value": 1720, "unit": "", "label": "daily capacity now"}, {"id": "su-yr", "story": "supper", "value": 500000, "unit": "", "label": "visitors a year, about"}, {"id": "su-lights", "story": "supper", "value": 116, "unit": "", "label": "new spotlights in the refectory"}], "edition": [{"date": "2026-12-18", "label": "Friday, December 18, 2026", "edition": "Morning edition"}]};
 window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',data:d,columns:Object.keys(d[0])}:{status:'missing',data:[]}},onData:function(f){f()},setLink:function(id){try{history.replaceState(null,'','#'+id)}catch(e){}},colors:[]};</script>
 <script>
 (function(){
@@ -349,272 +350,288 @@ window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',da
   const ORD = n => ['zero', 'first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'][n] || (n + 'th');
   const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v);
 
-  /* ---------- 1. Britain: a street where every house pays ---------- */
-  function art_bbc(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', lit = '#ff9f0a', glow = '#ffd60a', dim = '#48484a';
-    const levy = f['bb-levy'].value, fee = f['bb-fee'].value, low = f['bb-low'].value, yr = f['bb-year'].value, pay = f['bb-pay'].value, pay0 = f['bb-pay0'].value, use = f['bb-use'].value, unit = f['bb-unit'].value;
-    const n = Math.round(100 / unit), nPay = Math.round(pay / unit);
-    svg.attr('aria-label', `A street of ${n} houses, each ${unit}% of UK households. ${nPay} have lit windows: those buying a £${fee} TV licence today. The other ${n - nPay} light up in orange for ${yr}, when every household would pay a £${levy} levy.`);
-    T(svg, 30, 32, `Today ${pay}% pay £${fee}. From ${yr}, all pay £${levy}`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each house is ${unit}% of households. Lit: buys a licence now. Orange: joins in ${yr}.`, {size: 13, fill: sub});
-    const cols = 10, sx = 31, sy = 28, x0 = 40, y0 = 82;
-    const houses = d3.range(n).map(i => {
-      const x = x0 + (i % cols) * sx, y = y0 + Math.floor(i / cols) * sy, payer = i < nPay;
-      const g = svg.append('g');
-      g.append('path').attr('d', `M${x},${y + 9} L${x + 11},${y} L${x + 22},${y + 9} V${y + 22} H${x} Z`).attr('fill', 'none').attr('stroke', payer ? fg : dim).attr('stroke-width', 1.4);
-      const w = g.append('rect').attr('x', x + 7).attr('y', y + 11).attr('width', 8).attr('height', 7).attr('rx', 1).attr('fill', payer ? glow : dim);
-      return {w, payer, i};
+  /* ---------- 1. Britain: three thermometers pass their old records ---------- */
+  function art_heat(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', warm = '#ff9f0a', hot = '#ff453a', glass = 'rgba(255,255,255,.28)';
+    const uk = f['he-uk'].value, uk0 = f['he-uk0'].value, ytd = f['he-ytd'].value, eng = f['he-eng'].value, eng0 = f['he-eng0'].value, wal = f['he-wal'].value, wal0 = f['he-wal0'].value;
+    const since = f['he-since'].value, ax = f['he-axis'].value;
+    const d2 = v => v.toFixed(2);
+    svg.attr('aria-label', `Three thermometers. UK: ${d2(uk)}°C against a previous record of ${d2(uk0)}°C; it climbs to ${d2(ytd)}°C so far this year, then settles as December cools. England: ${d2(eng)}°C against ${d2(eng0)}°C. Wales: ${d2(wal)}°C against ${d2(wal0)}°C. Scale starts at ${ax}°C.`);
+    T(svg, 30, 32, `Every thermometer passes its old record`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Annual mean temperature, 2026 (provisional). Dashes: previous record. Scale starts at ${ax}°C.`, {size: 13, fill: sub});
+    const top = 96, bot = 318, y = d3.scaleLinear().domain([ax, 11.6]).range([bot, top]);
+    const th = [['UK', uk, uk0, true], ['England', eng, eng0, false], ['Wales', wal, wal0, false]].map(([lbl, v, v0, isUk], i) => {
+      const x = 70 + i * 120, tw = 22;
+      svg.append('rect').attr('x', x - tw / 2).attr('y', top - 8).attr('width', tw).attr('height', bot - top + 20).attr('rx', tw / 2).attr('fill', 'none').attr('stroke', glass).attr('stroke-width', 2);
+      svg.append('circle').attr('cx', x).attr('cy', bot + 26).attr('r', 19).attr('fill', warm);
+      const base = svg.append('rect').attr('x', x - 6).attr('width', 12).attr('fill', warm);
+      const tip = svg.append('rect').attr('x', x - 6).attr('width', 12).attr('fill', hot);
+      svg.append('line').attr('x1', x - 24).attr('x2', x + 24).attr('y1', y(v0)).attr('y2', y(v0)).attr('stroke', fg).attr('stroke-dasharray', '4 3').attr('stroke-width', 1.4);
+      T(svg, x + 28, y(v0) + 4, d2(v0), {size: 11, fill: sub});
+      const vt = T(svg, x, 0, '', {size: 15, w: 700, fill: fg, a: 'middle'});
+      T(svg, x, bot + 66, lbl, {size: 13, w: 700, fill: fg, a: 'middle'});
+      return {x, v, v0, isUk, base, tip, vt};
     });
-    const late = houses.filter(h => !h.payer);
-    const px = 380;
-    T(svg, px, 104, 'Now: TV licence', {size: 13, w: 700, fill: sub});
-    T(svg, px, 146, `£${fee}`, {size: 40, w: 700, fill: fg});
-    T(svg, px, 168, `paid by about ${pay}% of households`, {size: 12.5, fill: sub});
-    T(svg, px, 172 + 40, `From ${yr}: household levy`, {size: 13, w: 700, fill: lit});
-    const big = T(svg, px, 254, `£${levy}`, {size: 40, w: 700, fill: lit});
-    T(svg, px, 276, 'paid by every household', {size: 12.5, fill: sub});
-    T(svg, px, 296, `£${low} for those who struggle to pay`, {size: 12.5, fill: sub});
-    T(svg, 30, 384, `More than ${pay0}% of households paid in 2016/17; about ${use}% of adults use the BBC`, {size: 12.5, fill: fg});
-    T(svg, 30, 402, 'every month. The levy would not depend on watching or on owning a television.', {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'BBC report via Yahoo News; GSM Global News. Proposal needs legislation. Rounded.', {size: 12, fill: sub});
-    const set = p => { late.forEach((h, k) => h.w.attr('fill', k / late.length < stage(p, .2, .9) ? lit : dim)); big.attr('opacity', .25 + .75 * stage(p, .6, 1)); };
+    const px = 430;
+    T(svg, px, 112, 'UK so far this year', {size: 12.5, w: 700, fill: sub});
+    T(svg, px, 146, `${d2(ytd)}°C`, {size: 30, w: 700, fill: warm});
+    T(svg, px, 168, 'December is usually cold,', {size: 12.5, fill: sub});
+    T(svg, px, 186, 'so the full year settles at', {size: 12.5, fill: sub});
+    const fin = T(svg, px, 222, `${d2(uk)}°C`, {size: 30, w: 700, fill: hot});
+    T(svg, px, 244, `still above ${d2(uk0)}°C (2025)`, {size: 12.5, fill: sub});
+    T(svg, 30, 430, `Records go back to ${since}. Red: the part of each year above its old record.`, {size: 12.5, fill: fg});
+    T(svg, 30, 462, 'Met Office via BBC/Yahoo News; Nature World News. Provisional figures.', {size: 12, fill: sub});
+    const set = p => {
+      th.forEach(t => {
+        let lv;
+        if (t.isUk) { const a = d3.easeCubicOut(stage(p, 0, .55)), b = d3.easeCubicInOut(stage(p, .6, 1)); lv = ax + (ytd - ax) * a - (ytd - t.v) * b; }
+        else lv = ax + (t.v - ax) * d3.easeCubicOut(stage(p, .05, .7));
+        const yb = Math.max(y(lv), y(t.v0));
+        t.base.attr('y', yb).attr('height', bot + 12 - yb);
+        const yt = y(lv);
+        t.tip.attr('y', yt).attr('height', Math.max(0, y(t.v0) - yt));
+        t.vt.attr('y', yt - 10).text(lv.toFixed(2));
+      });
+      fin.attr('opacity', .2 + .8 * stage(p, .7, 1));
+    };
     set(0);
-    return mkTw(2800, set);
+    return mkTw(3400, set);
   }
 
-  /* ---------- 2. Economy: glasses of inflation, one overflowing, and a pump ticking down ---------- */
-  function art_cpi(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = 'var(--fg)', sub = 'var(--sub)', liq = '#0a84ff', hot = '#ff9f0a';
-    const cpi = f['cp-cpi'].value, core = f['cp-core'].value, serv = f['cp-serv'].value, food = f['cp-food'].value, food0 = f['cp-food0'].value, fuel = f['cp-fuel'].value;
-    const pet = f['cp-pet'].value, pet0 = f['cp-pet0'].value, drop = f['cp-drop'].value, rate = f['cp-rate'].value;
-    svg.attr('aria-label', `Five glasses, each full at 10% annual inflation: food ${food}%, core ${core}%, all items ${cpi}%, services ${serv}%, and motor fuel ${fuel}%, which overflows its glass. Beside them a petrol pump display falls from ${pet0}p to ${pet}p a litre.`);
-    T(svg, 30, 32, `Prices up ${cpi}% in a year; fuel up ${fuel}%`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, 'Annual inflation to November. Each glass is full at 10%.', {size: 13, fill: sub});
-    const gl = [['Food', food], ['Core', core], ['All items', cpi], ['Services', serv], ['Motor fuel', fuel]];
-    const top = 110, bot = 320, h = bot - top, gw = 40, gx0 = 40, gsp = 62, y = d3.scaleLinear().domain([0, 10]).range([bot, top]);
-    const cups = gl.map(([lbl, v], i) => {
-      const x = gx0 + i * gsp, over = v > 10, c = over ? hot : liq;
-      const fill = svg.append('rect').attr('x', x + 3).attr('width', gw - 6).attr('fill', c).attr('opacity', .85);
-      svg.append('path').attr('d', `M${x},${top} L${x + 4},${bot} H${x + gw - 4} L${x + gw},${top}`).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.6);
-      const spill = over ? svg.append('path').attr('d', `M${x + gw - 2},${top} q10,4 8,30 q-1,40 4,${bot - top - 34}`).attr('fill', 'none').attr('stroke', hot).attr('stroke-width', 4).attr('stroke-linecap', 'round') : null;
-      const vt = T(svg, x + gw / 2, over ? top - 26 : 0, `${v}%`, {size: 13, w: 700, fill: over ? hot : fg, a: 'middle'});
-      T(svg, x + gw / 2, bot + 18, lbl, {size: 11.5, fill: sub, a: 'middle'});
-      return {fill, spill, vt, v, over};
+  /* ---------- 2. Economy: nine chairs, four hands up, markets bet the other way ---------- */
+  function art_boe(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = 'var(--fg)', sub = 'var(--sub)', up = '#ff9f0a', hold = '#0a84ff';
+    const rate = f['bo-rate'].value, alt = f['bo-alt'].value, nh = f['bo-hold'].value, nr = f['bo-hike'].value, mkt = f['bo-mkt'].value;
+    const cpi = f['bo-cpi'].value, peak = f['bo-peak'].value, peak0 = f['bo-peak0'].value;
+    const n = nh + nr;
+    svg.attr('aria-label', `${n} figures around a table: ${nh} in blue voted to hold Bank Rate at ${rate}%, ${nr} in orange raise a hand for ${alt}%. The governor, ringed, was in the majority. Beside them, ${mkt / 10} of 10 dots show the ${mkt}% chance of a rise that markets had priced in.`);
+    T(svg, 30, 32, `${nh} to ${nr}: held at ${rate}%`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each figure is one member of the Monetary Policy Committee.`, {size: 13, fill: sub});
+    const cx = 190, cy = 220, R = 108;
+    svg.append('ellipse').attr('cx', cx).attr('cy', cy).attr('rx', 62).attr('ry', 62).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.6).attr('opacity', .6);
+    T(svg, cx, cy - 4, 'Bank Rate', {size: 12, fill: sub, a: 'middle'});
+    T(svg, cx, cy + 22, `${rate}%`, {size: 26, w: 700, fill: fg, a: 'middle'});
+    const seats = d3.range(n).map(i => {
+      const a = -Math.PI / 2 + i * 2 * Math.PI / n, x = cx + R * Math.cos(a), yy = cy + R * Math.sin(a) + 8, raise = i >= nh;
+      const g = svg.append('g');
+      person(g, x, yy, 1.25, raise ? up : hold);
+      const arm = raise ? g.append('line').attr('x1', x + 7).attr('y1', yy - 6).attr('x2', x + 7).attr('stroke', up).attr('stroke-width', 3).attr('stroke-linecap', 'round') : null;
+      return {x, yy, arm};
     });
-    svg.append('line').attr('x1', gx0 + 3).attr('x2', gx0 + gw - 3).attr('y1', y(food0)).attr('y2', y(food0)).attr('stroke', fg).attr('stroke-dasharray', '3 3').attr('opacity', .7);
-    T(svg, gx0 + gw / 2, bot + 32, `dashes: Oct ${food0}%`, {size: 10, fill: sub, a: 'middle'});
-    const px = 380, pw = 150;
-    svg.append('rect').attr('x', px).attr('y', 96).attr('width', pw).attr('height', 230).attr('rx', 14).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.6);
-    svg.append('rect').attr('x', px + 16).attr('y', 116).attr('width', pw - 32).attr('height', 62).attr('rx', 6).attr('fill', '#1c1c1e');
-    T(svg, px + pw / 2, 132, 'PETROL p/LITRE', {size: 9.5, w: 700, fill: '#a1a1a6', a: 'middle'});
-    const disp = T(svg, px + pw / 2, 167, '', {size: 30, w: 700, fill: '#30d158', a: 'middle'});
-    svg.append('rect').attr('x', px + 40).attr('y', 200).attr('width', pw - 80).attr('height', 90).attr('rx', 6).attr('fill', 'none').attr('stroke', fg).attr('opacity', .4);
-    svg.append('path').attr('d', `M${px + pw},${150} q40,0 40,60 v70 q0,16 -14,16`).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 3);
-    const mon = T(svg, px + pw / 2, 348, '', {size: 12.5, w: 600, fill: fg, a: 'middle'});
-    T(svg, 30, 384, `Petrol fell ${drop}p a litre in a month, but fuel is still the outlier. Food inflation rose`, {size: 12.5, fill: fg});
-    T(svg, 30, 402, `from ${food0}% to ${food}%. Bank Rate is ${rate}%; the Bank of England decides again at noon today.`, {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'ONS, Consumer price inflation, November 2026; Generation Money.', {size: 12, fill: sub});
+    svg.append('circle').attr('cx', seats[0].x).attr('cy', seats[0].yy - 6).attr('r', 21).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.4).attr('stroke-dasharray', '3 3');
+    T(svg, seats[0].x + 26, seats[0].yy - 14, 'Governor Bailey: hold', {size: 11.5, w: 600, fill: fg});
+    svg.append('circle').attr('cx', 46).attr('cy', 366).attr('r', 6).attr('fill', hold); T(svg, 58, 370, `hold at ${rate}%`, {size: 12, fill: fg});
+    svg.append('circle').attr('cx', 170).attr('cy', 366).attr('r', 6).attr('fill', up); T(svg, 182, 370, `raise to ${alt}%`, {size: 12, fill: fg});
+    const px = 400;
+    T(svg, px, 112, 'What markets expected', {size: 13, w: 700, fill: sub});
+    const odds = d3.range(10).map(i => svg.append('circle').attr('cx', px + 12 + (i % 5) * 34).attr('cy', 140 + Math.floor(i / 5) * 34).attr('r', 12).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.4).attr('opacity', .5));
+    T(svg, px, 212, `${mkt}% chance of a rise priced in`, {size: 12.5, fill: fg});
+    T(svg, px, 230, 'each dot is a 10% chance', {size: 11.5, fill: sub});
+    const res = T(svg, px, 270, 'They got a hold.', {size: 18, w: 700, fill: hold});
+    T(svg, px, 306, `Expected inflation peak:`, {size: 12.5, w: 700, fill: sub});
+    T(svg, px, 326, `about ${peak}% in mid-2027,`, {size: 12.5, fill: fg});
+    T(svg, px, 344, `down from about ${peak0}%`, {size: 12.5, fill: fg});
+    T(svg, 30, 410, `Inflation is ${cpi}%. Cheaper oil and gas since November tipped the balance; a rise in`, {size: 12.5, fill: fg});
+    T(svg, 30, 428, 'February is still possible.', {size: 12.5, fill: fg});
+    T(svg, 30, 462, 'Bank of England Monetary Policy Summary, December 2026; Newshub.', {size: 12, fill: sub});
+    const nOdds = Math.round(mkt / 10);
     const set = p => {
-      const s = d3.easeCubicOut(stage(p, 0, .7));
-      cups.forEach(c => { const lv = Math.min(c.v, 10) * s; c.fill.attr('y', y(lv)).attr('height', bot - y(lv)); c.vt.attr('y', c.over ? top - 10 : y(lv) - 6).attr('opacity', s); if (c.spill) c.spill.attr('opacity', stage(p, .65, .85)); });
-      const u = stage(p, .3, 1);
-      disp.text((pet0 + (pet - pet0) * d3.easeCubicInOut(u)).toFixed(1));
-      mon.text(u < 1 ? 'October' : 'November: ' + (pet0 - drop).toFixed(1) + 'p').attr('fill', u < 1 ? sub : fg);
+      seats.forEach((s, i) => { if (s.arm) { const k = stage(p, .1 + (i - nh) * .1, .3 + (i - nh) * .1); s.arm.attr('y2', s.yy - 6 - 22 * d3.easeBackOut(k)); } });
+      odds.forEach((o, i) => o.attr('fill', i < nOdds && i / nOdds < stage(p, .45, .8) ? up : 'none').attr('stroke', i < nOdds ? up : 'var(--fg)'));
+      res.attr('opacity', stage(p, .85, 1));
     };
     set(0);
     return mkTw(3200, set);
   }
 
-  /* ---------- 3. World: the buffer zone, four helmets, shown still ---------- */
-  function art_golan(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', un = '#6ea8fe';
-    const dead = f['gl-dead'].value, scene = f['gl-scene'].value, hosp = f['gl-hosp'].value, wlo = f['gl-wlo'].value, whi = f['gl-whi'].value;
-    svg.attr('aria-label', `Schematic of the UN buffer zone between the Israeli-held Golan and Syria, with the struck UN position marked. Below, ${dead} filled helmets for the Nepalese peacekeepers killed, and ${whi} outlined helmets for those wounded; ${whi - wlo} of them dashed because UN accounts differ (${wlo} or ${whi}).`);
-    T(svg, 30, 32, `${dead} peacekeepers killed at a UN post`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, 'Schematic, not a map. Each helmet is one peacekeeper.', {size: 13, fill: sub});
-    const y0 = 80, y1 = 200;
-    svg.append('rect').attr('x', 30).attr('y', y0).attr('width', 220).attr('height', y1 - y0).attr('fill', 'rgba(255,255,255,.06)');
-    svg.append('rect').attr('x', 390).attr('y', y0).attr('width', 220).attr('height', y1 - y0).attr('fill', 'rgba(255,255,255,.06)');
-    const pat = 'gz' + (++clipN);
-    svg.append('defs').append('pattern').attr('id', pat).attr('width', 8).attr('height', 8).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)')
-      .append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 8).attr('stroke', un).attr('stroke-width', 1.2).attr('opacity', .45);
-    svg.append('rect').attr('x', 250).attr('y', y0).attr('width', 140).attr('height', y1 - y0).attr('fill', `url(#${pat})`);
-    T(svg, 140, y0 + 24, 'Israeli-held Golan', {size: 12, w: 600, fill: sub, a: 'middle'});
-    T(svg, 500, y0 + 24, 'Syria', {size: 12, w: 600, fill: sub, a: 'middle'});
-    T(svg, 320, y0 + 24, 'UN buffer zone', {size: 12, w: 700, fill: un, a: 'middle'});
-    svg.append('rect').attr('x', 308).attr('y', 132).attr('width', 24).attr('height', 24).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 2);
-    T(svg, 320, 176, 'UN position', {size: 11.5, fill: fg, a: 'middle'});
-    svg.append('path').attr('d', 'M120,150 Q210,96 302,140').attr('fill', 'none').attr('stroke', sub).attr('stroke-dasharray', '3 4');
-    T(svg, 170, 186, 'shell went off course, Israel says', {size: 11, fill: sub, a: 'middle'});
-    const helmet = (x, y, filled, dash) => {
-      svg.append('path').attr('d', `M${x - 14},${y} A14,14 0 0 1 ${x + 14},${y} Z`).attr('fill', filled ? un : 'none').attr('stroke', un).attr('stroke-width', 1.6).attr('stroke-dasharray', dash ? '3 3' : null);
-      svg.append('line').attr('x1', x - 18).attr('x2', x + 18).attr('y1', y + 2).attr('y2', y + 2).attr('stroke', un).attr('stroke-width', 2).attr('stroke-dasharray', dash ? '3 3' : null);
+  /* ---------- 3. World: two chambers fill, six seats against ---------- */
+  function art_epstein(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', yes = '#30d158', no = '#ff453a';
+    const hy = f['ep-house'].value, hn = f['ep-hno'].value, sy = f['ep-sen'].value, sn = f['ep-sno'].value;
+    const pages = f['ep-pages'].value, held = f['ep-held'].value, pu = f['ep-unit'].value;
+    svg.attr('aria-label', `Two semicircles of seats. House: ${hy} green dots voted to override the veto, ${hn} red dots to sustain it. Senate: ${sy} green, ${sn} red. Below, ${Math.round(pages / pu)} sheets for the roughly ${pages} million pages of Epstein material; ${Math.round(held / pu)} are shaded as withheld.`);
+    T(svg, 30, 32, `${hy + sy} votes to override, ${hn + sn} against`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, 'Each dot is one member who voted. Green: override. Red: sustain the veto.', {size: 13, fill: sub});
+    const hemi = (cx, cy, r0, r1, rows, total) => {
+      const radii = d3.range(rows).map(i => r0 + (r1 - r0) * i / (rows - 1));
+      const sum = d3.sum(radii);
+      let counts = radii.map(r => Math.floor(total * r / sum));
+      let left = total - d3.sum(counts); for (let i = rows - 1; left > 0; i = (i - 1 + rows) % rows, left--) counts[i]++;
+      const seats = [];
+      radii.forEach((r, k) => d3.range(counts[k]).forEach(j => { const a = Math.PI - Math.PI * (counts[k] === 1 ? .5 : j / (counts[k] - 1)); seats.push({x: cx + r * Math.cos(a), y: cy - r * Math.sin(a), a}); }));
+      seats.sort((p, q) => q.a - p.a);
+      return seats;
     };
-    T(svg, 30, 236, `Killed: ${dead}`, {size: 14, w: 700, fill: fg});
-    d3.range(dead).forEach(i => helmet(50 + i * 46, 274, true, false));
-    T(svg, 30, 304, `${scene} at the scene, ${hosp} on the way to hospital`, {size: 11.5, fill: sub});
-    T(svg, 250, 236, `Wounded: ${wlo} or ${whi}`, {size: 14, w: 700, fill: fg});
-    d3.range(whi).forEach(i => helmet(268 + (i % 8) * 44, 264 + Math.floor(i / 8) * 30, false, i >= wlo));
-    T(svg, 250, 336, 'Dashed: UN accounts differ', {size: 11.5, fill: sub});
-    T(svg, 30, 384, 'The Israeli military says a reserve artillery battery fired a shell that went off course,', {size: 12.5, fill: fg});
-    T(svg, 30, 402, 'and has ordered an investigation. The UN says it will share more details.', {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'UN News; Al Jazeera. Positions are schematic.', {size: 12, fill: sub});
-    return still(() => {});
-  }
-
-  /* ---------- 4. Science: 26 lit dots out of 900, and a rocket climbing to 2036 ---------- */
-  function art_esa(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = 'var(--fg)', sub = 'var(--sub)', off = 'var(--line)';
-    const move = f['es-move'].value, crew = f['es-crew'].value, moon = f['es-moon'].value, esm = f['es-esm'].value, full = f['es-full'].value;
-    const cm = f['es-cm'].value, launch = f['es-launch'].value, yr = f['es-year'].value, unit = f['es-unit'].value;
-    const C = ['#5e5ce6', '#30b0c7', '#ff9f0a'];
-    const parts = [[crew, 'crew-transport studies', C[0]], [moon, 'robotic Moon missions', C[1]], [esm, 'Orion service modules', C[2]]];
-    const nAll = Math.round(full * 1000 / unit);
-    const lit = []; parts.forEach(([v, , c]) => d3.range(Math.round(v / unit)).forEach(() => lit.push(c)));
-    svg.attr('aria-label', `${nAll} small dots, each €${unit}m, standing for the reported €${full}bn cost of a European crew capability. ${lit.length} light up for the €${move}m moved this week. Beside it, a rocket climbs a timeline from 2026 to ${yr}.`);
-    T(svg, 30, 32, `€${move}m moved now; about €${full}bn needed`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each dot is €${unit}m. Grid: the reported full cost. Coloured: this week’s money.`, {size: 13, fill: sub});
-    const cols = 30, sp = 9, x0 = 40, y0 = 82;
-    const dots = d3.range(nAll).map(i => svg.append('circle').attr('cx', x0 + (i % cols) * sp).attr('cy', y0 + Math.floor(i / cols) * sp).attr('r', 3).attr('fill', off));
-    const lx = 340;
-    parts.forEach(([v, l, c], k) => { svg.append('circle').attr('cx', lx + 6).attr('cy', 96 + k * 22).attr('r', 5).attr('fill', c); T(svg, lx + 18, 100 + k * 22, `€${v}m ${l}`, {size: 12.5, fill: fg}); });
-    const tx = 470, ty0 = 340, ty1 = 186, ys = d3.scaleLinear().domain([2026, yr]).range([ty0, ty1]);
-    svg.append('line').attr('x1', tx).attr('x2', tx).attr('y1', ty0).attr('y2', ty1).attr('stroke', fg).attr('opacity', .3).attr('stroke-width', 3);
-    [[2026, 'Rome: political go-ahead'], [cm, 'funding decisions'], [launch, 'launcher choice'], [yr, 'European crews to orbit']].forEach(([y, l], k) => {
-      svg.append('circle').attr('cx', tx).attr('cy', ys(y)).attr('r', 4).attr('fill', fg);
-      T(svg, tx - 12, ys(y) + 4, String(y), {size: 12, w: 700, fill: fg, a: 'end'});
-      T(svg, tx + 14, ys(y) + 4, l, {size: 11.5, fill: sub});
+    const draw = (seats, nYes, r) => seats.map((s, i) => svg.append('circle').attr('cx', s.x).attr('cy', s.y).attr('r', r).attr('fill', i < nYes ? yes : no).attr('opacity', 0));
+    const house = draw(hemi(180, 290, 58, 150, 11, hy + hn), hy, 3.6);
+    const senate = draw(hemi(485, 290, 40, 100, 5, sy + sn), sy, 4.6);
+    T(svg, 180, 318, `House ${hy}–${hn}`, {size: 15, w: 700, fill: fg, a: 'middle'});
+    T(svg, 485, 318, `Senate ${sy}–${sn}`, {size: 15, w: 700, fill: fg, a: 'middle'});
+    T(svg, 30, 360, `Epstein material the Justice Department found: about ${pages} million pages`, {size: 12.5, w: 700, fill: fg});
+    const nP = Math.round(pages / pu), nH = Math.round(held / pu);
+    d3.range(nP).forEach(i => {
+      const x = 30 + i * 40, wh = i >= nP - nH;
+      svg.append('rect').attr('x', x).attr('y', 372).attr('width', 28).attr('height', 36).attr('rx', 2).attr('fill', wh ? '#3a3a3c' : fg).attr('stroke', fg).attr('stroke-width', 1);
+      if (wh) svg.append('line').attr('x1', x + 4).attr('x2', x + 24).attr('y1', 390).attr('y2', 390).attr('stroke', fg).attr('stroke-width', 5);
     });
-    const rocket = svg.append('g');
-    rocket.append('path').attr('d', 'M0,-16 C6,-10 6,0 5,8 L-5,8 C-6,0 -6,-10 0,-16 Z').attr('fill', fg);
-    rocket.append('path').attr('d', 'M-5,4 L-9,12 L-5,10 Z M5,4 L9,12 L5,10 Z').attr('fill', fg);
-    const flame = rocket.append('path').attr('d', 'M-3,9 L0,18 L3,9 Z').attr('fill', '#ff9f0a');
-    T(svg, 30, 384, 'The decision is political: it frees existing money but approves no full programme.', {size: 12.5, fill: fg});
-    T(svg, 30, 402, `Ariane 6 is the reference launcher for the first studies; the full €${full}bn is a reported estimate.`, {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'ESA; Euronews. Timeline spacing to scale by year; dots not positioned meaningfully.', {size: 12, fill: sub});
+    T(svg, 30 + nP * 40 + 6, 388, `each sheet ${pu} million pages;`, {size: 11.5, fill: sub});
+    T(svg, 30 + nP * 40 + 6, 404, `dark: about ${held} million still withheld`, {size: 11.5, fill: sub});
+    T(svg, 30, 462, 'NBC News; CBS News. Seat positions are schematic, not the chambers’ seating.', {size: 12, fill: sub});
     const set = p => {
-      const t = stage(p, 0, .6); lit.forEach((c, i) => dots[i].attr('fill', i / lit.length < t ? c : off));
-      const u = d3.easeCubicInOut(stage(p, .4, 1)); rocket.attr('transform', `translate(${tx},${ty0 + (ty1 - ty0) * u - 4})`); flame.attr('opacity', u > 0 && u < 1 ? 1 : 0);
+      const a = stage(p, 0, .8);
+      house.forEach((c, i) => c.attr('opacity', i / house.length < a ? 1 : .12));
+      senate.forEach((c, i) => c.attr('opacity', i / senate.length < a ? 1 : .12));
     };
     set(0);
-    return mkTw(3400, set);
+    return mkTw(2800, set);
   }
 
-  /* ---------- 5. Society: a wall of ringing handsets, past the old record ---------- */
-  function art_calls(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', ph = '#8e8e93', hot = '#ff453a';
-    const week = f['ca-week'].value, prev = f['ca-prev'].value, diff = f['ca-diff'].value, sec = f['ca-sec'].value, alc = f['ca-alc'].value, unit = f['ca-unit'].value;
-    const n = Math.round(week / unit), nPrev = Math.round(prev / unit);
-    svg.attr('aria-label', `${n} handset symbols, each ${unit} emergency calls, for the ${N(week)} 999 calls in one week of December. The first ${nPrev} match June's heatwave record of ${N(prev)}; the last ${n - nPrev} in red are the calls beyond it.`);
-    T(svg, 30, 32, `${N(week)} calls in one week, a record`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each handset is ${unit} emergency calls, rounded. Red: beyond June’s heatwave record.`, {size: 13, fill: sub});
-    const cols = 15, sx = 38, sy = 33, x0 = 40, y0 = 80;
-    const phones = d3.range(n).map(i => {
-      const x = x0 + (i % cols) * sx, y = y0 + Math.floor(i / cols) * sy, c = i < nPrev ? ph : hot;
+  /* ---------- 4. Science: 11,000 grains of carbon, all but one fade ---------- */
+  function art_galaxy(box, f){
+    const c = f['ga-c'].value, age = f['ga-age'].value, stars = f['ga-stars'].value, x4 = f['ga-x'].value;
+    box.textContent = '';
+    const W = 640, H = 500, dpr = Math.min(2, window.devicePixelRatio || 1);
+    const cv = document.createElement('canvas'); cv.width = W * dpr; cv.height = H * dpr; cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', `A field of ${d3.format(',')(c)} dots, the carbon in a cloud of Sun-like gas. All but one fade away: a cloud of UMP-DLA-1 with the same hydrogen holds about one. Seen ${age} billion years after the Big Bang.`);
+    box.appendChild(cv);
+    const ctx = cv.getContext('2d');
+    if (!ctx) return still(() => {});
+    const cs = getComputedStyle(box), fg = cs.color || '#1d1d1f', sub = cs.getPropertyValue('--sub') || '#6e6e73', glow = '#5e5ce6', font = SF.trim() || 'sans-serif';
+    const cols = 140, rows = Math.ceil(c / cols), sp = 4.1, x0 = (W - cols * sp) / 2, y0 = 78;
+    const rnd = d3.randomLcg(42), order = d3.shuffle(d3.range(c), rnd), keep = Math.floor(c / 2) + 37;
+    const rank = new Float32Array(c); order.forEach((k, i) => { rank[k] = i / c; });
+    const text = (s, x, y, size, w, col, a) => { ctx.font = `${w || 400} ${size}px ${font}`; ctx.fillStyle = col; ctx.textAlign = a || 'left'; ctx.fillText(s, x, y); };
+    const set = p => {
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      text(`One grain of carbon where the Sun has ${d3.format(',')(c)}`, 30, 32, 21, 700, fg);
+      text(`Each dot: carbon in a Sun-like cloud of gas. UMP-DLA-1, with the same hydrogen, keeps one.`, 30, 54, 13, 400, sub);
+      const t = stage(p, .1, .85);
+      ctx.fillStyle = fg;
+      for (let i = 0; i < c; i++) {
+        if (i === keep) continue;
+        ctx.globalAlpha = rank[i] < t ? .07 : .55;
+        ctx.fillRect(x0 + (i % cols) * sp, y0 + Math.floor(i / cols) * sp, 2.4, 2.4);
+      }
+      ctx.globalAlpha = 1;
+      const kx = x0 + (keep % cols) * sp + 1.2, ky = y0 + Math.floor(keep / cols) * sp + 1.2;
+      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(kx, ky, 3 + 4 * stage(p, .8, 1), 0, Math.PI * 2); ctx.fill();
+      if (p >= .85) { ctx.strokeStyle = glow; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(kx, ky, 16, 0, Math.PI * 2); ctx.stroke(); text('UMP-DLA-1', kx + 22, ky + 4, 13, 700, glow); }
+      const yb = y0 + rows * sp + 34;
+      text(`Seen ${age} billion years after the Big Bang. Fewer than ${d3.format(',')(stars)} stars.`, 30, yb, 12.5, 400, fg);
+      text(`${x4} times cleaner than the previous record holder.`, 30, yb + 18, 12.5, 400, fg);
+      text('ScienceDaily; Bosman et al., Nature / arXiv. Not to scale.', 30, H - 10, 12, 400, sub);
+    };
+    set(0);
+    return mkTw(3600, set);
+  }
+
+  /* ---------- 5. Society: a crowd walks out; coin stacks for offer, inflation, claim ---------- */
+  function art_strike(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', red = '#ff453a', gold = '#ffd60a';
+    const n = f['st-n'].value, unit = f['st-unit'].value, emp = f['st-emp'].value, offer = f['st-offer'].value, cpi = f['st-cpi'].value, claim = f['st-claim'].value, coin = f['st-coin'].value, wage = f['st-wage'].value;
+    const k = Math.round(n / unit);
+    const stacks = [['Offer', offer, fg], ['Inflation', cpi, sub], ['Claim', claim, red]];
+    svg.attr('aria-label', `${k} figures, each ${d3.format(',')(unit)} civil servants, walk out on strike. Beside them three coin stacks, each coin ${coin} percentage points: the ${offer}% pay offer, ${cpi}% inflation and the union's ${claim}% claim.`);
+    T(svg, 30, 32, `${d3.format(',')(n)} out, by the union’s count`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each figure is ${d3.format(',')(unit)} strikers. Each coin is ${coin} percentage points.`, {size: 13, fill: sub});
+    const cols = 10, sx = 27, sy = 30, x0 = 44, y0 = 98;
+    const figs = d3.range(k).map(i => {
       const g = svg.append('g').attr('opacity', 0);
-      g.append('rect').attr('x', x).attr('y', y).attr('width', 13).attr('height', 22).attr('rx', 3).attr('fill', 'none').attr('stroke', c).attr('stroke-width', 1.8);
-      g.append('rect').attr('x', x + 3).attr('y', y + 3).attr('width', 7).attr('height', 12).attr('rx', 1).attr('fill', c).attr('opacity', .5);
-      const ring = svg.append('circle').attr('cx', x + 6.5).attr('cy', y + 11).attr('r', 6).attr('fill', 'none').attr('stroke', c).attr('opacity', 0);
-      return {g, ring};
+      const x = x0 + (i % cols) * sx, y = y0 + Math.floor(i / cols) * sy;
+      person(g, x, y, .95, fg);
+      return {g, i};
     });
-    const lastPrev = nPrev - 1, lx = x0 + (lastPrev % cols) * sx + 22, ly = y0 + Math.floor(lastPrev / cols) * sy;
-    svg.append('line').attr('x1', lx).attr('x2', lx).attr('y1', ly - 6).attr('y2', ly + 30).attr('stroke', fg).attr('stroke-dasharray', '3 3');
-    T(svg, lx - 6, ly + 44, `June record: ${N(prev)}`, {size: 11.5, w: 600, fill: fg});
-    const cnt = T(svg, 610, 352, '', {size: 13, w: 700, fill: fg, a: 'end'});
-    T(svg, 30, 384, `That is ${N(diff)} more than the heatwave week, about one call every ${sec} seconds, night and day.`, {size: 12.5, fill: fg});
-    T(svg, 30, 402, `In a typical December about ${alc} calls a day involve alcohol or drugs.`, {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'London Ambulance Service, 15 December and 29 June 2026. Seconds derived.', {size: 12, fill: sub});
+    T(svg, 30, 410, `Across ${emp} employers, from the DWP to HMRC.`, {size: 12.5, fill: fg});
+    const bx = 380, base = 352, ch = 3.6;
+    const cs = stacks.map(([lbl, v, col], j) => {
+      const x = bx + j * 80, m = Math.round(v / coin);
+      const coins = d3.range(m).map(q => svg.append('rect').attr('x', x).attr('y', base - (q + 1) * ch).attr('width', 46).attr('height', ch - .8).attr('rx', 1.6).attr('fill', col === sub ? '#8e8e93' : col === red ? red : gold).attr('opacity', 0));
+      const vt = T(svg, x + 23, base - m * ch - 10, `${v}%`, {size: 15, w: 700, fill: col === red ? red : fg, a: 'middle'});
+      T(svg, x + 23, base + 20, lbl, {size: 12, w: 600, fill: sub, a: 'middle'});
+      return {coins, vt};
+    });
+    T(svg, bx, 410, `PCS also wants at least £${wage} an hour.`, {size: 12.5, fill: fg});
+    T(svg, 30, 462, 'Civil Service World; WSWS. Striker numbers are the union’s.', {size: 12, fill: sub});
     const set = p => {
-      const t = stage(p, 0, .9);
-      phones.forEach((o, i) => { const s = stage(t, i / n, (i + 1.5) / n); o.g.attr('opacity', s > 0 ? 1 : 0); o.ring.attr('opacity', s > 0 && s < 1 ? 1 - s : 0).attr('r', 6 + 10 * s); });
-      cnt.text(`${N(Math.round(week * t))} calls`);
+      const t = stage(p, 0, .6);
+      figs.forEach(o => o.g.attr('opacity', o.i / k < t ? 1 : 0));
+      const u = stage(p, .45, 1);
+      cs.forEach(s => { s.coins.forEach((c, q) => c.attr('opacity', q / s.coins.length < u ? 1 : 0)); s.vt.attr('opacity', u >= 1 ? 1 : .25); });
     };
     set(0);
     return mkTw(3400, set);
   }
 
-  /* ---------- 6. Business: a stack of coins rises 55% ---------- */
-  function art_criteo(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = 'var(--fg)', sub = 'var(--sub)', coin = '#8e8e93', prem = '#30d158', adv = '#0a84ff';
-    const deal = f['cr-deal'].value, net = f['cr-net'].value, px = f['cr-px'].value, pre = f['cr-pre'].value, premV = f['cr-prem'].value, nAdv = f['cr-adv'].value, unit = f['cr-unit'].value;
-    const nPre = Math.round(pre), nPx = Math.round(px), nDots = Math.round(nAdv / unit);
-    svg.attr('aria-label', `Two stacks of coins, each coin $1 per share: ${nPre} for Criteo's price before takeover reports, about $${pre.toFixed(2)}, and ${nPx} for AppLovin's $${px.toFixed(2)} offer, the extra ${nPx - nPre} in green. Beside them ${nDots} dots, each ${unit} of Criteo's ${N(nAdv)} advertisers.`);
-    T(svg, 30, 32, `$${px.toFixed(2)} a share, a ${premV}% premium`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, 'Each coin is $1 of share price, rounded. Each dot is 100 advertisers.', {size: 13, fill: sub});
-    const base = 300, step = 8;
-    const stack = (cx, k, hi) => d3.range(k).map(i => {
-      const g = svg.append('g').attr('opacity', 0), c = i >= hi ? prem : coin;
-      g.append('ellipse').attr('cx', cx).attr('cy', base - i * step).attr('rx', 26).attr('ry', 6).attr('fill', c).attr('stroke', 'var(--color-panel)').attr('stroke-width', 1);
-      return g;
+  /* ---------- 6. Business: gold bars, one per $100m ---------- */
+  function art_sothebys(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = 'var(--fg)', sub = 'var(--sub)', gold = '#e0a800', silver = '#a1a1a6', grey = 'var(--line)', vg = '#ff6b00';
+    const tot = f['so-tot'].value, auc = f['so-auc'].value, pvt = f['so-pvt'].value, chr = f['so-chr'].value, vgv = f['so-vg'].value, unit = f['so-unit'].value, up = f['so-up'].value;
+    const nA = Math.round(auc * 1000 / unit), nP = Math.round(pvt * 1000 / unit), nC = Math.round(chr * 1000 / unit), nV = Math.round(vgv / unit);
+    svg.attr('aria-label', `Gold bars, each $${unit}m. Sotheby's: ${nA} gold bars from auctions and ${nP} silver from private sales, $${tot}bn in all. Christie's: ${nC} grey bars, $${chr}bn. ${nV} of Sotheby's bars are outlined in orange for the Van Gogh that sold for $${vgv}m.`);
+    T(svg, 30, 32, `$${tot}bn: Sotheby’s best year, up ${up}%`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each bar is $${unit}m of sales projected for 2026.`, {size: 13, fill: sub});
+    const bw = 22, bh = 10, per = 10, gap = 4;
+    const stack = (x0, base, n, colour) => d3.range(n).map(i => {
+      const col = Math.floor(i / per), row = i % per, x = x0 + col * (bw + gap), y = base - (row + 1) * (bh + 2);
+      return svg.append('path').attr('d', `M${x + 3},${y} H${x + bw - 3} L${x + bw},${y + bh} H${x} Z`).attr('fill', colour(i)).attr('opacity', 0);
     });
-    const a = stack(100, nPre, 1e9), b = stack(220, nPx, nPre);
-    T(svg, 100, base + 26, 'before July reports', {size: 11.5, fill: sub, a: 'middle'});
-    T(svg, 100, base + 42, `≈ $${pre.toFixed(2)} (derived)`, {size: 11.5, w: 600, fill: fg, a: 'middle'});
-    T(svg, 220, base + 26, 'AppLovin offer', {size: 11.5, fill: sub, a: 'middle'});
-    T(svg, 220, base + 42, `$${px.toFixed(2)}`, {size: 11.5, w: 600, fill: fg, a: 'middle'});
-    T(svg, 256, base - (nPx - 1) * step + 4, `+${premV}%`, {size: 14, w: 700, fill: prem});
-    const dx = 350, dcols = 17, dsp = 15, dy = 120;
-    T(svg, dx - 6, 100, `${N(nAdv)} advertisers AppLovin wants`, {size: 13, w: 700, fill: fg});
-    const dots = d3.range(nDots).map(i => svg.append('circle').attr('cx', dx + (i % dcols) * dsp).attr('cy', dy + Math.floor(i / dcols) * dsp).attr('r', 4.5).attr('fill', adv).attr('opacity', 0));
-    T(svg, dx - 6, 290, 'and a route to sell into the EU', {size: 12, fill: sub});
-    T(svg, 30, 384, `Equity value about $${deal}bn; $${net}bn net of Criteo’s cash. Paid from AppLovin’s own cash.`, {size: 12.5, fill: fg});
-    T(svg, 30, 402, 'Expected to close in mid-2027 after consultation with staff and regulatory review.', {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'AppLovin and Criteo filings to the SEC, 16 December 2026.', {size: 12, fill: sub});
-    const set = p => {
-      const t = stage(p, 0, .75);
-      a.forEach((g, i) => g.attr('opacity', i / nPx < t ? 1 : 0)); b.forEach((g, i) => g.attr('opacity', i / nPx < t ? 1 : 0));
-      const u = stage(p, .5, 1); dots.forEach((d, i) => d.attr('opacity', i / nDots < u ? 1 : 0));
-    };
+    const base = 222;
+    const sb = stack(30, base, nA + nP, i => i < nA ? gold : silver);
+    for (let i = 0; i < nV; i++) sb[i].attr('stroke', vg).attr('stroke-width', 2);
+    T(svg, 30, base + 22, `Sotheby’s $${tot}bn`, {size: 14, w: 700, fill: fg});
+    T(svg, 30, base + 40, `gold: auctions $${auc}bn · silver: private sales $${pvt}bn`, {size: 11.5, fill: sub});
+    T(svg, 30, base + 58, `orange outline: Van Gogh’s Châtaigniers en fleurs, $${vgv}m`, {size: 11.5, fill: vg});
+    const base2 = 436;
+    const cb = stack(30, base2, nC, () => '#8e8e93');
+    T(svg, 30 + Math.ceil(nC / per) * (bw + gap) + 10, base2 - 30, `Christie’s $${chr}bn`, {size: 14, w: 700, fill: fg});
+    T(svg, 30 + Math.ceil(nC / per) * (bw + gap) + 10, base2 - 12, 'also its best year', {size: 11.5, fill: sub});
+    T(svg, 30, 462, 'The Art Newspaper; ARTnews. Projected full-year totals, rounded to the nearest bar.', {size: 12, fill: sub});
+    const set = p => { const t = stage(p, 0, .9); sb.forEach((b, i) => b.attr('opacity', i / sb.length < t ? 1 : 0)); cb.forEach((b, i) => b.attr('opacity', i / cb.length < t ? 1 : 0)); };
     set(0);
     return mkTw(3000, set);
   }
 
-  /* ---------- 7. Culture: queues of visitors, year by year, against the Louvre ---------- */
-  function art_museum(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', ppl = '#bf5af2', now = '#ff9f0a', over = '#ff453a';
-    const v = {y19: f['mu-2019'].value, y24: f['mu-2024'].value, y25: f['mu-2025'].value, y26: f['mu-n'].value};
-    const louvre = f['mu-louvre'].value, vat = f['mu-vatican'].value, cap = f['mu-cap'].value, day = f['mu-day'].value, unit = f['mu-unit'].value;
-    const k = x => Math.round(x * 1e6 / unit);
-    const rows = [['2019', v.y19], ['2024', v.y24], ['2025', v.y25], ['2026, so far', v.y26]];
-    svg.attr('aria-label', `Four rows of tiny figures, each ${N(unit)} visitors: ${rows.map(r => `${r[0]} ${k(r[1])}`).join(', ')}. Dashed lines mark the Louvre's ${louvre} million and the Vatican Museums' ${vat} million last year. Below, a strip of ${Math.round(day / 1000)} squares for ${N(day)} daily visitors in a building meant for ${N(cap)}.`);
-    T(svg, 30, 32, `${v.y26} million visitors, double 2019`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each figure is ${N(unit)} visitors to the National Museum of Korea.`, {size: 13, fill: sub});
-    const x0 = 116, sp = 5.4, ys = [108, 150, 192, 234];
-    const xs = n => x0 + n * sp;
-    [[louvre, 'Louvre'], [vat, 'Vatican']].forEach(([m, l], j) => {
-      const x = xs(k(m)) - sp / 2;
-      svg.append('line').attr('x1', x).attr('x2', x).attr('y1', 80).attr('y2', 250).attr('stroke', fg).attr('stroke-dasharray', '2 4').attr('opacity', .55);
-      T(svg, x - 4, j ? 78 : 264, `${l} ${m}m`, {size: 11, w: 600, fill: sub, a: 'end'});
+  /* ---------- 7. Culture: spotlights on, 45 in the room, ticket ticks up ---------- */
+  function art_supper(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', lamp = '#ffd60a', newc = '#bf5af2';
+    const nw = f['su-new'].value, old = f['su-old'].value, slot = f['su-slot'].value, slot0 = f['su-slot0'].value, mins = f['su-min'].value, lights = f['su-lights'].value, day = f['su-day'].value, up = f['su-up'].value;
+    svg.attr('aria-label', `A schematic refectory. ${lights} spotlights light up along the ceiling above the mural. Below, ${slot} visitor figures for one ${mins}-minute slot; ${slot - slot0} of them, the extra places from January, are purple. A ticket's price rises from €${old} to €${nw}.`);
+    T(svg, 30, 32, `€${old} → €${nw} for the same ${mins} minutes`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each dot is one new spotlight; each figure one visitor in a slot. Schematic.`, {size: 13, fill: sub});
+    const lx0 = 40, lx1 = 600, spots = d3.range(lights).map(i => svg.append('circle').attr('cx', lx0 + (lx1 - lx0) * i / (lights - 1)).attr('cy', 80).attr('r', 1.9).attr('fill', '#48484a'));
+    const mural = svg.append('rect').attr('x', 110).attr('y', 96).attr('width', 420).attr('height', 64).attr('rx', 3).attr('fill', '#2c2c2e').attr('stroke', fg).attr('stroke-opacity', .35);
+    const table = svg.append('rect').attr('x', 150).attr('y', 136).attr('width', 340).attr('height', 8).attr('rx', 2).attr('fill', '#636366');
+    T(svg, 320, 124, 'The Last Supper (schematic)', {size: 11.5, fill: sub, a: 'middle'});
+    const per = 15, figs = d3.range(slot).map(i => {
+      const g = svg.append('g').attr('opacity', 0);
+      person(g, 46 + (i % per) * 22, 214 + Math.floor(i / per) * 38, .9, i >= slot0 ? newc : fg);
+      return g;
     });
-    const figs = [];
-    rows.forEach(([lbl, m], r) => {
-      T(svg, 30, ys[r] + 4, lbl, {size: 12, w: r === 3 ? 700 : 400, fill: r === 3 ? now : sub});
-      d3.range(k(m)).forEach(i => {
-        const g = svg.append('g').attr('opacity', 0), x = xs(i), y = ys[r], c = r === 3 ? now : ppl;
-        g.append('circle').attr('cx', x).attr('cy', y - 7).attr('r', 1.7).attr('fill', c);
-        g.append('rect').attr('x', x - 1.6).attr('y', y - 4.5).attr('width', 3.2).attr('height', 9).attr('rx', 1.2).attr('fill', c);
-        figs.push({g, r, i, n: k(m)});
-      });
-    });
-    T(svg, 30, 290, `A day: ${N(day)} visitors in a building meant for ${N(cap)}`, {size: 13, w: 700, fill: fg});
-    const sq = d3.range(Math.round(day / 1000)).map(i => svg.append('rect').attr('x', 30 + i * 22).attr('y', 302).attr('width', 18).attr('height', 18).attr('rx', 3).attr('fill', i < Math.round(cap / 1000) ? ppl : over).attr('opacity', 0));
-    const cx = 30 + Math.round(cap / 1000) * 22 - 2;
-    svg.append('line').attr('x1', cx).attr('x2', cx).attr('y1', 296).attr('y2', 326).attr('stroke', fg).attr('stroke-width', 1.5);
-    T(svg, cx - 4, 340, 'design capacity', {size: 11, fill: sub, a: 'end'});
-    T(svg, 30, 340, 'each square 1,000 people', {size: 11, fill: sub});
-    T(svg, 30, 384, `It ranked third in the world last year with ${v.y25} million; at ${v.y26} million and counting,`, {size: 12.5, fill: fg});
-    T(svg, 30, 402, `it is above the Vatican Museums’ ${vat} million for last year, but short of the Louvre.`, {size: 12.5, fill: fg});
-    T(svg, 30, 462, 'Korea Times; Seoul Economic Daily (The Art Newspaper rankings). Rounded.', {size: 12, fill: sub});
+    T(svg, 30, 340, `${slot} visitors per slot from January, up from ${slot0}`, {size: 12.5, w: 700, fill: fg});
+    T(svg, 30, 358, `purple: the ${slot - slot0} extra places · up to ${d3.format(',')(day)} visitors a day`, {size: 11.5, fill: sub});
+    const tx = 420, ty = 196;
+    svg.append('rect').attr('x', tx).attr('y', ty).attr('width', 180).attr('height', 96).attr('rx', 10).attr('fill', 'none').attr('stroke', fg).attr('stroke-width', 1.6).attr('stroke-dasharray', null);
+    svg.append('line').attr('x1', tx + 128).attr('x2', tx + 128).attr('y1', ty + 6).attr('y2', ty + 90).attr('stroke', fg).attr('stroke-dasharray', '3 4').attr('opacity', .5);
+    T(svg, tx + 16, ty + 26, 'CENACOLO · TICKET', {size: 10, w: 700, fill: sub});
+    const price = T(svg, tx + 16, ty + 70, '', {size: 34, w: 700, fill: lamp});
+    T(svg, tx + 154, ty + 54, `${mins}′`, {size: 15, w: 700, fill: fg, a: 'middle'});
+    T(svg, tx, ty + 120, `+${up}% from January 1`, {size: 12.5, w: 700, fill: lamp});
+    T(svg, 30, 410, 'The refectory has been cleaned and relit. One critic called the rise “crazy”.', {size: 12.5, fill: fg});
+    T(svg, 30, 462, 'The Art Newspaper; The Star (AFP). Room and figures are schematic.', {size: 12, fill: sub});
     const set = p => {
-      const t = stage(p, 0, .8);
-      figs.forEach(o => o.g.attr('opacity', o.i / 91 < t ? 1 : 0));
-      const u = stage(p, .75, 1); sq.forEach((s, i) => s.attr('opacity', i / sq.length < u ? 1 : 0));
+      const a = stage(p, 0, .4);
+      spots.forEach((s, i) => s.attr('fill', i / lights < a ? lamp : '#48484a'));
+      mural.attr('fill', d3.interpolateRgb('#2c2c2e', '#5a4632')(a));
+      const b = stage(p, .35, .85);
+      figs.forEach((g, i) => g.attr('opacity', i / slot < b ? 1 : 0));
+      price.text('€' + Math.round(old + (nw - old) * d3.easeCubicInOut(stage(p, .6, 1))));
     };
     set(0);
-    return mkTw(3400, set);
+    return mkTw(3600, set);
   }
 
-  const BUILD = {bbc: art_bbc, cpi: art_cpi, golan: art_golan, esa: art_esa, calls: art_calls, criteo: art_criteo, museum: art_museum};
+  const BUILD = {heat: art_heat, boe: art_boe, epstein: art_epstein, galaxy: art_galaxy, strike: art_strike, sothebys: art_sothebys, supper: art_supper};
 
 
 
