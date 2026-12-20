@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:35:24+00:00",
+ "updated": "2026-12-20T01:35:05+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -634,7 +634,7 @@
    "id": "sp-alechinsky",
    "venue": "serpentine",
    "short": "Pierre Alechinsky",
-   "title": "Alechinsky: In Paperland",
+   "title": "Pierre Alechinsky: In Paperland",
    "artists": "Pierre Alechinsky",
    "start": "2027-02-11",
    "end": "2027-04-18",
@@ -757,19 +757,6 @@
    "admission": "free",
    "discipline": "Sculpture & installation",
    "url": "https://ravenrow.org/exhibitions/sturtevant-eat-the-outside-to-light-up-the-inside"
-  },
-  {
-   "id": "ydp-true-names",
-   "venue": "ydp",
-   "short": "Group show: Georgia O'Keeffe, Dorothea Lange, Pacita Abad etc.",
-   "title": "true names",
-   "artists": "Georgia O'Keeffe, Dorothea Lange, Pacita Abad, Gauri Gill, Bernice Bing, Chen Zhe, Shao Fan, Zeng Xiaolian and others",
-   "start": "2026-10-02",
-   "end": "2026-12-19",
-   "admission": "free",
-   "sinophone": "includes",
-   "discipline": "Group shows",
-   "url": "https://www.ydp.co/exhibitions/true-names"
   },
   {
    "id": "ra-riviera",
@@ -1006,9 +993,9 @@
   {
    "id": "gw-nguyen",
    "venue": "gasworks",
-   "short": "Thuy Tien Nguyen",
-   "title": "Thuy Tien Nguyen: Press, Release",
-   "artists": "Thuy Tien Nguyen",
+   "short": "Thuỷ Tiên Nguyễn",
+   "title": "Thuỷ Tiên Nguyễn: Press, Release",
+   "artists": "Thuỷ Tiên Nguyễn",
    "start": "2027-01-14",
    "end": "2027-03-21",
    "admission": "free",
