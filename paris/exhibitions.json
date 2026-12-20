@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:11:47+00:00",
+ "updated": "2026-12-20T01:13:36+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1420,7 +1420,7 @@
    "admission": "paid",
    "discipline": "Group shows",
    "url": "https://www.grandpalais.fr/fr/programme/le-musee-imaginaire-doli",
-   "price": "€22 full / €17 reduced / €13 ages 12-17 / €10 ages 5-11"
+   "price": "€22 full / €17 reduced / €12 ages 11-17 / free under 10"
   },
   {
    "id": "pdt-baloji",
@@ -1643,9 +1643,10 @@
    "artists": "Johanna Calle",
    "start": "2027-01-15",
    "end": "2027-05-23",
-   "admission": "check",
+   "admission": "paid",
    "discipline": "Photography & moving image",
-   "url": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027"
+   "url": "https://www.le-bal.fr/2026/11/johanna-calle-photo-graphias-2007-2027",
+   "price": "€10 full / €6 reduced"
   },
   {
    "id": "ce-madesheng",
@@ -1727,6 +1728,19 @@
    "discipline": "Group shows",
    "url": "https://www.quaibranly.fr/fr/expositions/le-sentiment-du-monde",
    "price": "€14 full, €11 reduced (museum ticket)"
+  },
+  {
+   "id": "o-bartholdivr",
+   "venue": "orsay",
+   "short": "Statue of Liberty: virtual reality experience",
+   "title": "Une statue pour la liberté, le rêve de Bartholdi, de Paris à New York. Expérience immersive en réalité virtuelle",
+   "artists": "",
+   "start": "2026-09-15",
+   "end": "2027-01-31",
+   "admission": "paid",
+   "discipline": "Photography & moving image",
+   "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/statue-liberty-immersive-virtual-reality-experience",
+   "note": "A 35-minute virtual reality experience shown alongside the Bartholdi exhibition; a combined ticket with that exhibition is available."
   }
  ]
 }
