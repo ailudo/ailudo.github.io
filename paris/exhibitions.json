@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:12:46+00:00",
+ "updated": "2026-12-22T01:12:39+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1741,6 +1741,33 @@
    "discipline": "Photography & moving image",
    "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/statue-liberty-immersive-virtual-reality-experience",
    "note": "A 35-minute virtual reality experience shown alongside the Bartholdi exhibition; a combined ticket with that exhibition is available."
+  },
+  {
+   "id": "l-objet",
+   "venue": "louvre",
+   "short": "The object in modern art and design, from the Centre Pompidou collection",
+   "title": "L’Objet: Louvre x Centre Pompidou",
+   "artists": "Pablo Picasso, Marcel Duchamp, Alberto Giacometti, Eileen Gray, Niki de Saint Phalle, Mike Kelley and others",
+   "start": "2027-02-17",
+   "end": "2027-08-30",
+   "admission": "paid",
+   "discipline": "Design & architecture",
+   "url": "https://www.louvre.fr/agenda/expositions/l-objet",
+   "price": "Included in museum admission",
+   "note": "Shown within the Decorative Arts galleries (Richelieu wing, level 1)."
+  },
+  {
+   "id": "ja-vallotton",
+   "venue": "jacquemart",
+   "short": "Félix Vallotton",
+   "title": "Vallotton. La Comédie humaine",
+   "artists": "Félix Vallotton",
+   "start": "2027-02-26",
+   "end": "2027-08-01",
+   "admission": "paid",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.musee-jacquemart-andre.com/fr/vallotton",
+   "price": "€19 full / €16 reduced / €10 ages 7-18"
   }
  ]
 }
