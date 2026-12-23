@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Tuesday, December 22, 2026.">
+<title>Seven Times</title><meta name="description" content="Seven Times: a daily visual news briefing. Wednesday, December 23, 2026.">
 <style>
 :root{--color-fg:#1d1d1f;--color-fg-muted:#6e6e73;--color-bg:#fff;--color-panel:#f5f5f7;--color-border-line:rgba(0,0,0,.12);--color-bad:#ff453a}
 @media (prefers-color-scheme:dark){:root{--color-fg:#f5f5f7;--color-fg-muted:#a1a1a6;--color-bg:#000;--color-panel:#1c1c1e;--color-border-line:rgba(255,255,255,.16)}}
@@ -77,13 +77,13 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
 .m7 .counting .real { display: none; }
 .m7 .big { font-size: clamp(4rem, 10cqi, 7.4rem); font-weight: 700; letter-spacing: -.05em; line-height: 1; margin-top: 1.1rem; font-variant-numeric: tabular-nums; }
 .m7 .big.long { font-size: clamp(3rem, 6.2cqi, 5.4rem); }
-.m7 [data-id=young] { --g: linear-gradient(100deg, #e8c39e,#ff8a65); --e: #e8c39e; }
-.m7 [data-id=cbi] { --g: linear-gradient(100deg, #ff6b00,#ff375f); --e: #c94f00; }
-.m7 [data-id=un] { --g: linear-gradient(100deg, #64a8ff,#ffd60a); --e: #64a8ff; }
-.m7 [data-id=worm] { --g: linear-gradient(100deg, #d6336c,#7048e8); --e: #d6336c; }
-.m7 [data-id=post] { --g: linear-gradient(100deg, #ff453a,#ffd60a); --e: #ff6961; }
-.m7 [data-id=imp] { --g: linear-gradient(100deg, #0a6ed1,#12a594); --e: #0a6ed1; }
-.m7 [data-id=sun] { --g: linear-gradient(100deg, #ff7a45,#ffe08a); --e: #ffb340; }
+.m7 [data-id=nca] { --g: linear-gradient(100deg, #f2c879,#ff9f7a); --e: #f2c879; }
+.m7 [data-id=gdp] { --g: linear-gradient(100deg, #00875a,#d9480f); --e: #00875a; }
+.m7 [data-id=ssd] { --g: linear-gradient(100deg, #ff5a4a,#ffc78a); --e: #ff9f5a; }
+.m7 [data-id=iss] { --g: linear-gradient(100deg, #0a84d6,#e0352b); --e: #0a78c4; }
+.m7 [data-id=road] { --g: linear-gradient(100deg, #ffd60a,#ff5a4a); --e: #ffd60a; }
+.m7 [data-id=taxi] { --g: linear-gradient(100deg, #5b4be0,#c2399b); --e: #5b4be0; }
+.m7 [data-id=bird] { --g: linear-gradient(100deg, #7fd6c2,#d8b25a); --e: #7fd6c2; }
 .m7 .credit { text-align: center; font-size: 12px; color: var(--color-fg-muted); padding: 1rem 1rem 3rem; }
 .m7 [data-dash-source-state=empty] { color: transparent; }
 .m7 .fail { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 12rem; color: var(--sub); font-size: 13px; }
@@ -106,110 +106,110 @@ html,body{margin:0}body{background:var(--color-bg);color:var(--color-fg)}
     <div class="mdate" data-source="edition" data-field="label" data-row="0">—</div>
   </header>
   <div class="deck" id="deck">
-    <section class="card dark" id="s-young" data-id="young" data-tone="solemn">
+    <section class="card dark" id="s-nca" data-id="nca" data-tone="solemn">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=young">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=young">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=young">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=young">—</p>
-        <div class="big grad long"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=yg-min">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=yg-min"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=yg-min">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=young">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=young">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=yg-off">—</span><span data-source="facts" data-field="unit" data-where="id=yg-off"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=yg-off">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=yg-dur">—</span><span data-source="facts" data-field="unit" data-where="id=yg-dur"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=yg-dur">—</div></div></div>
-        <div class="ctas"><a data-href="young:1">Read at <span data-source="stories" data-field="src1" data-where="id=young">—</span></a><a data-href="young:2">Read at <span data-source="stories" data-field="src2" data-where="id=young">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=nca">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=nca">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=nca">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=nca">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=nc-safe">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=nc-safe"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=nc-safe">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=nca">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=nca">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=nc-term">—</span><span data-source="facts" data-field="unit" data-where="id=nc-term"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=nc-term">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=nc-court">—</span><span data-source="facts" data-field="unit" data-where="id=nc-court"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=nc-court">—</div></div></div>
+        <div class="ctas"><a data-href="nca:1">Read at <span data-source="stories" data-field="src1" data-where="id=nca">—</span></a><a data-href="nca:2">Read at <span data-source="stories" data-field="src2" data-where="id=nca">—</span></a></div>
       </div>
-      <div class="art" id="art-young" data-source="facts"></div>
+      <div class="art" id="art-nca" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-cbi" data-id="cbi" data-tone="light">
+    <section class="card light" id="s-gdp" data-id="gdp" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=cbi">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=cbi">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=cbi">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=cbi">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=cb-dec">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=cb-dec"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=cb-dec">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=cbi">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=cbi">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cb-nov">—</span><span data-source="facts" data-field="unit" data-where="id=cb-nov"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cb-nov">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=cb-jan">—</span><span data-source="facts" data-field="unit" data-where="id=cb-jan"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=cb-jan">—</div></div></div>
-        <div class="ctas"><a data-href="cbi:1">Read at <span data-source="stories" data-field="src1" data-where="id=cbi">—</span></a><a data-href="cbi:2">Read at <span data-source="stories" data-field="src2" data-where="id=cbi">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=gdp">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=gdp">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=gdp">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=gdp">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=gd-new">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=gd-new"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=gd-new">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=gdp">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=gdp">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=gd-inc">—</span><span data-source="facts" data-field="unit" data-where="id=gd-inc"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=gd-inc">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=gd-hou">—</span><span data-source="facts" data-field="unit" data-where="id=gd-hou"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=gd-hou">—</div></div></div>
+        <div class="ctas"><a data-href="gdp:1">Read at <span data-source="stories" data-field="src1" data-where="id=gdp">—</span></a><a data-href="gdp:2">Read at <span data-source="stories" data-field="src2" data-where="id=gdp">—</span></a></div>
       </div>
-      <div class="art" id="art-cbi" data-source="facts"></div>
+      <div class="art" id="art-gdp" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-un" data-id="un" data-tone="light">
+    <section class="card dark" id="s-ssd" data-id="ssd" data-tone="solemn">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=un">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=un">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=un">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=un">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=un-votes">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=un-votes"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=un-votes">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=un">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=un">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=un-mo">—</span><span data-source="facts" data-field="unit" data-where="id=un-mo"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=un-mo">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=un-ga">—</span><span data-source="facts" data-field="unit" data-where="id=un-ga"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=un-ga">—</div></div></div>
-        <div class="ctas"><a data-href="un:1">Read at <span data-source="stories" data-field="src1" data-where="id=un">—</span></a><a data-href="un:2">Read at <span data-source="stories" data-field="src2" data-where="id=un">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=ssd">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=ssd">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=ssd">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=ssd">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=ss-hun">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=ss-hun"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=ss-hun">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=ssd">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=ssd">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ss-emg">—</span><span data-source="facts" data-field="unit" data-where="id=ss-emg"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ss-emg">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=ss-cat">—</span><span data-source="facts" data-field="unit" data-where="id=ss-cat"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=ss-cat">—</div></div></div>
+        <div class="ctas"><a data-href="ssd:1">Read at <span data-source="stories" data-field="src1" data-where="id=ssd">—</span></a><a data-href="ssd:2">Read at <span data-source="stories" data-field="src2" data-where="id=ssd">—</span></a></div>
       </div>
-      <div class="art" id="art-un" data-source="facts"></div>
+      <div class="art" id="art-ssd" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-worm" data-id="worm" data-tone="wonder">
+    <section class="card light" id="s-iss" data-id="iss" data-tone="wonder">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=worm">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=worm">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=worm">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=worm">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=wm-cut">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=wm-cut"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=wm-cut">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=worm">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=worm">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=wm-gene">—</span><span data-source="facts" data-field="unit" data-where="id=wm-gene"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=wm-gene">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=wm-cuts">—</span><span data-source="facts" data-field="unit" data-where="id=wm-cuts"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=wm-cuts">—</div></div></div>
-        <div class="ctas"><a data-href="worm:1">Read at <span data-source="stories" data-field="src1" data-where="id=worm">—</span></a><a data-href="worm:2">Read at <span data-source="stories" data-field="src2" data-where="id=worm">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=iss">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=iss">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=iss">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=iss">—</p>
+        <div class="big grad long"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=is-kg">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=is-kg"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=is-kg">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=iss">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=iss">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=is-n">—</span><span data-source="facts" data-field="unit" data-where="id=is-n"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=is-n">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=is-sp">—</span><span data-source="facts" data-field="unit" data-where="id=is-sp"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=is-sp">—</div></div></div>
+        <div class="ctas"><a data-href="iss:1">Read at <span data-source="stories" data-field="src1" data-where="id=iss">—</span></a><a data-href="iss:2">Read at <span data-source="stories" data-field="src2" data-where="id=iss">—</span></a></div>
       </div>
-      <div class="art" id="art-worm" data-source="facts"></div>
+      <div class="art" id="art-iss" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-post" data-id="post" data-tone="light">
+    <section class="card dark" id="s-road" data-id="road" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=post">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=post">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=post">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=post">—</p>
-        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=po-first">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=po-first"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=po-first">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=post">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=post">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=po-tgt">—</span><span data-source="facts" data-field="unit" data-where="id=po-tgt"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=po-tgt">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=po-wk">—</span><span data-source="facts" data-field="unit" data-where="id=po-wk"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=po-wk">—</div></div></div>
-        <div class="ctas"><a data-href="post:1">Read at <span data-source="stories" data-field="src1" data-where="id=post">—</span></a><a data-href="post:2">Read at <span data-source="stories" data-field="src2" data-where="id=post">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=road">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=road">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=road">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=road">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=rd-tod">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=rd-tod"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=rd-tod">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=road">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=road">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=rd-m25">—</span><span data-source="facts" data-field="unit" data-where="id=rd-m25"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=rd-m25">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=rd-mon">—</span><span data-source="facts" data-field="unit" data-where="id=rd-mon"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=rd-mon">—</div></div></div>
+        <div class="ctas"><a data-href="road:1">Read at <span data-source="stories" data-field="src1" data-where="id=road">—</span></a><a data-href="road:2">Read at <span data-source="stories" data-field="src2" data-where="id=road">—</span></a></div>
       </div>
-      <div class="art" id="art-post" data-source="facts"></div>
+      <div class="art" id="art-road" data-source="facts"></div>
     </section>
-    <section class="card light" id="s-imp" data-id="imp" data-tone="light">
+    <section class="card light" id="s-taxi" data-id="taxi" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=imp">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=imp">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=imp">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=imp">—</p>
-        <div class="big grad long"><span>£</span><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=im-val">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=im-val"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=im-val">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=imp">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=imp">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=im-o4">—</span><span data-source="facts" data-field="unit" data-where="id=im-o4"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=im-o4">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=im-px">—</span><span data-source="facts" data-field="unit" data-where="id=im-px"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=im-px">—</div></div></div>
-        <div class="ctas"><a data-href="imp:1">Read at <span data-source="stories" data-field="src1" data-where="id=imp">—</span></a><a data-href="imp:2">Read at <span data-source="stories" data-field="src2" data-where="id=imp">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=taxi">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=taxi">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=taxi">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=taxi">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=tx-car">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=tx-car"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=tx-car">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=taxi">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=taxi">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=tx-opt">—</span><span data-source="facts" data-field="unit" data-where="id=tx-opt"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=tx-opt">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=tx-per">—</span><span data-source="facts" data-field="unit" data-where="id=tx-per"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=tx-per">—</div></div></div>
+        <div class="ctas"><a data-href="taxi:1">Read at <span data-source="stories" data-field="src1" data-where="id=taxi">—</span></a><a data-href="taxi:2">Read at <span data-source="stories" data-field="src2" data-where="id=taxi">—</span></a></div>
       </div>
-      <div class="art" id="art-imp" data-source="facts"></div>
+      <div class="art" id="art-taxi" data-source="facts"></div>
     </section>
-    <section class="card dark" id="s-sun" data-id="sun" data-tone="wonder">
+    <section class="card dark" id="s-bird" data-id="bird" data-tone="light">
       <div class="txt">
-        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=sun">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=sun">—</span> / <span class="cnt-total"></span></span></div>
-        <h2 data-source="stories" data-field="headline" data-where="id=sun">—</h2>
-        <p class="hook" data-source="stories" data-field="hook" data-where="id=sun">—</p>
-        <div class="big grad long"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=su-rise">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=su-rise"></span></div>
-        <div class="blabel" data-source="facts" data-field="label" data-where="id=su-rise">—</div>
-        <p class="dek" data-source="stories" data-field="dek" data-where="id=sun">—</p>
-        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=sun">—</p>
-        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-gate">—</span><span data-source="facts" data-field="unit" data-where="id=su-gate"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-gate">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=su-t">—</span><span data-source="facts" data-field="unit" data-where="id=su-t"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=su-t">—</div></div></div>
-        <div class="ctas"><a data-href="sun:1">Read at <span data-source="stories" data-field="src1" data-where="id=sun">—</span></a><a data-href="sun:2">Read at <span data-source="stories" data-field="src2" data-where="id=sun">—</span></a></div>
+        <div class="kick"><span class="sec" data-source="stories" data-field="section" data-where="id=bird">—</span><span class="cnt"><span data-source="stories" data-field="order" data-where="id=bird">—</span> / <span class="cnt-total"></span></span></div>
+        <h2 data-source="stories" data-field="headline" data-where="id=bird">—</h2>
+        <p class="hook" data-source="stories" data-field="hook" data-where="id=bird">—</p>
+        <div class="big grad"><span class="cu" aria-hidden="true"></span><span class="real" data-source="facts" data-field="value" data-where="id=bd-art">—</span><span class="unit" data-source="facts" data-field="unit" data-where="id=bd-art"></span></div>
+        <div class="blabel" data-source="facts" data-field="label" data-where="id=bd-art">—</div>
+        <p class="dek" data-source="stories" data-field="dek" data-where="id=bird">—</p>
+        <p class="sowhat" data-source="stories" data-field="so_what" data-where="id=bird">—</p>
+        <div class="stats"><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bd-bird">—</span><span data-source="facts" data-field="unit" data-where="id=bd-bird"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bd-bird">—</div></div><div><div class="v"><span data-source="facts" data-field="value" data-where="id=bd-dmg">—</span><span data-source="facts" data-field="unit" data-where="id=bd-dmg"></span></div><div class="l" data-source="facts" data-field="label" data-where="id=bd-dmg">—</div></div></div>
+        <div class="ctas"><a data-href="bird:1">Read at <span data-source="stories" data-field="src1" data-where="id=bird">—</span></a><a data-href="bird:2">Read at <span data-source="stories" data-field="src2" data-where="id=bird">—</span></a></div>
       </div>
-      <div class="art" id="art-sun" data-source="facts"></div>
+      <div class="art" id="art-bird" data-source="facts"></div>
     </section>
   </div>
   <div class="credit"><span data-source="edition" data-field="edition" data-row="0">—</span>. Figures and summaries from the outlets linked on each card. Illustrations are schematic and not to scale unless stated.</div>
 </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script>window.__SEVEN={"stories": [{"order": 1, "id": "young", "section": "Britain", "headline": "Philip Young is jailed for life for drugging and raping his wife over 13 years.", "hook": "Never asked, finally heard.", "dek": "Philip Young, 50, a former councillor, must serve at least 24 years after admitting 56 offences, most of them against Joanne Young, his wife at the time. At Winchester Crown Court on Monday Mr Justice Saini called her “a hero of our times” and him “a chemical rapist”. Four other men received terms of between nine and 14 years for sexual offences against her; a fifth awaits sentence.", "so_what": "Outside court she said a man who wants sex with a woman needs to ask: “I was never asked.” Reports differ on the minimum term: Reuters and ABC News give 24 years, the BBC 25.", "weight": 3, "tone": "solemn", "hero": "yg-min", "src1": "BBC, via Yahoo News", "url1": "https://www.yahoo.com/news/us/articles/chemical-rapist-husband-jailed-life-170955606.html", "src2": "ABC News (Australia)", "url2": "https://www.abc.net.au/news/2026-12-22/joanne-young-husband-sentenced-for-rape/107526130"}, {"order": 2, "id": "cbi", "section": "Economy", "headline": "Shop sales slide in December after a bumper November, the CBI says.", "hook": "November splurge, December squeeze.", "dek": "The CBI’s monthly gauge of retail sales fell to −16 in December from +9 in November, which had been its best reading since December 2022. The number is a balance: the share of retailers selling more than a year ago minus the share selling less. The survey covered 48 chains between November 24 and December 11, so it misses the final shopping rush.", "so_what": "Retailers expect January to be worse, at −35. The CBI’s Martin Sartorius said higher inflation was squeezing household incomes; the online sales balance sank to −67.", "weight": 2, "tone": "light", "hero": "cb-dec", "src1": "Reuters, via WTBX", "url1": "https://wtbx.com/2026/12/21/uk-retail-sales-slide-in-december-following-bumper-month-cbi-says/", "src2": "ActionForex", "url2": "https://www.actionforex.com/live-comments/664855-uk-cbi-retail-sales-balance-falls-from-9-to-16-as-christmas-demand-disappoints/"}, {"order": 3, "id": "un", "section": "World", "headline": "The UN turns to a two-month caretaker after 11 failed votes on a new leader.", "hook": "Eleven deadlocks, one caretaker.", "dek": "The Security Council on Monday unanimously recommended Catherine Pollard, a Guyanese official who joined the UN in 1989, to run the organisation from January 1 to February 28. António Guterres leaves on December 31 after 10 years. The council has been split since July: none of the seven final candidates won the backing of all five permanent members.", "so_what": "The 193-member General Assembly must still approve her. She would be the first woman to lead the UN, but the resolution bars her from being considered for the permanent job.", "weight": 2, "tone": "light", "hero": "un-votes", "src1": "UN News", "url1": "https://news.un.org/en/story/2026/12/1169042", "src2": "Al Jazeera", "url2": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"}, {"order": 4, "id": "worm", "section": "Science", "headline": "A tiny worm throws away 61% of its DNA while still an embryo.", "hook": "Most deleted, little lost.", "dek": "As an embryo, the roundworm Auanema rhodense cuts its chromosomes at 28 precise places and discards about 61% of its DNA, a team led by the University of Warwick reports in PNAS. The purge starts when the embryo has 12 cells and is mostly over by 30. Only the cells thought to become eggs and sperm keep the full set, about 180 million letters.", "so_what": "The discarded stretches are mostly repeats and hold only about 3% of the worm’s genes. Related worms lose between 0.6% and 2.3%. Researchers do not yet know why this one deletes so much.", "weight": 2, "tone": "wonder", "hero": "wm-cut", "src1": "University of Warwick", "url1": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a", "src2": "ScienceDaily", "url2": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"}, {"order": 5, "id": "post", "section": "Society", "headline": "Southampton councillors demand answers as homes go weeks without post.", "hook": "Cards posted, letterboxes empty.", "dek": "Residents in parts of Southampton and nearby villages have waited weeks for Christmas cards, hospital letters and jury summonses, councillors say; one said his household went six weeks without post, then received it all at once. Nationally, just over 82% of first-class mail arrived the next working day between July and September, against a target of 90%.", "so_what": "Ofcom has fined Royal Mail more than £37m in three years and opened another investigation in July. Royal Mail says 99% of items sent by the last posting dates arrived in time over the past three Christmases.", "weight": 2, "tone": "light", "hero": "po-first", "src1": "Daily Echo, via Yahoo News UK", "url1": "https://uk.news.yahoo.com/answers-anger-grows-over-royal-033000506.html", "src2": "BBC, via Yahoo News", "url2": "https://www.yahoo.com/news/us/articles/letters-five-weeks-arrive-whats-231518062.html"}, {"order": 6, "id": "imp", "section": "Business", "headline": "Imperial Brands rejects a fourth takeover approach, worth £29.1bn.", "hook": "Price raised, answer unchanged.", "dek": "The board of the British tobacco group unanimously turned down £38.50 a share in cash from Altria and Japan Tobacco on Monday, saying it “significantly undervalues the company”. The new price was 50p, or 1.3%, above the last one. The suitors would split the business, with Japan Tobacco taking the American arm.", "so_what": "Under UK takeover rules they have until 5pm on Christmas Eve to make a firm offer or walk away. The shares fell about 5% to £33.99 after the announcement; the broker Peel Hunt has a £60 target.", "weight": 1, "tone": "light", "hero": "im-val", "src1": "Tobacco Reporter", "url1": "https://tobaccoreporter.com/2026/12/21/imperial-rejects-fourth-proposal", "src2": "Brit Brief", "url2": "https://britbrief.co.uk/business/acquisitions/imperial-brands-rejects-29bn-altria-and-jt-bid-for-fourth-time.html"}, {"order": 7, "id": "sun", "section": "Culture", "headline": "Stonehenge opens before dawn for the first sunrise after the longest night.", "hook": "Night peaks, crowds rise.", "dek": "Thousands of people are expected at Stonehenge this morning, arriving from 5.15am for a sunrise due at 8.09am, says English Heritage. The winter solstice fell at 8.50pm on Monday, after dark, so the gathering is at the next dawn. The Met Office forecasts a “chilly but bright” start, about 2°C with light winds and perhaps a frost.", "so_what": "Monday gave London 7 hours, 49 minutes and 42 seconds of daylight, according to Royal Museums Greenwich. The stones line up with sunrise at midsummer and sunset at midwinter.", "weight": 1, "tone": "wonder", "hero": "su-rise", "src1": "The Independent, via AOL", "url1": "https://www.aol.com/articles/thousands-expected-chilly-bright-sunrise-062734000.html", "src2": "Evening Standard, via AOL", "url2": "https://www.aol.co.uk/articles/chilly-bright-sunrise-expected-stonehenge-024555000.html"}], "facts": [{"id": "yg-min", "story": "young", "value": 24, "unit": "years", "label": "minimum term of a life sentence, at least"}, {"id": "yg-off", "story": "young", "value": 56, "unit": "", "label": "offences admitted"}, {"id": "yg-dur", "story": "young", "value": 13, "unit": "years", "label": "of abuse, the court heard"}, {"id": "yg-m1", "story": "young", "value": 14, "unit": "years", "label": "sentence, second man"}, {"id": "yg-m2", "story": "young", "value": 14, "unit": "years", "label": "sentence, third man"}, {"id": "yg-m3", "story": "young", "value": 10.5, "unit": "years", "label": "sentence, fourth man"}, {"id": "yg-m4", "story": "young", "value": 9, "unit": "years", "label": "sentence, fifth man"}, {"id": "yg-unit", "story": "young", "value": 1, "unit": "", "label": "year per square (illustration)"}, {"id": "cb-dec", "story": "cbi", "value": -16, "unit": "", "label": "CBI retail sales balance, December, against a year earlier"}, {"id": "cb-nov", "story": "cbi", "value": 9, "unit": "", "label": "November’s balance, the highest since December 2022"}, {"id": "cb-jan", "story": "cbi", "value": -35, "unit": "", "label": "balance retailers expect in January"}, {"id": "cb-onl", "story": "cbi", "value": -67, "unit": "", "label": "online sales balance, December"}, {"id": "cb-n", "story": "cbi", "value": 48, "unit": "", "label": "retail chains surveyed"}, {"id": "cb-unit", "story": "cbi", "value": 1, "unit": "", "label": "balance point per shopping bag (illustration)"}, {"id": "un-votes", "story": "un", "value": 11, "unit": "", "label": "failed votes since July to choose a secretary-general"}, {"id": "un-mo", "story": "un", "value": 2, "unit": "months", "label": "length of the caretaker’s term"}, {"id": "un-gut", "story": "un", "value": 10, "unit": "years", "label": "António Guterres’s time in office"}, {"id": "un-ga", "story": "un", "value": 193, "unit": "", "label": "members of the General Assembly, which must approve her"}, {"id": "un-fin", "story": "un", "value": 7, "unit": "", "label": "final candidates"}, {"id": "un-p5", "story": "un", "value": 5, "unit": "", "label": "permanent members with a veto"}, {"id": "un-yr", "story": "un", "value": 12, "unit": "", "label": "months in a year (illustration)"}, {"id": "wm-cut", "story": "worm", "value": 61, "unit": "%", "label": "of its DNA discarded as an embryo, about"}, {"id": "wm-gene", "story": "worm", "value": 3, "unit": "%", "label": "of its genes lie in the discarded DNA, about"}, {"id": "wm-cuts", "story": "worm", "value": 28, "unit": "", "label": "places where its DNA is cut"}, {"id": "wm-c0", "story": "worm", "value": 7, "unit": "", "label": "chromosomes before the purge"}, {"id": "wm-c1", "story": "worm", "value": 14, "unit": "", "label": "chromosomes after it"}, {"id": "wm-unit", "story": "worm", "value": 1, "unit": "%", "label": "of the worm’s DNA per bead (illustration)"}, {"id": "po-first", "story": "post", "value": 82, "unit": "%", "label": "of first-class post on time, July to September, just over"}, {"id": "po-tgt", "story": "post", "value": 90, "unit": "%", "label": "first-class target"}, {"id": "po-second", "story": "post", "value": 87, "unit": "%", "label": "of second-class post on time"}, {"id": "po-t2", "story": "post", "value": 95, "unit": "%", "label": "second-class target"}, {"id": "po-wk", "story": "post", "value": 6, "unit": "weeks", "label": "without post at one Southampton home"}, {"id": "po-unit", "story": "post", "value": 1, "unit": "%", "label": "of first-class post per envelope (illustration)"}, {"id": "im-val", "story": "imp", "value": 29.1, "unit": "bn", "label": "pounds, value of the fourth proposal, about"}, {"id": "im-o1", "story": "imp", "value": 3640, "unit": "p", "label": "a share, first proposal, December 12"}, {"id": "im-o2", "story": "imp", "value": 3740, "unit": "p", "label": "a share, second proposal, December 15"}, {"id": "im-o3", "story": "imp", "value": 3800, "unit": "p", "label": "a share, third proposal, December 16"}, {"id": "im-o4", "story": "imp", "value": 3850, "unit": "p", "label": "a share, fourth proposal, rejected on Monday"}, {"id": "im-px", "story": "imp", "value": 3399, "unit": "p", "label": "share price after the rejection"}, {"id": "im-ph", "story": "imp", "value": 6000, "unit": "p", "label": "Peel Hunt’s price target"}, {"id": "im-unit", "story": "imp", "value": 100, "unit": "p", "label": "per coin (illustration)"}, {"id": "su-rise", "story": "sun", "value": 8.09, "unit": "am", "label": "sunrise at Stonehenge this morning"}, {"id": "su-gate", "story": "sun", "value": 5.15, "unit": "am", "label": "when visitors begin arriving"}, {"id": "su-h", "story": "sun", "value": 7, "unit": "h", "label": "of daylight in London on Monday, whole hours"}, {"id": "su-m", "story": "sun", "value": 49, "unit": "min", "label": "and minutes"}, {"id": "su-t", "story": "sun", "value": 2, "unit": "°C", "label": "forecast at dawn, about"}, {"id": "su-day", "story": "sun", "value": 24, "unit": "", "label": "hours in a day (illustration)"}], "edition": [{"date": "2026-12-22", "label": "Tuesday, December 22, 2026", "edition": "Morning edition"}]};
+<script>window.__SEVEN={"stories": [{"order": 1, "id": "nca", "section": "Britain", "headline": "Burnham vows “culture change” as a sixth man is jailed in the Joanne Young case.", "hook": "Networks found, victims uncounted.", "dek": "Mohammed Hassan, 38, was jailed for eight years at Winchester Crown Court on Tuesday for sexually assaulting Joanne Young, whose former husband drugged her and invited men to abuse her. The prime minister said he would lead a national effort against predatory behaviour. The National Crime Agency, which says it has found hundreds of online networks devoted to such crimes, counts 158 victims made safe internationally.", "so_what": "Its deputy director, Nigel Leary, says: “We do not know how many victims there are.” Rape Crisis England & Wales says it has been “inundated” with calls. Ms Young wants the law on consent tightened.", "weight": 3, "tone": "solemn", "hero": "nc-safe", "src1": "The Independent, via Yahoo News UK", "url1": "https://uk.news.yahoo.com/chemical-rape-more-common-previously-135742017.html", "src2": "ABC News (Australia)", "url2": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402"}, {"order": 2, "id": "gdp", "section": "Economy", "headline": "UK growth is cut to 0.6%, and income per person does not grow at all.", "hook": "Economy bigger, pockets unchanged.", "dek": "The economy grew 0.6% between July and September, not the 0.7% first reported, the Office for National Statistics said on Tuesday. Real disposable income per head was flat at £6,547 for the quarter, after a 0.8% rise in the spring. Households’ total income went up 1.1%, but prices rose 1.0% and the population 0.1%, which used up the whole gain.", "so_what": "Construction output fell 1.3%, with new private housing down 7%. Business investment rose 2.4%. Households saved a little less: 7.9% of income, down from 8.1%.", "weight": 2, "tone": "light", "hero": "gd-new", "src1": "Financial News", "url1": "https://www.financial-news.co.uk/ons-cuts-uk-third-quarter-growth-to-0-6-as/", "src2": "The Company Chronicle", "url2": "https://thecompanychronicle.com/story/uk-gdp-q3-2026-revised-0-6-percent-december-22-2026"}, {"order": 3, "id": "ssd", "section": "World", "headline": "Famine is projected in three areas of South Sudan by the end of March.", "hook": "Famine projected, not inevitable.", "dek": "The UN-backed Famine Review Committee expects famine in Nyirol, Uror and Akobo West, in Jonglei State, UN agencies said on Monday. Across the country a record 8.7 million people, 58% of the population analysed, are projected to face crisis levels of hunger or worse between April and July. War is the main cause; drought has made it worse.", "so_what": "The head of the Food and Agriculture Organization says famine “is not inevitable”. The World Food Programme has reached 63,500 people in Nyirol, but fighting makes the roads dangerous. It would be the country’s third famine since independence in 2011.", "weight": 2, "tone": "solemn", "hero": "ss-hun", "src1": "UN News", "url1": "https://news.un.org/en/story/2026/12/1169040", "src2": "UNICEF", "url2": "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"}, {"order": 4, "id": "iss", "section": "Science", "headline": "The space station loses half its cooling and plans a Christmas Eve repair.", "hook": "Cold outside, cooling lost.", "dek": "A pump failed on Monday, shutting one of the two ammonia loops that carry heat away from the International Space Station. NASA says the crew is safe on the second loop, with nonessential equipment switched off. On Thursday Anil Menon and Joshua Kutryk are due to go outside to start replacing the pump with a spare. It weighs 354 kg, or 780 pounds, on Earth.", "so_what": "A second spacewalk is planned for Saturday and a third, if needed, for December 29. Failed pumps have been replaced this way twice before, in 2010 and 2013. Losing both loops could force the crew home early.", "weight": 2, "tone": "wonder", "hero": "is-kg", "src1": "CBS News", "url1": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/", "src2": "SpacePolicyOnline", "url2": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/"}, {"order": 5, "id": "road", "section": "Society", "headline": "Britain hits the road today for one of the two busiest days of the getaway.", "hook": "Fewer trips, still jammed.", "dek": "The RAC expects 4.2 million leisure trips by car today and the same again on Christmas Eve, up from 2.8 million on Monday. The worst period should be 11am to 5pm. The traffic data company Inrix forecasts delays of about 55 minutes around lunchtime on the M25 clockwise, from Junction 7 near Gatwick to Junction 16 for the M40.", "so_what": "The RAC puts the whole getaway at 34.9 million trips, below last year’s record 37.5 million. Petrol costs about 13p a litre more than a year ago, and 42% of drivers it surveyed said fuel prices had affected their plans.", "weight": 2, "tone": "light", "hero": "rd-tod", "src1": "RAC", "url1": "https://www.rac.co.uk/drive/news/motoring-news/christmas-getaway-set-to-be-the-second-busiest-on-record/", "src2": "Daily Express, via AOL", "url2": "https://www.aol.co.uk/articles/rac-names-busiest-days-christmas-110200000.html"}, {"order": 6, "id": "taxi", "section": "Business", "headline": "Uber will bring a second fleet of self-driving cars to London within weeks.", "hook": "Cars coming, riders waiting.", "dek": "WeRide, a Chinese company, will start mapping and testing its robotaxis on London’s roads in the coming weeks, Uber said on Tuesday. They will not carry passengers yet. The only self-driving cars Londoners can now book through Uber are 15 run with the British firm Wayve since September, each with a safety driver. More than 140,000 people have opted in to be offered a ride.", "so_what": "That is about 9,300 people for every car. Waymo, Baidu and Pony.ai are also testing in the capital. No operator has yet finished the first stage of the government’s permit process in London, and a wider legal framework is due in 2027.", "weight": 1, "tone": "light", "hero": "tx-car", "src1": "The Inference", "url1": "https://theinference.org/article/uber-takes-weride-s-robotaxis-to-london", "src2": "GazeWire", "url2": "https://gazewire.com/economy/automotive-and-transport/uber-and-weride-extend-robotaxi-partnership-to-london-with-mapping-trials"}, {"order": 7, "id": "bird", "section": "Culture", "headline": "A small bird shuts an Impressionist show, then vanishes.", "hook": "Paintings safe, visitor missing.", "dek": "The bird got into the Saint Louis Art Museum in Missouri on Friday evening, and staff closed “Women Impressionists and the Land”, a show of about 70 works by Berthe Morisot, Mary Cassatt and others. It has not been seen or heard since Saturday. After advice from a bird expert at the city’s zoo, the museum said there was no evidence it was still inside and planned to reopen on Tuesday.", "so_what": "No art was damaged. The works on show include Morisot’s “Young Girl Hanging a Bird Cage in a Tree”, from 1890. The exhibition runs until January 10, then moves to Minneapolis in March.", "weight": 1, "tone": "light", "hero": "bd-art", "src1": "Yahoo News", "url1": "https://www.yahoo.com/news/articles/saint-louis-art-museum-exhibit-184601607.html", "src2": "Hyperallergic", "url2": "https://hyperallergic.com/st-louis-art-museum-closes-impressionism-show-after-bird-enters-galleries/"}], "facts": [{"id": "nc-safe", "story": "nca", "value": 158, "unit": "", "label": "victims safeguarded internationally, says the National Crime Agency"}, {"id": "nc-term", "story": "nca", "value": 8, "unit": "years", "label": "Mohammed Hassan’s sentence, on Tuesday"}, {"id": "nc-court", "story": "nca", "value": 7, "unit": "", "label": "other drug-facilitated assault cases in UK courts"}, {"id": "nc-a1", "story": "nca", "value": 13, "unit": "", "label": "arrests from one UK investigation"}, {"id": "nc-a2", "story": "nca", "value": 12, "unit": "", "label": "arrests by UK forces after agency tip-offs"}, {"id": "nc-a3", "story": "nca", "value": 30, "unit": "", "label": "arrests abroad"}, {"id": "nc-unit", "story": "nca", "value": 1, "unit": "", "label": "person per mark (illustration)"}, {"id": "gd-new", "story": "gdp", "value": 0.6, "unit": "%", "label": "growth in the UK economy, July to September"}, {"id": "gd-old", "story": "gdp", "value": 0.7, "unit": "%", "label": "first estimate, now revised"}, {"id": "gd-inc", "story": "gdp", "value": 0, "unit": "%", "label": "change in real disposable income per head"}, {"id": "gd-hou", "story": "gdp", "value": -7, "unit": "%", "label": "change in new private housing work"}, {"id": "gd-nom", "story": "gdp", "value": 1.1, "unit": "%", "label": "rise in households’ total income"}, {"id": "gd-px", "story": "gdp", "value": 1.0, "unit": "%", "label": "rise in prices"}, {"id": "gd-pop", "story": "gdp", "value": 0.1, "unit": "%", "label": "rise in population"}, {"id": "gd-head", "story": "gdp", "value": 6547, "unit": "", "label": "pounds, real disposable income per head"}, {"id": "gd-unit", "story": "gdp", "value": 0.1, "unit": "%", "label": "per coin or brick (illustration)"}, {"id": "ss-hun", "story": "ssd", "value": 8.7, "unit": "m", "label": "people projected to face crisis hunger or worse, April to July"}, {"id": "ss-emg", "story": "ssd", "value": 2.78, "unit": "m", "label": "of them in “emergency”, one step below the worst"}, {"id": "ss-cat", "story": "ssd", "value": 111000, "unit": "", "label": "of them in “catastrophe”, the worst category"}, {"id": "ss-pct", "story": "ssd", "value": 58, "unit": "%", "label": "of the population analysed"}, {"id": "ss-c", "story": "ssd", "value": 9, "unit": "", "label": "counties in Jonglei State"}, {"id": "ss-f", "story": "ssd", "value": 3, "unit": "", "label": "of them with famine projected"}, {"id": "ss-unit", "story": "ssd", "value": 100000, "unit": "", "label": "people per figure (illustration)"}, {"id": "is-kg", "story": "iss", "value": 354, "unit": "kg", "label": "weight on Earth of the spare pump, converted from 780 pounds"}, {"id": "is-n", "story": "iss", "value": 287, "unit": "th", "label": "spacewalk since station assembly began in 1998, on Thursday"}, {"id": "is-sp", "story": "iss", "value": 3, "unit": "", "label": "spare pumps on board, including this one"}, {"id": "is-loops", "story": "iss", "value": 2, "unit": "", "label": "external cooling loops"}, {"id": "is-ok", "story": "iss", "value": 1, "unit": "", "label": "loop still running"}, {"id": "is-d1", "story": "iss", "value": 24, "unit": "", "label": "December, first spacewalk"}, {"id": "is-d2", "story": "iss", "value": 26, "unit": "", "label": "December, second spacewalk"}, {"id": "is-d3", "story": "iss", "value": 29, "unit": "", "label": "December, third spacewalk, if needed"}, {"id": "is-ad", "story": "iss", "value": 75, "unit": "kg", "label": "assumed weight of an adult (illustration)"}, {"id": "rd-tod", "story": "road", "value": 4.2, "unit": "m", "label": "leisure trips by car expected today, says the RAC"}, {"id": "rd-mon", "story": "road", "value": 2.8, "unit": "m", "label": "expected on Monday, the quietest day"}, {"id": "rd-m25", "story": "road", "value": 55, "unit": "minutes", "label": "delay forecast on the M25 at lunchtime, about"}, {"id": "rd-m1", "story": "road", "value": 45, "unit": "minutes", "label": "delay forecast on the M1 this morning, about"}, {"id": "rd-unit", "story": "road", "value": 100000, "unit": "", "label": "trips per car (illustration)"}, {"id": "tx-car", "story": "taxi", "value": 15, "unit": "", "label": "self-driving cars taking Uber passengers in London"}, {"id": "tx-opt", "story": "taxi", "value": 140000, "unit": "", "label": "people opted in to be offered a ride, more than"}, {"id": "tx-per", "story": "taxi", "value": 9300, "unit": "", "label": "people for each car, about"}, {"id": "tx-unit", "story": "taxi", "value": 1000, "unit": "", "label": "people per figure (illustration)"}, {"id": "bd-art", "story": "bird", "value": 70, "unit": "", "label": "works in the exhibition, about"}, {"id": "bd-bird", "story": "bird", "value": 1, "unit": "", "label": "small bird, whereabouts unknown"}, {"id": "bd-dmg", "story": "bird", "value": 0, "unit": "", "label": "works damaged"}, {"id": "bd-unit", "story": "bird", "value": 1, "unit": "", "label": "work per frame (illustration)"}], "edition": [{"date": "2026-12-23", "label": "Wednesday, December 23, 2026", "edition": "Morning edition"}]};
 window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',data:d,columns:Object.keys(d[0])}:{status:'missing',data:[]}},onData:function(f){f()},setLink:function(id){try{history.replaceState(null,'','#'+id)}catch(e){}},colors:[]};</script>
 <script>
 (function(){
@@ -352,209 +352,224 @@ window.dash={data:function(id){var d=window.__SEVEN[id];return d?{status:'ok',da
 
   const partial = (g, x0, w, h, frac) => { const id = 'pc' + (clipN++); g.append('clipPath').attr('id', id).append('rect').attr('x', x0).attr('y', -h).attr('width', w * Math.max(0, Math.min(1, frac))).attr('height', h * 3); return g.append('g').attr('clip-path', `url(#${id})`); };
 
-  /* ---------- 1. Britain: sentences in years, one square each; shown still ---------- */
-  function art_young(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', c0 = '#e8c39e', c1 = '#8e8e93';
-    const mn = f['yg-min'].value, dur = f['yg-dur'].value, u = f['yg-unit'].value;
-    const men = ['yg-m1', 'yg-m2', 'yg-m3', 'yg-m4'].map(k => f[k].value);
-    svg.attr('aria-label', `Rows of squares, each square ${u} year. The abuse lasted ${dur} years. Philip Young's life sentence has a minimum of at least ${mn} years. Four other men were sentenced to ${men.join(', ')} years.`);
-    T(svg, 30, 32, `Life, and at least ${mn} years inside`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each square is ${u} year.`, {size: 13, fill: sub});
-    const dx = 22, sz = 17;
-    const row = (y, n, lab, fill, line) => {
-      T(svg, 30, y - 8, lab, {size: 13, w: 600, fill: fg});
-      d3.range(Math.ceil(n)).forEach(i => {
-        const w = sz * Math.min(1, n - i);
-        svg.append('rect').attr('x', 30 + i * dx).attr('y', y).attr('width', w).attr('height', sz).attr('rx', 3).attr('fill', line ? 'none' : fill).attr('stroke', fill).attr('stroke-width', 1.5);
-      });
-    };
-    row(96, dur, `The abuse: ${dur} years`, fg, true);
-    row(160, mn, `Philip Young: life, minimum term at least ${mn} years`, c0);
-    svg.append('path').attr('d', `M${30 + mn * dx + 2},${160 + sz / 2} h26 m-7,-6 l7,6 l-7,6`).attr('fill', 'none').attr('stroke', c0).attr('stroke-width', 2);
-    ['Second man', 'Third man', 'Fourth man', 'Fifth man'].forEach((l, i) => row(226 + i * 52, men[i], `${l}: ${men[i]} years`, c1));
-    T(svg, 30, 440, 'The arrow: he can be held beyond the minimum. A sixth man is awaiting sentence.', {size: 12, fill: sub});
+  /* ---------- 1. Britain: people made safe, and an empty box for the rest; shown still ---------- */
+  function art_nca(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', c0 = '#f2c879', c1 = '#8fa3bf';
+    const n = f['nc-safe'].value, u = f['nc-unit'].value, A = ['nc-a1', 'nc-a2', 'nc-a3'].map(k => f[k].value), tot = d3.sum(A);
+    svg.attr('aria-label', `${n} dots, one for each victim made safe internationally. Beside them an empty dashed box: the number of other victims is not known. Below, ${tot} squares for arrests: ${A[0]} from one UK investigation, ${A[1]} by UK forces after tip-offs and ${A[2]} abroad.`);
+    T(svg, 30, 32, `${n} people made safe. How many are not?`, {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each mark is ${u} person.`, {size: 13, fill: sub});
+    const cols = 20;
+    d3.range(n / u).forEach(i => svg.append('circle').attr('cx', 38 + (i % cols) * 18.5).attr('cy', 84 + Math.floor(i / cols) * 23).attr('r', 6.5).attr('fill', c0));
+    svg.append('rect').attr('x', 428).attr('y', 74).attr('width', 182).attr('height', 182).attr('rx', 14).attr('fill', 'none').attr('stroke', sub).attr('stroke-width', 1.5).attr('stroke-dasharray', '5 6');
+    T(svg, 519, 158, 'Other victims:', {size: 14, w: 600, a: 'middle', fill: fg});
+    T(svg, 519, 178, 'number not known', {size: 14, a: 'middle', fill: sub});
+    T(svg, 30, 282, 'Victims safeguarded internationally', {size: 13, w: 600, fill: c0});
+    T(svg, 30, 326, `${tot} arrests`, {size: 21, w: 700, fill: fg});
+    let x = 30;
+    ['One UK case', 'Other UK arrests', 'Abroad'].forEach((l, k) => {
+      const c = [5, 4, 10][k];
+      d3.range(A[k]).forEach(i => svg.append('rect').attr('x', x + (i % c) * 22).attr('y', 346 + Math.floor(i / c) * 22).attr('width', 16).attr('height', 16).attr('rx', 3).attr('fill', c1));
+      T(svg, x, 428, `${l}: ${A[k]}`, {size: 13, w: 600, fill: fg});
+      x += c * 22 + 52;
+    });
+    T(svg, 30, 456, 'Figures from the National Crime Agency.', {size: 12, fill: sub});
     return still(() => {});
   }
 
-  /* ---------- 2. Economy: three seesaws, one bag per point of the balance ---------- */
-  function art_cbi(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), up = '#1f9d55', dn = '#ff6b00';
-    const u = f['cb-unit'].value, D = [['November', f['cb-nov'].value], ['December', f['cb-dec'].value], ['January, expected', f['cb-jan'].value]];
-    svg.attr('aria-label', `Three seesaws of shopping bags, each bag ${u} balance point. November tips towards selling more by ${D[0][1]}; December tips towards selling less by ${Math.abs(D[1][1])}; January is expected to tip further, by ${Math.abs(D[2][1])}.`);
-    T(svg, 30, 32, 'The balance tips from more to less', {size: 21, w: 700});
-    T(svg, 30, 54, `Each bag is ${u} point: retailers selling more than a year ago minus those selling less.`, {size: 13, fill: 'var(--sub)'});
-    const y0 = 270, half = 86;
-    const parts = D.map(([lab, v], k) => {
-      const cx = 118 + k * 202, side = v > 0 ? 1 : -1, n = Math.round(Math.abs(v) / u), col = v > 0 ? up : dn, exp = k === 2;
-      svg.append('path').attr('d', `M${cx},${y0 + 4} l-20,52 h40 Z`).attr('fill', 'var(--line)');
-      const beam = svg.append('g');
-      beam.append('rect').attr('x', -half).attr('y', -4).attr('width', half * 2).attr('height', 7).attr('rx', 3).attr('fill', 'var(--fg)');
-      const bags = d3.range(n).map(i => {
-        const g = beam.append('g').attr('transform', `translate(${side * (half - 8 - (i % 5) * 13)},${-5 - Math.floor(i / 5) * 16})`);
-        g.append('rect').attr('x', -5).attr('y', -10).attr('width', 10).attr('height', 10).attr('rx', 1.5).attr('fill', exp ? 'none' : col).attr('stroke', col).attr('stroke-width', 1.3);
-        g.append('path').attr('d', 'M-2.5,-10 v-1.5 a2.5,2.5 0 0 1 5,0 v1.5').attr('fill', 'none').attr('stroke', col).attr('stroke-width', 1.2);
-        return g;
-      });
-      T(svg, cx - half, y0 + 74, 'less', {size: 11, fill: 'var(--sub)'});
-      T(svg, cx + half, y0 + 74, 'more', {size: 11, a: 'end', fill: 'var(--sub)'});
-      T(svg, cx, y0 + 108, sgn(v), {size: 32, w: 700, a: 'middle', fill: col});
-      T(svg, cx, y0 + 130, lab, {size: 13, w: 600, a: 'middle'});
-      return {cx, v, n, beam, bags};
+  /* ---------- 2. Economy: a brick comes off growth; eleven coins of extra income are all spoken for ---------- */
+  function art_gdp(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), col = '#00875a', out = '#d9480f';
+    const u = f['gd-unit'].value, k = id => Math.round(f[id].value / u), nNew = k('gd-new'), nOld = k('gd-old'), nom = k('gd-nom'), px = k('gd-px'), pop = k('gd-pop');
+    const pc = v => d3.format('.1f')(v) + '%';
+    svg.attr('aria-label', `A row of ${nOld} bricks loses one, as growth is revised from ${pc(f['gd-old'].value)} to ${pc(f['gd-new'].value)}. Below, ${nom} coins of extra household income: ${px} go to higher prices, ${pop} to a larger population, and none is left.`);
+    T(svg, 30, 32, 'Where the extra income went', {size: 21, w: 700});
+    T(svg, 30, 54, `Each brick or coin is ${u}%.`, {size: 13, fill: 'var(--sub)'});
+    T(svg, 30, 88, `Growth in the economy: ${pc(f['gd-old'].value)} first, ${pc(f['gd-new'].value)} now`, {size: 13, w: 600});
+    const bricks = d3.range(nOld).map(i => svg.append('rect').attr('x', 30 + i * 60).attr('y', 100).attr('width', 54).attr('height', 24).attr('rx', 4).attr('fill', col));
+    svg.append('rect').attr('x', 30 + nNew * 60).attr('y', 100).attr('width', 54).attr('height', 24).attr('rx', 4).attr('fill', 'none').attr('stroke', out).attr('stroke-width', 1.5).attr('stroke-dasharray', '4 4');
+    T(svg, 30, 168, `Households’ total income rose ${pc(f['gd-nom'].value)}`, {size: 13, w: 600});
+    const jars = [[30, 270, `Higher prices: ${pc(f['gd-px'].value)}`], [330, 130, `More people: ${pc(f['gd-pop'].value)}`], [490, 120, `Left per person: ${f['gd-inc'].value}%`]];
+    jars.forEach(([x, w, l], i) => {
+      svg.append('path').attr('d', `M${x},268 V384 Q${x},396 ${x + 12},396 H${x + w - 12} Q${x + w},396 ${x + w},384 V268`).attr('fill', 'none').attr('stroke', i === 2 ? out : 'var(--line)').attr('stroke-width', 3);
+      T(svg, x + w / 2, 420, l, {size: 13, w: 700, a: 'middle', fill: i === 2 ? out : 'var(--fg)'});
     });
-    T(svg, 30, 440, `CBI survey of ${f['cb-n'].value} retail chains. Outlined bags are a forecast. Tilt is proportional to the balance.`, {size: 12, fill: 'var(--sub)'});
-    return mkTw(3400, p => parts.forEach((o, k) => {
-      const q = stage(p, k * .3, k * .3 + .38);
-      o.bags.forEach((b, i) => b.attr('opacity', q > i / o.n ? 1 : 0));
-      o.beam.attr('transform', `translate(${o.cx},${y0}) rotate(${o.v * .55 * ease(q)})`);
-    }));
-  }
-
-  /* ---------- 3. World: eleven failed ballots; 120 months against two ---------- */
-  function art_un(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', blue = '#64a8ff', gold = '#ffd60a';
-    const n = f['un-votes'].value, mo = f['un-mo'].value, yrs = f['un-gut'].value, per = f['un-yr'].value, gm = yrs * per;
-    svg.attr('aria-label', `${n} ballot papers marked with a cross, then one marked with a tick. Below, ${gm} small squares for the ${yrs} years António Guterres served, one per month, and ${mo} squares for the caretaker's term.`);
-    T(svg, 30, 32, `${n} noes, then a stopgap`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, 'Each paper is one Security Council vote on a leader since July. Schematic.', {size: 13, fill: sub});
-    const papers = d3.range(n + 1).map(i => {
-      const ok = i === n, g = svg.append('g').attr('opacity', 0);
-      g.append('rect').attr('x', -16).attr('y', -22).attr('width', 32).attr('height', 44).attr('rx', 3).attr('fill', ok ? gold : '#2c2c2e').attr('stroke', ok ? gold : '#8e8e93');
-      g.append('path').attr('d', ok ? 'M-9,1 L-3,8 L9,-8' : 'M-7,-7 L7,7 M7,-7 L-7,7').attr('fill', 'none').attr('stroke', ok ? '#000' : '#ff6b5e').attr('stroke-width', 3).attr('stroke-linecap', 'round');
-      return [g, 50 + i * 48, 112, ok ? 0 : ((i * 37) % 17) - 8];
+    const coins = d3.range(nom).map(i => {
+      const g = svg.append('g'), toPop = i >= px;
+      g.append('circle').attr('r', 19).attr('fill', '#e0b23c').attr('stroke', '#a87b0c').attr('stroke-width', 1.5);
+      T(g, 0, 6, '£', {size: 17, w: 700, a: 'middle', fill: '#6b4d00'});
+      const to = toPop ? [395, 372] : [64 + (i % 5) * 50, 372 - Math.floor(i / 5) * 44];
+      return {g, x0: 50 + i * 53, y0: 200, x1: to[0], y1: to[1]};
     });
-    T(svg, 30, 162, `${n} failed`, {size: 13, w: 600, fill: '#ff6b5e'});
-    T(svg, 610, 162, 'caretaker agreed', {size: 13, w: 600, fill: gold, a: 'end'});
-    const cols = 24, dx = 24, dy = 24, y1 = 222;
-    T(svg, 30, y1 - 12, `António Guterres: ${yrs} years. Each square is one month.`, {size: 13, w: 600, fill: fg});
-    const cells = d3.range(gm).map(i => svg.append('rect').attr('x', 32 + (i % cols) * dx).attr('y', y1 + Math.floor(i / cols) * dy).attr('width', 19).attr('height', 19).attr('rx', 3).attr('fill', blue));
-    const y2 = y1 + Math.ceil(gm / cols) * dy + 34;
-    T(svg, 30, y2 - 12, `Catherine Pollard: ${mo} months, if the General Assembly agrees`, {size: 13, w: 600, fill: fg});
-    const pc = d3.range(mo).map(i => svg.append('rect').attr('x', 32 + i * dx).attr('y', y2).attr('width', 19).attr('height', 19).attr('rx', 3).attr('fill', gold));
-    T(svg, 30, 440, `All ${f['un-p5'].value} permanent members must back a permanent choice. None of ${f['un-fin'].value} finalists managed it.`, {size: 12, fill: sub});
-    return mkTw(3600, p => {
-      papers.forEach(([g, x, y, r], i) => { const q = ease(stage(p, i * .04, i * .04 + .08)); g.attr('opacity', q).attr('transform', `translate(${x},${y - 24 * (1 - q)}) rotate(${r})`); });
-      cells.forEach((c, i) => c.attr('opacity', stage(p, .5 + i / gm * .35, .52 + i / gm * .35)));
-      pc.forEach((c, i) => c.attr('opacity', stage(p, .9 + i * .04, .95 + i * .04)));
-    });
-  }
-
-  /* ---------- 4. Science: a worm of 100 beads sheds 61 ---------- */
-  function art_worm(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), keep = '#d6336c', lost = '#8e8e93';
-    const cut = f['wm-cut'].value, u = f['wm-unit'].value, n = Math.round(100 / u), k = Math.round(cut / u), c0 = f['wm-c0'].value, c1 = f['wm-c1'].value;
-    svg.attr('aria-label', `A worm drawn as ${n} beads, each ${u}% of its DNA. ${k} beads fall away into a heap, leaving ${n - k}. Below, ${c0} rods for its original chromosomes become ${c1} shorter ones.`);
-    T(svg, 30, 32, `${k} beads fall, ${n - k} stay`, {size: 21, w: 700});
-    T(svg, 30, 54, `Each bead is ${u}% of the worm’s DNA. Schematic; the real cuts are at ${f['wm-cuts'].value} places.`, {size: 13, fill: 'var(--sub)'});
-    const raw = d3.range(1201).map(i => { const t = i / 1200; return [46 + 548 * t, 140 - 48 * Math.sin(t * Math.PI * 4)]; });
-    const acc = [0]; for (let i = 1; i < raw.length; i++) acc.push(acc[i - 1] + Math.hypot(raw[i][0] - raw[i - 1][0], raw[i][1] - raw[i - 1][1]));
-    const at = d => raw[Math.min(raw.length - 1, d3.bisectLeft(acc, d))], tot = acc[acc.length - 1];
-    svg.append('path').attr('d', d3.line()(raw)).attr('fill', 'none').attr('stroke', keep).attr('stroke-width', 22).attr('stroke-linecap', 'round').attr('opacity', .12);
-    const beads = d3.range(n).map(i => {
-      const [x, y] = at(tot * i / (n - 1)), r = (i * 37) % n, drop = r < k;
-      return {c: svg.append('circle').attr('r', 4.8).attr('cx', x).attr('cy', y), x, y, r, drop, tx: 38 + (r % 31) * 18.8, ty: 252 + Math.floor(r / 31) * 15};
-    });
-    T(svg, 30, 296, `Discarded: ${cut}% of the DNA, but only about ${f['wm-gene'].value}% of the genes`, {size: 15, w: 700});
-    const rods = (y, m, w, lab) => { T(svg, 30, y - 10, lab, {size: 13, w: 600}); d3.range(m).forEach(i => svg.append('rect').attr('x', 32 + i * (580 / m)).attr('y', y).attr('width', w).attr('height', 12).attr('rx', 6).attr('fill', keep).attr('opacity', .8)); };
-    rods(346, c0, 66, `${c0} chromosomes before`);
-    rods(396, c1, 14, `${c1} smaller ones after`);
-    T(svg, 30, 442, 'Rod lengths are not to scale. Cells that become eggs and sperm keep everything.', {size: 12, fill: 'var(--sub)'});
-    return mkTw(3400, p => beads.forEach(b => {
-      const q = b.drop ? d3.easeCubicIn(stage(p, .12 + b.r / k * .55, .34 + b.r / k * .55)) : 0;
-      b.c.attr('cx', b.x + (b.tx - b.x) * q).attr('cy', b.y + (b.ty - b.y) * q).attr('fill', q > .02 ? lost : keep);
-    }));
-  }
-
-  /* ---------- 5. Society: a hundred first-class letters, and six empty weeks ---------- */
-  function art_post(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', red = '#ff453a', gold = '#ffd60a';
-    const a = f['po-first'].value, t = f['po-tgt'].value, u = f['po-unit'].value, wk = f['po-wk'].value, n = Math.round(100 / u);
-    svg.attr('aria-label', `${n} envelopes, each ${u}% of first-class post. ${a} arrive on time. ${t - a} more, outlined in yellow, were needed to meet the ${t}% target. Below, ${wk} empty weeks at one Southampton home, then a pile of letters.`);
-    T(svg, 30, 32, `${a} on time, ${t - a} short of the target`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, `Each envelope is ${u}% of UK first-class post, July to September, rounded.`, {size: 13, fill: sub});
-    const env = (g, w, h, fill, st) => { g.append('rect').attr('width', w).attr('height', h).attr('rx', 2).attr('fill', fill).attr('stroke', st).attr('stroke-width', 1.3); g.append('path').attr('d', `M1,1 L${w / 2},${h * .55} L${w - 1},1`).attr('fill', 'none').attr('stroke', fill === 'none' ? st : '#000').attr('stroke-width', 1.1); };
-    const its = d3.range(n).map(i => {
-      const x = 32 + (i % 20) * 29, y = 78 + Math.floor(i / 20) * 30, g = svg.append('g').attr('transform', `translate(${x},${y})`), on = i * u < a;
-      env(g, 23, 16, on ? fg : 'none', on ? fg : i * u < t ? gold : '#636366');
-      return [g, x, y, on];
-    });
-    T(svg, 30, 250, `White: next working day. Yellow: the gap to ${t}%. Grey: late, but within the target.`, {size: 12, fill: sub});
-    T(svg, 30, 276, `Second class: ${f['po-second'].value}% on time against a ${f['po-t2'].value}% target`, {size: 15, w: 700, fill: fg});
-    T(svg, 30, 316, `One Southampton home: ${wk} weeks of nothing, then everything`, {size: 13, w: 600, fill: fg});
-    const cw = 72;
-    d3.range(wk).forEach(i => {
-      const x = 32 + i * cw;
-      svg.append('rect').attr('x', x).attr('y', 330).attr('width', 60).attr('height', 72).attr('rx', 8).attr('fill', 'none').attr('stroke', red).attr('stroke-width', 1.5);
-      svg.append('rect').attr('x', x + 12).attr('y', 348).attr('width', 36).attr('height', 5).attr('rx', 2.5).attr('fill', red);
-      T(svg, x + 30, 388, `week ${i + 1}`, {size: 11, a: 'middle', fill: sub});
-    });
-    const pile = d3.range(7).map(i => { const g = svg.append('g'); env(g, 46, 30, fg, '#000'); return [g, 500 + ((i * 29) % 50), 376 - i * 8, ((i * 23) % 21) - 10]; });
-    T(svg, 30, 440, 'By a councillor’s account. The letterboxes and pile are illustrative.', {size: 12, fill: sub});
-    return mkTw(3400, p => {
-      its.forEach(([g, x, y, on], i) => { const q = on ? ease(stage(p, i / n * .6, i / n * .6 + .1)) : 1; g.attr('opacity', q).attr('transform', `translate(${x},${y - 16 * (1 - q)})`); });
-      pile.forEach(([g, x, y, r], i) => { const q = ease(stage(p, .78 + i * .02, .86 + i * .02)); g.attr('opacity', q).attr('transform', `translate(${x},${y - 60 * (1 - q)}) rotate(${r})`); });
-    });
-  }
-
-  /* ---------- 6. Business: four offers in pound coins ---------- */
-  function art_imp(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), gold = '#d99a00', bid = '#0a6ed1';
-    const u = f['im-unit'].value, gbp = v => '£' + d3.format('.2f')(v / 100);
-    const R = [['First offer', 'im-o1', bid], ['Second offer', 'im-o2', bid], ['Third offer', 'im-o3', bid], ['Fourth offer, rejected on Monday', 'im-o4', bid], ['Share price after the rejection', 'im-px', '#8e8e93'], ['Peel Hunt’s target', 'im-ph', gold]].map(([l, k, c]) => [l, f[k].value, c]);
-    svg.attr('aria-label', `Rows of coins, each £1 a share: ${R.map(r => r[0] + ' ' + gbp(r[1])).join('; ')}.`);
-    T(svg, 30, 32, 'Four offers, inching up', {size: 21, w: 700});
-    T(svg, 30, 54, `Each coin is ${gbp(u)} per share. A part coin is pence.`, {size: 13, fill: 'var(--sub)'});
-    const dx = 9.6, rows = R.map(([l, v, c], ri) => {
-      const y = 96 + ri * 58 + (ri > 3 ? 8 : 0), m = v / u;
-      T(svg, 30, y - 6, l, {size: 13, w: 600});
-      T(svg, 610, y - 6, gbp(v), {size: 14, w: 700, a: 'end', fill: c});
-      return d3.range(Math.ceil(m)).map(i => {
-        const g = svg.append('g').attr('transform', `translate(${36 + i * dx},${y + 9})`);
-        partial(g, -4.4, 8.8, 9, m - i).append('circle').attr('r', 4.4).attr('fill', c);
-        return g;
-      });
-    });
-    T(svg, 30, 454, 'Cash only; dividends could add to the fourth offer.', {size: 12, fill: 'var(--sub)'});
-    return mkTw(3600, p => rows.forEach((cs, ri) => cs.forEach((g, i) => { const a = ri * .15 + i / 60 * .2; g.attr('opacity', stage(p, a, a + .03)); })));
-  }
-
-  /* ---------- 7. Culture: the sun comes up behind the stones ---------- */
-  function art_sun(box, f){
-    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', gold = '#ffb340';
-    const hh = f['su-h'].value, mm = f['su-m'].value, day = f['su-day'].value, time = v => v.toFixed(2);
-    svg.attr('aria-label', `The sun rises behind a silhouette of Stonehenge at ${time(f['su-rise'].value)}am as a crowd watches. Below, ${day} boxes, one per hour, with ${hh} hours and ${mm} minutes lit: Monday's daylight in London.`);
-    T(svg, 30, 32, `Sunrise at ${time(f['su-rise'].value)}am`, {size: 21, w: 700, fill: fg});
-    T(svg, 30, 54, 'A drawing, not a photograph. Not to scale.', {size: 13, fill: sub});
-    const id = 'sun' + (clipN++), gy = 286;
-    svg.append('clipPath').attr('id', id).append('rect').attr('x', 30).attr('y', 70).attr('width', 580).attr('height', 260).attr('rx', 18);
-    const sc = svg.append('g').attr('clip-path', `url(#${id})`);
-    const sky = sc.append('rect').attr('x', 30).attr('y', 70).attr('width', 580).attr('height', 260);
-    const stars = d3.range(46).map(i => sc.append('circle').attr('cx', 40 + (i * 137) % 560).attr('cy', 80 + (i * 61) % 150).attr('r', i % 5 ? 1 : 1.7).attr('fill', '#fff'));
-    const glow = sc.append('circle').attr('cx', 330).attr('r', 120).attr('fill', gold), sun = sc.append('circle').attr('cx', 330).attr('r', 34).attr('fill', '#ffe08a');
-    sc.append('path').attr('d', `M30,${gy} Q320,${gy - 14} 610,${gy} V330 H30 Z`).attr('fill', '#0b0b0d');
-    const st = (x, w, h) => sc.append('path').attr('d', `M${x},${gy + 4} L${x + 2},${gy - h} L${x + w - 2},${gy - h} L${x + w},${gy + 4} Z`).attr('fill', '#0b0b0d');
-    const lin = (x, w, h) => sc.append('rect').attr('x', x).attr('y', gy - h - 15).attr('width', w).attr('height', 17).attr('rx', 3).attr('fill', '#0b0b0d');
-    [[90, 22, 66], [142, 22, 66], [190, 24, 92], [240, 24, 92], [282, 26, 108], [352, 26, 108], [396, 24, 92], [446, 24, 92], [494, 22, 66], [544, 22, 50]].forEach(a => st(...a));
-    lin(86, 82, 66); lin(186, 82, 92); lin(278, 104, 108); lin(392, 82, 92);
-    d3.range(30).forEach(i => person(sc, 44 + i * 19.2, 322 + (i * 7) % 5, .8 + ((i * 13) % 5) / 25, '#5a4038'));
-    const y0 = 382, dx = 24, lit = hh + mm / 60;
-    T(svg, 30, y0 - 14, `Monday in London: ${hh} h ${mm} min of light in ${day} hours`, {size: 15, w: 700, fill: fg});
-    const cells = d3.range(day).map(i => {
-      svg.append('rect').attr('x', 32 + i * dx).attr('y', y0).attr('width', 20).attr('height', 20).attr('rx', 4).attr('fill', '#2c2c2e');
-      const g = svg.append('g').attr('transform', `translate(${32 + i * dx},${y0})`);
-      if (lit > i) partial(g, 0, 20, 20, lit - i).append('rect').attr('width', 20).attr('height', 20).attr('rx', 4).attr('fill', gold);
-      return g;
-    });
-    T(svg, 30, 430, 'Each box is one hour. Lit boxes are a total, not clock times.', {size: 12, fill: sub});
-    const col = d3.interpolateRgbBasis(['#060a1f', '#2b2a57', '#c8614a', '#f3a65a']);
+    T(svg, 30, 454, 'Rounded figures for July to September, from the ONS. A coin is a share of income, not a pound.', {size: 12, fill: 'var(--sub)'});
     return mkTw(4200, p => {
-      const q = d3.easeSinInOut(p);
-      sky.attr('fill', col(q * .95)); stars.forEach(s => s.attr('opacity', Math.max(0, .9 - q * 1.6)));
-      const y = gy + 40 - 100 * q; sun.attr('cy', y); glow.attr('cy', y).attr('opacity', .32 * q);
-      cells.forEach((g, i) => g.attr('opacity', stage(p, .4 + i / day, .5 + i / day)));
+      const q = ease(stage(p, .06, .2));
+      bricks.forEach((b, i) => { if (i >= nNew) b.attr('transform', `translate(0,${22 * q})`).attr('opacity', 1 - q); });
+      coins.forEach((c, i) => { const s = ease(stage(p, .24 + i * .055, .4 + i * .055)); c.g.attr('transform', `translate(${c.x0 + (c.x1 - c.x0) * s},${c.y0 + (c.y1 - c.y0) * s - 24 * Math.sin(Math.PI * s)})`); });
     });
   }
 
-  const BUILD = {young: art_young, cbi: art_cbi, un: art_un, worm: art_worm, post: art_post, imp: art_imp, sun: art_sun};
+  /* ---------- 3. World: the population as figures; shown still ---------- */
+  function art_ssd(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', C = ['#ff5a4a', '#ff9f5a', '#e9d3b0', '#3a3a3c'];
+    const u = f['ss-unit'].value, hun = f['ss-hun'].value * 1e6, emg = f['ss-emg'].value * 1e6, cat = f['ss-cat'].value;
+    const nC = Math.round(cat / u), nE = Math.round(emg / u), nH = Math.round(hun / u), n = Math.round(hun / (f['ss-pct'].value / 100) / u);
+    svg.attr('aria-label', `${n} figures, each ${N(u)} people, for the population analysed. ${nH} are coloured for those facing crisis hunger or worse, including ${nE} in emergency and ${nC} in catastrophe. Below, ${f['ss-c'].value} squares for the counties of Jonglei State, ${f['ss-f'].value} marked for projected famine.`);
+    T(svg, 30, 32, 'More than half the country, short of food', {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each figure is ${N(u)} people. Projection for April to July.`, {size: 13, fill: sub});
+    d3.range(n).forEach(i => person(svg, 42 + (i % 25) * 23.2, 92 + Math.floor(i / 25) * 32, .92, C[i < nC ? 0 : i < nC + nE ? 1 : i < nH ? 2 : 3]));
+    const key = [['Catastrophe', N(cat)], ['Emergency', f['ss-emg'].value + 'm'], ['Crisis', 'the rest of ' + f['ss-hun'].value + 'm'], ['Not in crisis', '']];
+    key.forEach(([l, v], i) => {
+      const x = [30, 176, 316, 494][i];
+      svg.append('rect').attr('x', x).attr('y', 284).attr('width', 11).attr('height', 11).attr('rx', 3).attr('fill', C[i]);
+      T(svg, x + 17, 294, l, {size: 13, w: 600, fill: fg}); T(svg, x + 17, 311, v, {size: 12, fill: sub});
+    });
+    T(svg, 30, 350, `Famine projected in ${f['ss-f'].value} of Jonglei State’s ${f['ss-c'].value} counties`, {size: 15, w: 700, fill: fg});
+    d3.range(f['ss-c'].value).forEach(i => svg.append('rect').attr('x', 30 + i * 64).attr('y', 364).attr('width', 56).attr('height', 34).attr('rx', 7).attr('fill', i < f['ss-f'].value ? C[0] : 'none').attr('stroke', i < f['ss-f'].value ? C[0] : '#636366').attr('stroke-width', 1.5));
+    ['Nyirol', 'Uror', 'Akobo West'].slice(0, f['ss-f'].value).forEach((l, i) => T(svg, 58 + i * 64, 416, l, {size: 11, a: 'middle', fill: fg}));
+    T(svg, 30, 448, 'Squares are not a map. Totals are rounded to the nearest figure.', {size: 12, fill: sub});
+    return still(() => {});
+  }
+
+  /* ---------- 4. Science: two ammonia loops, one stopped ---------- */
+  function art_iss(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), ok = '#0a84d6', bad = '#e0352b', met = '#8e8e93';
+    const kg = f['is-kg'].value, ad = f['is-ad'].value;
+    svg.attr('aria-label', `A schematic of the space station with ${f['is-loops'].value} cooling loops. Dots of ammonia circulate in loop A; in loop B they have stopped beside a failed pump. Below, the ${kg} kilogram pump is set against ${d3.format('.1f')(kg / ad)} adults of ${ad} kilograms, and three dates in December mark the spacewalks.`);
+    T(svg, 30, 32, 'One loop flows, one stands still', {size: 21, w: 700});
+    T(svg, 30, 54, 'Moving dots are ammonia carrying heat out to the radiators. Not to scale.', {size: 13, fill: 'var(--sub)'});
+    svg.append('rect').attr('x', 30).attr('y', 164).attr('width', 580).attr('height', 10).attr('rx', 3).attr('fill', met);
+    [[34, 0], [562, 0]].forEach(([x]) => { [82, 180].forEach(y => { svg.append('rect').attr('x', x).attr('y', y).attr('width', 44).attr('height', 76).attr('rx', 3).attr('fill', '#c98a1b').attr('opacity', .75); d3.range(1, 5).forEach(i => svg.append('path').attr('d', `M${x},${y + i * 15.2} h44`).attr('stroke', 'var(--color-panel)').attr('stroke-width', 1.5)); }); });
+    svg.append('rect').attr('x', 294).attr('y', 96).attr('width', 52).attr('height', 150).attr('rx', 20).attr('fill', met);
+    svg.append('rect').attr('x', 264).attr('y', 190).attr('width', 112).attr('height', 34).attr('rx', 15).attr('fill', met);
+    const loop = (x, y, w, h, c) => {
+      svg.append('rect').attr('x', x).attr('y', y).attr('width', w).attr('height', h).attr('fill', 'none').attr('stroke', c).attr('stroke-width', 9).attr('stroke-linejoin', 'round').attr('opacity', .2);
+      const per = 2 * (w + h), n = 18, at = d => { d = ((d % per) + per) % per; return d < w ? [x + d, y] : d < w + h ? [x + w, y + d - w] : d < 2 * w + h ? [x + w - (d - w - h), y + h] : [x, y + h - (d - 2 * w - h)]; };
+      const ds = d3.range(n).map(() => svg.append('circle').attr('r', 4.2).attr('fill', c));
+      return off => ds.forEach((d, i) => { const [a, b] = at(off + i * per / n); d.attr('cx', a).attr('cy', b); });
+    };
+    const A = loop(376, 118, 160, 100, ok), B = loop(104, 118, 160, 100, bad);
+    T(svg, 456, 164 - 12, 'Loop A', {size: 14, w: 700, a: 'middle', fill: ok}); T(svg, 456, 198, 'running', {size: 13, a: 'middle', fill: ok});
+    T(svg, 184, 164 - 12, 'Loop B', {size: 14, w: 700, a: 'middle', fill: bad}); T(svg, 184, 198, 'stopped', {size: 13, a: 'middle', fill: bad});
+    svg.append('rect').attr('x', 88).attr('y', 204).attr('width', 32).attr('height', 28).attr('rx', 5).attr('fill', bad);
+    svg.append('path').attr('d', 'M97,211 l14,14 m0,-14 l-14,14').attr('stroke', '#fff').attr('stroke-width', 2.5).attr('stroke-linecap', 'round');
+    T(svg, 128, 242, 'failed pump', {size: 12, w: 600, fill: bad});
+    T(svg, 30, 296, `The spare: ${kg} kg on Earth`, {size: 15, w: 700});
+    svg.append('rect').attr('x', 34).attr('y', 316).attr('width', 74).attr('height', 58).attr('rx', 8).attr('fill', ok);
+    svg.append('circle').attr('cx', 71).attr('cy', 345).attr('r', 17).attr('fill', 'none').attr('stroke', '#fff').attr('stroke-width', 3);
+    svg.append('path').attr('d', 'M71,333 v24 M59,345 h24').attr('stroke', '#fff').attr('stroke-width', 3);
+    T(svg, 126, 352, '=', {size: 24, w: 600, a: 'middle'});
+    d3.range(Math.ceil(kg / ad)).forEach(i => { const g = svg.append('g').attr('transform', `translate(${162 + i * 32},352)`); person(partial(g, -14, 28, 44, kg / ad - i), 0, 4, 1.9, 'var(--fg)'); });
+    T(svg, 30, 400, `Not quite five adults of ${ad} kg. In orbit it floats, but is as hard to stop.`, {size: 12, fill: 'var(--sub)'});
+    T(svg, 370, 296, 'Spacewalks in December', {size: 15, w: 700});
+    [['is-d1', 'prepare'], ['is-d2', 'swap'], ['is-d3', 'if needed']].forEach(([k, l], i) => {
+      const x = 372 + i * 82, m = i === 2;
+      svg.append('rect').attr('x', x).attr('y', 312).attr('width', 66).attr('height', 50).attr('rx', 9).attr('fill', m ? 'none' : 'var(--fg)').attr('stroke', 'var(--fg)').attr('stroke-width', 1.5).attr('stroke-dasharray', m ? '4 4' : null);
+      T(svg, x + 33, 346, f[k].value, {size: 25, w: 700, a: 'middle', fill: m ? 'var(--fg)' : 'var(--color-bg)'});
+      T(svg, x + 33, 380, l, {size: 12, a: 'middle', fill: 'var(--sub)'});
+    });
+    T(svg, 30, 446, 'Positions and flow are schematic. Loop A now carries the extra load.', {size: 12, fill: 'var(--sub)'});
+    A(0); B(9);
+    let t = null, off = 0;
+    const stop = () => { if (t) { t.stop(); t = null; } };
+    return { play(){ stop(); const o = off; t = d3.timer(e => { off = o + e * .045; A(off); }); }, stop, final(){ stop(); A(off); } };
+  }
+
+  /* ---------- 5. Society: the same stretch of road, Monday and today ---------- */
+  function art_road(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', red = '#ff5a4a', pal = ['#ffd60a', '#64d2ff', '#f5f5f7', '#30d158', '#ff9f0a'];
+    const u = f['rd-unit'].value, mon = Math.round(f['rd-mon'].value * 1e6 / u), tod = Math.round(f['rd-tod'].value * 1e6 / u);
+    svg.attr('aria-label', `Two copies of a three-lane road, each car ${N(u)} trips. Monday's has ${mon} cars; today's has ${tod}, moving more slowly. Below, ${f['rd-m25'].value} ticks for the minutes of delay forecast on the M25 and ${f['rd-m1'].value} for the M1.`);
+    T(svg, 30, 32, 'Same road, half as many cars again', {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each car is ${N(u)} trips. Speeds are illustrative.`, {size: 13, fill: sub});
+    const road = (y, n, lab, sp) => {
+      T(svg, 30, y - 9, lab, {size: 14, w: 700, fill: fg});
+      const id = 'rd' + (clipN++); svg.append('clipPath').attr('id', id).append('rect').attr('x', 30).attr('y', y).attr('width', 580).attr('height', 84).attr('rx', 10);
+      const g = svg.append('g').attr('clip-path', `url(#${id})`);
+      g.append('rect').attr('x', 30).attr('y', y).attr('width', 580).attr('height', 84).attr('fill', '#2c2c2e');
+      [28, 56].forEach(d => g.append('path').attr('d', `M30,${y + d} H610`).attr('stroke', '#8e8e93').attr('stroke-width', 1.5).attr('stroke-dasharray', '14 12'));
+      const cars = d3.range(n).map(i => {
+        const lane = i % 3, m = Math.floor(i / 3), inLane = Math.ceil((n - lane) / 3), c = g.append('g');
+        c.append('rect').attr('x', -13).attr('y', -7).attr('width', 26).attr('height', 14).attr('rx', 5).attr('fill', pal[(i * 7) % 5]);
+        c.append('rect').attr('x', 1).attr('y', -5).attr('width', 5).attr('height', 10).attr('rx', 1.5).attr('fill', '#1d1d1f').attr('opacity', .75);
+        c.append('rect').attr('x', -9).attr('y', -5).attr('width', 3).attr('height', 10).attr('rx', 1).attr('fill', '#1d1d1f').attr('opacity', .6);
+        return {c, x: (m + lane * .33) * 620 / inLane, y: y + 14 + lane * 28, v: sp * (1 + lane * .12)};
+      });
+      return e => cars.forEach(o => o.c.attr('transform', `translate(${10 + (o.x + e * o.v) % 620},${o.y})`));
+    };
+    const a = road(92, mon, `Monday: ${f['rd-mon'].value} million trips`, .13), b = road(216, tod, `Today: ${f['rd-tod'].value} million`, .02);
+    const ticks = (y, k, lab, c) => { T(svg, 30, y - 8, `${lab}: about ${f[k].value} minutes lost`, {size: 13, w: 600, fill: fg}); d3.range(f[k].value).forEach(i => svg.append('rect').attr('x', 32 + i * 10.4).attr('y', y).attr('width', 6).attr('height', 20).attr('rx', 2).attr('fill', c)); };
+    ticks(346, 'rd-m25', 'M25 clockwise, lunchtime', red); ticks(400, 'rd-m1', 'M1 northbound, Leicester to Nottingham, morning', '#ff9f0a');
+    T(svg, 30, 446, 'Each tick is one minute. Forecasts by the RAC and Inrix.', {size: 12, fill: sub});
+    a(0); b(0);
+    let t = null, off = 0;
+    const stop = () => { if (t) { t.stop(); t = null; } };
+    return { play(){ stop(); const o = off; t = d3.timer(e => { off = o + e; a(off); b(off); }); }, stop, final(){ stop(); a(off); b(off); } };
+  }
+
+  /* ---------- 6. Business: a queue behind each of fifteen cars ---------- */
+  function art_taxi(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), blue = '#5b4be0', grey = '#8e8e93';
+    const n = f['tx-car'].value, u = f['tx-unit'].value, m = Math.round(f['tx-opt'].value / u), dx = 580 / n;
+    svg.attr('aria-label', `${n} cars in a row, with ${m} figures queueing behind them, each figure ${N(u)} people. At the bottom, an outlined WeRide car arrives for testing, with no passengers.`);
+    T(svg, 30, 32, `${n} cars, and a queue of ${N(f['tx-opt'].value)}`, {size: 21, w: 700});
+    T(svg, 30, 54, `Each figure is ${N(u)} people who opted in. Each car is one car.`, {size: 13, fill: 'var(--sub)'});
+    const car = (g, c, line) => {
+      g.append('path').attr('d', 'M-14,6 V0 Q-14,-3 -11,-3 L-7,-10 H5 L10,-3 Q14,-3 14,1 V6 Z').attr('fill', line ? 'none' : c).attr('stroke', c).attr('stroke-width', 1.5).attr('stroke-dasharray', null);
+      g.append('rect').attr('x', -3).attr('y', -14).attr('width', 6).attr('height', 3).attr('fill', c);
+      [-8, 8].forEach(x => g.append('circle').attr('cx', x).attr('cy', 7).attr('r', 3.4).attr('fill', 'var(--fg)'));
+    };
+    d3.range(n).forEach(i => car(svg.append('g').attr('transform', `translate(${30 + dx * (i + .5)},90)`), blue));
+    const ps = d3.range(m).map(i => { const y = 130 + Math.floor(i / n) * 25, x = 30 + dx * (i % n + .5), g = svg.append('g'); person(g, 0, 0, .68, 'var(--fg)'); return [g, x, y]; });
+    T(svg, 30, 390, `About ${N(f['tx-per'].value)} people for every car`, {size: 15, w: 700});
+    svg.append('path').attr('d', 'M30,430 H610').attr('stroke', 'var(--line)').attr('stroke-width', 3);
+    const we = svg.append('g'); car(we, grey, true);
+    T(svg, 126, 420, 'WeRide, within weeks: mapping and testing only, no passengers', {size: 13, w: 600});
+    T(svg, 30, 454, 'Wayve’s cars carry a human safety driver. The queue is a drawing: opting in does not reserve a ride.', {size: 12, fill: 'var(--sub)'});
+    return mkTw(3400, p => {
+      ps.forEach(([g, x, y], i) => { const q = ease(stage(p, i / m * .7, i / m * .7 + .14)); g.attr('opacity', q).attr('transform', `translate(${x},${y + 40 * (1 - q)})`); });
+      we.attr('transform', `translate(${-20 + 90 * ease(stage(p, .7, 1))},419)`);
+    });
+  }
+
+  /* ---------- 7. Culture: seventy frames, and a bird that leaves only an outline ---------- */
+  function art_bird(box, f){
+    const W = 640, H = 470, svg = mkSvg(box, W, H), fg = '#f5f5f7', sub = '#a1a1a6', gold = '#d8b25a', teal = '#7fd6c2';
+    const n = Math.round(f['bd-art'].value / f['bd-unit'].value), cols = 14, dx = 41.4, dy = 46;
+    svg.attr('aria-label', `A gallery wall of ${n} framed landscapes under a coffered ceiling. A small bird flies across the pictures and up into the ceiling, leaving only a dashed outline.`);
+    T(svg, 30, 32, 'Spot the bird. Nobody else can.', {size: 21, w: 700, fill: fg});
+    T(svg, 30, 54, `Each frame is ${f['bd-unit'].value} work, about ${f['bd-art'].value} in all. A drawing, not the real hang.`, {size: 13, fill: sub});
+    svg.append('rect').attr('x', 30).attr('y', 72).attr('width', 580).attr('height', 56).attr('fill', '#3a3a3c');
+    d3.range(10).forEach(i => { svg.append('rect').attr('x', 36 + i * 57.4).attr('y', 79).attr('width', 51).attr('height', 42).attr('rx', 2).attr('fill', '#1c1c1e'); svg.append('rect').attr('x', 45 + i * 57.4).attr('y', 87).attr('width', 33).attr('height', 26).attr('rx', 2).attr('fill', '#0b0b0d'); });
+    svg.append('rect').attr('x', 30).attr('y', 128).attr('width', 580).attr('height', 250).attr('fill', '#20262b');
+    svg.append('path').attr('d', 'M30,378 H610 L632,408 H8 Z').attr('fill', '#4a3626');
+    const sky = ['#a9c7dc', '#e6c9b0', '#c3d3c0', '#d9b8c4', '#b7bfe0'], land = ['#5f8a57', '#7d9a4c', '#4f7f7a', '#94854a', '#6a7fa8'];
+    d3.range(n).forEach(i => {
+      const x = 41 + (i % cols) * dx, y = 140 + Math.floor(i / cols) * dy, g = svg.append('g').attr('transform', `translate(${x},${y})`);
+      g.append('rect').attr('width', 30).attr('height', 34).attr('fill', gold);
+      g.append('rect').attr('x', 3).attr('y', 3).attr('width', 24).attr('height', 28).attr('fill', sky[(i * 7) % 5]);
+      const h = 14 + (i * 5) % 9;
+      g.append('path').attr('d', `M3,${h} Q${9 + (i * 3) % 7},${h - 6} 16,${h} T27,${h - 2} V31 H3 Z`).attr('fill', land[(i * 3 + 1) % 5]);
+      if (i % 3 === 0) g.append('circle').attr('cx', 20 - (i % 4) * 3).attr('cy', h - 1).attr('r', 4).attr('fill', land[(i + 2) % 5]);
+      if (i % 4 === 1) g.append('path').attr('d', `M8,${h + 9} h10`).attr('stroke', '#f5f5f7').attr('stroke-width', 1.6);
+    });
+    const body = 'M-15,3 L-7,-2 Q-2,-10 6,-8 L13,-5 L7,-2 Q4,7 -6,5 Z';
+    const ghost = svg.append('path').attr('d', body).attr('transform', 'translate(464,100)').attr('fill', 'none').attr('stroke', teal).attr('stroke-width', 1.4).attr('stroke-dasharray', '3 3');
+    const bird = svg.append('g');
+    bird.append('path').attr('d', body).attr('fill', teal).attr('stroke', '#000').attr('stroke-width', .8);
+    const wing = bird.append('path').attr('d', 'M-5,-2 Q-6,-18 4,-19 Q3,-8 2,-2 Z').attr('fill', '#fff').attr('stroke', '#000').attr('stroke-width', .8);
+    const pts = [[-20, 330], [90, 250], [190, 312], [300, 180], [385, 268], [464, 100]], ip = d3.interpolateBasis(pts.map(d => d[0])), iq = d3.interpolateBasis(pts.map(d => d[1]));
+    T(svg, 30, 430, 'In on Friday evening. Last seen or heard on Saturday.', {size: 15, w: 700, fill: fg});
+    T(svg, 30, 454, 'The outline marks no known spot: the museum found no evidence the bird was still inside.', {size: 12, fill: sub});
+    return mkTw(5200, p => {
+      const q = d3.easeSinInOut(stage(p, 0, .84)), gone = stage(p, .86, 1);
+      bird.attr('transform', `translate(${ip(q)},${iq(q)})`).attr('opacity', 1 - gone);
+      wing.attr('transform', `scale(1,${q < 1 ? Math.cos(p * 90) : .3})`);
+      ghost.attr('opacity', gone);
+    });
+  }
+
+  const BUILD = {nca: art_nca, gdp: art_gdp, ssd: art_ssd, iss: art_iss, road: art_road, taxi: art_taxi, bird: art_bird};
 
 
 
