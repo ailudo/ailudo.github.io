@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:12:39+00:00",
+ "updated": "2026-12-23T01:12:33+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1768,6 +1768,19 @@
    "discipline": "Painting & works on paper",
    "url": "https://www.musee-jacquemart-andre.com/fr/vallotton",
    "price": "€19 full / €16 reduced / €10 ages 7-18"
+  },
+  {
+   "id": "bc-infini",
+   "venue": "bourse",
+   "short": "Infinity in postwar and contemporary art",
+   "title": "Infini",
+   "artists": "Lucio Fontana, Piero Manzoni, Enrico Castellani, Günther Uecker, Fabio Mauri and others",
+   "start": "2027-03-03",
+   "end": "2027-08-29",
+   "admission": "paid",
+   "discipline": "Group shows",
+   "url": "https://www.pinaultcollection.com/en/boursedecommerce/infini",
+   "price": "€15 / €10"
   }
  ]
 }
