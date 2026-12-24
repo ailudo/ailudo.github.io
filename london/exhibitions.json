@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:46:06+00:00",
+ "updated": "2026-12-24T01:34:32+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1290,7 +1290,7 @@
    "artists": "Issy Wood",
    "start": "2026-10-09",
    "end": "2027-02-28",
-   "admission": "check",
+   "admission": "free",
    "discipline": "Painting & works on paper",
    "url": "https://www.npg.org.uk/whatson/display/2026/artist-focus-issy-wood"
   },
@@ -1434,7 +1434,7 @@
    "artists": "Phillip King",
    "start": "2027-01-29",
    "end": "2027-04-25",
-   "admission": "check",
+   "admission": "free",
    "price": null,
    "url": "https://www.e-flux.com/announcements/6788214/exhibition-programme-2027-28",
    "discipline": "Sculpture & installation"
@@ -1510,9 +1510,10 @@
    "artists": "Peter Blake",
    "start": "2027-02-11",
    "end": "2027-05-23",
-   "admission": "check",
+   "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.npg.org.uk/whatson/exhibitions/2027/peter-blake-pop-art-life"
+   "url": "https://www.npg.org.uk/whatson/exhibitions/2027/peter-blake-pop-art-life",
+   "price": "£19–£21 (£21–£23.50 with donation)"
   },
   {
    "id": "ica-currents",
@@ -1535,9 +1536,10 @@
    "artists": "Sahara Longe",
    "start": "2027-02-16",
    "end": "2027-06-13",
-   "admission": "check",
+   "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/"
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/",
+   "note": "With gallery admission"
   },
   {
    "id": "dpg-marval",
@@ -1549,7 +1551,7 @@
    "end": "2027-05-09",
    "admission": "paid",
    "discipline": "Painting & works on paper",
-   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/",
+   "url": "https://www.dulwichpicturegallery.org.uk/whats-on/jacqueline-marval/",
    "price": "From £20"
   },
   {
@@ -1589,6 +1591,32 @@
    "price": null,
    "discipline": "History & collections",
    "url": "https://www.royalacademy.org.uk/exhibition/john-constable-at-ra"
+  },
+  {
+   "id": "ng-van-hemessen",
+   "venue": "national-gallery",
+   "short": "Catharina van Hemessen",
+   "title": "Catharina van Hemessen: Signature Works",
+   "artists": "Catharina van Hemessen",
+   "start": "2027-03-04",
+   "end": "2027-05-30",
+   "admission": "free",
+   "price": null,
+   "discipline": "Painting & works on paper",
+   "url": "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen"
+  },
+  {
+   "id": "ra-hockney",
+   "venue": "ra",
+   "short": "David Hockney",
+   "title": "I Prefer Sunrises: Celebrating David Hockney at the RA",
+   "artists": "David Hockney",
+   "start": "2027-03-02",
+   "end": "2027-03-31",
+   "admission": "free",
+   "price": null,
+   "discipline": "History & collections",
+   "url": "https://www.royalacademy.org.uk/exhibitions-and-events"
   }
  ]
 }
