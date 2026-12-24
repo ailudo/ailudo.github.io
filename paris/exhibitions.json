@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:12:33+00:00",
+ "updated": "2026-12-24T01:13:14+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1781,6 +1781,19 @@
    "discipline": "Group shows",
    "url": "https://www.pinaultcollection.com/en/boursedecommerce/infini",
    "price": "€15 / €10"
+  },
+  {
+   "id": "o-bracquemond",
+   "venue": "orsay",
+   "short": "Marie and Félix Bracquemond: decorative arts drawings",
+   "title": "Marie et Félix Bracquemond, dessins d'arts décoratifs",
+   "artists": "Marie Bracquemond, Félix Bracquemond",
+   "start": null,
+   "end": "2027-03-14",
+   "admission": "check",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/marie-et-felix-bracquemond",
+   "note": "A display within the museum. Opening date not confirmed; the museum's pages have given different closing dates, so check before visiting."
   }
  ]
 }
