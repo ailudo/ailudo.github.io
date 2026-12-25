@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:13:14+00:00",
+ "updated": "2026-12-25T01:13:14+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1673,7 +1673,7 @@
    "admission": "paid",
    "price": "Free under 26",
    "discipline": "History & collections",
-   "url": "https://www.guimet.fr/fr/expositions/exposition-tresors-de-sanxingdui-et-jinsha"
+   "url": "https://www.guimet.fr/fr/expositions/tresors-de-sanxingdui-et-jinsha"
   },
   {
    "id": "lux-laurencin",
