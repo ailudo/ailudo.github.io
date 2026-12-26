@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:13:14+00:00",
+ "updated": "2026-12-26T01:12:39+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1406,7 +1406,6 @@
    "admission": "paid",
    "discipline": "Design & architecture",
    "url": "https://www.palaisgalliera.paris.fr/expositions/en-volume-donner-corps-la-mode",
-   "note": "Opens 12 December 2026.",
    "price": "€14 full, €12 reduced; €17 / €15 combined with Un vestiaire à soi; free under 18"
   },
   {
