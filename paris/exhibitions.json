@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:13:15+00:00",
+ "updated": "2026-12-30T01:11:35+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1793,6 +1793,19 @@
    "discipline": "Painting & works on paper",
    "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/marie-et-felix-bracquemond",
    "note": "A display within the museum (room 33, level 5). The museum's pages have given different closing dates, so check before visiting."
+  },
+  {
+   "id": "gu-paravent",
+   "venue": "guimet",
+   "short": "Japanese folding screens",
+   "title": "L'art du paravent japonais. Plier, déplier. Cacher, célébrer",
+   "artists": "Hara Zaimei, Utagawa Kuniyasu, Utagawa Yoshiiku",
+   "start": "2027-03-10",
+   "end": "2027-07-05",
+   "admission": "paid",
+   "price": "Free under 26",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.guimet.fr/fr/expositions/exposition-lart-du-paravent-japonais"
   }
  ]
 }
