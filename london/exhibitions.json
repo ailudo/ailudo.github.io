@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:34:56+00:00",
+ "updated": "2026-12-31T01:35:11+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -1514,6 +1514,19 @@
    "discipline": "Painting & works on paper",
    "url": "https://www.npg.org.uk/whatson/exhibitions/2027/peter-blake-pop-art-life",
    "price": "£19–£21 (£21–£23.50 with donation)"
+  },
+  {
+   "id": "npg-cassatt",
+   "venue": "npg",
+   "short": "Mary Cassatt",
+   "title": "Mary Cassatt: Radical Impressionist",
+   "artists": "Mary Cassatt",
+   "start": "2027-03-11",
+   "end": "2027-06-13",
+   "admission": "paid",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.npg.org.uk/whatson/exhibitions/2027/mary-cassatt-radical-impressionist",
+   "price": "£23–£25 (£25.50–£27.50 with donation)"
   },
   {
    "id": "ica-currents",
