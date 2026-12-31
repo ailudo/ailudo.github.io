@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:11:35+00:00",
+ "updated": "2026-12-31T01:13:52+00:00",
  "venues": [
   {
    "id": "louvre",
@@ -1806,6 +1806,20 @@
    "price": "Free under 26",
    "discipline": "Painting & works on paper",
    "url": "https://www.guimet.fr/fr/expositions/exposition-lart-du-paravent-japonais"
+  },
+  {
+   "id": "c-folies",
+   "venue": "cluny",
+   "short": "The “Folies d’Espagne” musical theme",
+   "title": "Folies d'Espagne",
+   "artists": "",
+   "start": "2027-02-23",
+   "end": "2027-06-20",
+   "admission": "paid",
+   "price": "€14 full / €12 reduced; free under 18",
+   "discipline": "History & collections",
+   "url": "https://www.musee-moyenage.fr/en-ce-moment/folies-despagne",
+   "note": "A small display of about ten works (scores, objects and books), accompanied by concerts."
   }
  ]
 }
