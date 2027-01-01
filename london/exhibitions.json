@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:35:11+00:00",
+ "updated": "2027-01-01T01:34:38+00:00",
  "venues": [
   {
    "id": "tate-modern",
@@ -603,6 +603,18 @@
    "admission": "free",
    "discipline": "History & collections",
    "url": "https://www.wallacecollection.org/whats-on/exhibitions-displays/cosimo-i-de-medici-art-and-dynasty/"
+  },
+  {
+   "id": "wc-watteau",
+   "venue": "wallace",
+   "short": "Watteau: Reverie and Realism",
+   "title": "Watteau: Reverie and Realism",
+   "artists": "Jean-Antoine Watteau",
+   "start": "2027-03-12",
+   "end": "2027-07-25",
+   "admission": "paid",
+   "discipline": "Painting & works on paper",
+   "url": "https://www.wallacecollection.org/whats-on/exhibitions-displays/watteau-reverie-and-realism/"
   },
   {
    "id": "sp-caguiat",
